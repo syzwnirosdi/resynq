@@ -1,0 +1,2135 @@
+.school2-page,
+.school2-page * {
+  box-sizing: border-box;
+}
+
+
+.school2-page {
+  position: relative;
+
+  display: grid;
+  grid-template-columns:
+    minmax(680px, 57%)
+    minmax(540px, 43%);
+
+  width: 100%;
+  height: 100svh;
+  min-height: 680px;
+
+  overflow: hidden;
+
+  background: #020b12;
+
+  color: #fff8ed;
+
+  font-family:
+    Inter,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+}
+
+
+/* =========================================================
+   BACKGROUND
+   ========================================================= */
+
+.school2-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.school2-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 5, 9, 0.25) 0%,
+      rgba(0, 7, 12, 0.10) 36%,
+      rgba(1, 10, 17, 0.30) 53%,
+      rgba(1, 10, 18, 0.82) 67%,
+      rgba(1, 10, 18, 0.985) 100%
+    );
+}
+
+
+.school2-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.14),
+      transparent 25%,
+      transparent 70%,
+      rgba(0, 0, 0, 0.62)
+    );
+
+  box-shadow:
+    inset 0 0 120px
+    rgba(0, 0, 0, 0.22);
+}
+
+
+/* =========================================================
+   LEFT STORY
+   ========================================================= */
+
+.school2-story {
+  position: relative;
+  z-index: 5;
+
+  min-width: 0;
+  height: 100%;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   BRAND
+   Unique classes = no giant R collision.
+   ========================================================= */
+
+.school2-brand {
+  position: absolute;
+
+  top: 34px;
+  left: clamp(58px, 5.2vw, 86px);
+
+  z-index: 20;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+
+  width: auto;
+  height: auto;
+
+  margin: 0;
+  padding: 0;
+
+  border: 0;
+  outline: 0;
+
+  background: transparent;
+
+  color: inherit;
+
+  cursor: pointer;
+}
+
+
+.school2-brand::before,
+.school2-brand::after {
+  display: none;
+  content: none;
+}
+
+
+.school2-brand-mark {
+  position: static;
+
+  display: block;
+
+  width: 48px;
+  min-width: 48px;
+  max-width: 48px;
+
+  height: 48px;
+  min-height: 48px;
+  max-height: 48px;
+
+  margin: 0;
+  padding: 0;
+
+  object-fit: contain;
+
+  background: transparent;
+
+  border: 0;
+
+  transform: none;
+
+  filter:
+    drop-shadow(
+      0 4px 9px
+      rgba(229, 157, 38, 0.22)
+    );
+}
+
+
+.school2-brand-name {
+  color: #fff7e8;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 1.04rem;
+  font-weight: 600;
+
+  line-height: 1;
+
+  letter-spacing: 0.30em;
+
+  white-space: nowrap;
+
+  text-shadow:
+    0 2px 7px
+    rgba(0, 0, 0, 0.55);
+}
+
+
+/* =========================================================
+   LEFT HERO
+   ========================================================= */
+
+.school2-story-copy {
+  position: absolute;
+
+  top: 108px;
+  left: clamp(58px, 5.2vw, 86px);
+
+  z-index: 15;
+
+  width: min(
+    650px,
+    calc(100% - 125px)
+  );
+}
+
+
+.school2-story-copy::before {
+  content: "";
+
+  position: absolute;
+  z-index: -1;
+
+  top: -30px;
+  left: -35px;
+
+  width: 110%;
+  height: calc(100% + 58px);
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      ellipse at 25% 42%,
+      rgba(0, 4, 8, 0.58),
+      rgba(0, 5, 10, 0.28) 46%,
+      transparent 76%
+    );
+
+  filter: blur(8px);
+}
+
+
+.school2-kicker {
+  margin:
+    0
+    0
+    14px;
+
+  color:
+    rgba(244, 247, 249, 0.88);
+
+  font-size: 0.59rem;
+  font-weight: 700;
+
+  letter-spacing: 0.39em;
+
+  text-shadow:
+    0 3px 8px
+    rgba(0, 0, 0, 0.95);
+}
+
+
+.school2-story-copy h1 {
+  margin: 0;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(
+      2.8rem,
+      3.35vw,
+      3.8rem
+    );
+
+  font-weight: 400;
+
+  line-height: 1.02;
+
+  letter-spacing: -0.043em;
+
+  text-shadow:
+    0 4px 12px
+    rgba(0, 0, 0, 0.92);
+}
+
+
+.school2-story-copy h1 > span,
+.school2-story-copy h1 > strong {
+  display: block;
+}
+
+
+.school2-story-copy h1 > span {
+  color: #fff8ef;
+}
+
+
+.school2-story-copy h1 > strong {
+  font-weight: 400;
+
+  background:
+    linear-gradient(
+      180deg,
+      #fff0bd 0%,
+      #fbd27d 30%,
+      #e9a444 63%,
+      #b96b26 100%
+    );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  color: transparent;
+
+  -webkit-text-fill-color:
+    transparent;
+
+  filter:
+    drop-shadow(
+      0 3px 4px
+      rgba(0, 0, 0, 0.62)
+    );
+}
+
+
+.school2-description {
+  width: min(
+    590px,
+    100%
+  );
+
+  margin:
+    19px
+    0
+    0;
+
+  color:
+    rgba(230, 238, 242, 0.9);
+
+  font-size: 0.87rem;
+
+  line-height: 1.58;
+
+  text-shadow:
+    0 3px 8px
+    rgba(0, 0, 0, 0.9);
+}
+
+
+/* =========================================================
+   FEATURE STRIP
+   ========================================================= */
+
+.school2-feature-strip {
+  position: absolute;
+
+  top: 41.7%;
+  left: clamp(58px, 5.2vw, 86px);
+
+  z-index: 17;
+
+  display: grid;
+
+  grid-template-columns:
+    1fr
+    1px
+    1fr
+    1px
+    1fr;
+
+  align-items: center;
+
+  width:
+    min(
+      790px,
+      calc(100% - 125px)
+    );
+
+  min-height: 87px;
+
+  padding:
+    10px
+    14px;
+
+  border:
+    1px solid
+    rgba(222, 164, 67, 0.27);
+
+  border-radius: 19px;
+
+  background:
+    linear-gradient(
+      108deg,
+      rgba(2, 16, 25, 0.86),
+      rgba(15, 26, 32, 0.68),
+      rgba(2, 14, 22, 0.88)
+    );
+
+  box-shadow:
+    inset 0 1px 0
+    rgba(255, 255, 255, 0.045),
+
+    0 18px 45px
+    rgba(0, 0, 0, 0.34);
+
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+
+.school2-feature {
+  display: grid;
+
+  grid-template-columns:
+    58px
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 9px;
+
+  min-width: 0;
+
+  padding:
+    3px
+    10px;
+}
+
+
+.school2-feature-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 53px;
+  height: 53px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(238, 174, 65, 0.12),
+      rgba(2, 16, 24, 0.18) 70%
+    );
+}
+
+
+.school2-feature-icon img {
+  display: block;
+
+  width: 51px;
+  height: 51px;
+
+  object-fit: contain;
+
+  filter:
+    drop-shadow(
+      0 5px 6px
+      rgba(0, 0, 0, 0.46)
+    )
+    drop-shadow(
+      0 0 8px
+      rgba(232, 165, 59, 0.17)
+    );
+}
+
+
+.school2-feature strong {
+  display: block;
+
+  margin-bottom: 4px;
+
+  color: #fff6e6;
+
+  font-size: 0.67rem;
+  font-weight: 700;
+
+  line-height: 1.25;
+
+  text-shadow:
+    0 2px 5px
+    rgba(0, 0, 0, 0.78);
+}
+
+
+.school2-feature p {
+  margin: 0;
+
+  color:
+    rgba(210, 222, 229, 0.75);
+
+  font-size: 0.52rem;
+
+  line-height: 1.42;
+}
+
+
+.school2-feature-separator {
+  width: 1px;
+  height: 48px;
+
+  background:
+    linear-gradient(
+      180deg,
+      transparent,
+      rgba(226, 171, 83, 0.3),
+      transparent
+    );
+}
+
+
+/* =========================================================
+   LEFT FOOTER
+   ========================================================= */
+
+.school2-footer {
+  position: absolute;
+
+  left: clamp(58px, 5.2vw, 86px);
+  bottom: 28px;
+
+  z-index: 18;
+}
+
+
+.school2-footer > span {
+  display: block;
+
+  width: 48px;
+  height: 1px;
+
+  margin-bottom: 10px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #c77628,
+      #f4c975
+    );
+}
+
+
+.school2-footer p {
+  margin: 0;
+
+  color:
+    rgba(236, 241, 243, 0.72);
+
+  font-size: 0.55rem;
+
+  letter-spacing: 0.28em;
+
+  text-shadow:
+    0 2px 6px
+    rgba(0, 0, 0, 0.9);
+}
+
+
+/* =========================================================
+   RIGHT SIDE
+   ========================================================= */
+
+.school2-main {
+  position: relative;
+  z-index: 20;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-width: 0;
+  height: 100%;
+
+  padding:
+    82px
+    clamp(30px, 3vw, 48px)
+    28px;
+}
+
+
+.school2-main::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  z-index: -1;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(1, 11, 18, 0.24),
+      rgba(1, 12, 20, 0.88) 18%,
+      rgba(1, 12, 20, 0.99)
+    );
+}
+
+
+/* =========================================================
+   TOP CONTROLS
+   ========================================================= */
+
+.school2-top-back {
+  position: absolute;
+
+  top: 29px;
+  left: 26px;
+
+  z-index: 40;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  padding: 0;
+
+  border:
+    1px solid
+    rgba(226, 165, 68, 0.48);
+
+  border-radius: 50%;
+
+  background:
+    rgba(2, 16, 25, 0.72);
+
+  color: #e9af50;
+
+  cursor: pointer;
+
+  backdrop-filter: blur(12px);
+
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease,
+    background 160ms ease;
+}
+
+
+.school2-top-back:hover {
+  transform:
+    translateX(-2px);
+
+  border-color:
+    rgba(247, 201, 117, 0.8);
+
+  background:
+    rgba(7, 24, 34, 0.9);
+}
+
+
+.school2-top-back svg {
+  width: 17px;
+  height: 17px;
+}
+
+
+.school2-language {
+  position: absolute;
+
+  top: 28px;
+  right: 38px;
+
+  z-index: 40;
+}
+
+
+/* =========================================================
+   PANEL
+   ========================================================= */
+
+.school2-panel {
+  position: relative;
+
+  width:
+    min(
+      100%,
+      625px
+    );
+
+  overflow: hidden;
+
+  border:
+    1px solid
+    rgba(226, 166, 71, 0.54);
+
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(4, 23, 34, 0.985),
+      rgba(1, 13, 22, 0.992)
+    );
+
+  box-shadow:
+    0 26px 70px
+    rgba(0, 0, 0, 0.42),
+
+    inset 0 1px 0
+    rgba(255, 255, 255, 0.035);
+}
+
+
+.school2-panel::before {
+  content: "";
+
+  position: absolute;
+
+  top: -100px;
+  left: -70px;
+
+  width: 240px;
+  height: 220px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(230, 163, 63, 0.08);
+
+  filter: blur(65px);
+}
+
+
+.school2-panel-inner {
+  position: relative;
+  z-index: 2;
+
+  padding:
+    23px
+    31px
+    24px;
+}
+
+
+/* =========================================================
+   STEPPER
+   ========================================================= */
+
+.school2-stepper {
+  width: 100%;
+}
+
+
+.school2-panel .resynq-stepper {
+  padding:
+    0
+    10px;
+}
+
+
+.school2-panel .resynq-step-item {
+  min-width: 92px;
+}
+
+
+.school2-panel .resynq-step-circle-shell {
+  width: 37px;
+  height: 37px;
+}
+
+
+.school2-panel .resynq-step-circle {
+  width: 30px;
+  height: 30px;
+}
+
+
+.school2-panel .resynq-step-label {
+  font-size: 0.49rem;
+}
+
+
+.school2-panel .resynq-step-line {
+  height: 37px;
+}
+
+
+.school2-panel .resynq-step-line::before {
+  top: 18px;
+}
+
+
+.school2-divider {
+  width: 100%;
+  height: 1px;
+
+  margin:
+    14px
+    0
+    18px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(226, 173, 88, 0.28),
+      transparent
+    );
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.school2-header {
+  margin-bottom: 18px;
+}
+
+
+.school2-header h2 {
+  margin:
+    0
+    0
+    8px;
+
+  color: #fff9ef;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(
+      2rem,
+      2.35vw,
+      2.6rem
+    );
+
+  font-weight: 400;
+
+  line-height: 1.03;
+
+  letter-spacing: -0.035em;
+}
+
+
+.school2-header p {
+  max-width: 510px;
+
+  margin: 0;
+
+  color:
+    rgba(198, 214, 223, 0.79);
+
+  font-size: 0.72rem;
+
+  line-height: 1.48;
+}
+
+
+.school2-header p strong {
+  color: #e9ad4d;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   SEARCH
+   ========================================================= */
+
+.school2-search {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  width: 100%;
+  height: 51px;
+
+  margin-bottom: 13px;
+
+  overflow: hidden;
+
+  border:
+    1px solid
+    rgba(223, 158, 55, 0.75);
+
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(3, 22, 33, 0.94),
+      rgba(1, 14, 23, 0.98)
+    );
+
+  box-shadow:
+    inset 0 5px 17px
+    rgba(0, 0, 0, 0.16);
+
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+
+.school2-search:focus-within {
+  border-color: #efbb60;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(234, 174, 75, 0.06),
+
+    0 0 22px
+    rgba(226, 159, 59, 0.08);
+}
+
+
+.school2-search-icon {
+  display: grid;
+
+  place-items: center;
+
+  flex: 0 0 54px;
+
+  height: 28px;
+
+  border-right:
+    1px solid
+    rgba(226, 170, 80, 0.28);
+
+  color: #edb14d;
+}
+
+
+.school2-search-icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+
+.school2-search input {
+  flex: 1;
+
+  min-width: 0;
+  height: 49px;
+
+  padding:
+    0
+    15px;
+
+  border: 0;
+  outline: 0;
+
+  background: transparent;
+
+  color: #fff9ef;
+
+  font:
+    500 0.78rem/1
+    Inter,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+}
+
+
+.school2-search input::placeholder {
+  color:
+    rgba(151, 172, 183, 0.71);
+}
+
+
+.school2-search-clear {
+  display: grid;
+
+  place-items: center;
+
+  flex: 0 0 32px;
+
+  width: 32px;
+  height: 32px;
+
+  margin-right: 7px;
+
+  padding: 0;
+
+  border: 0;
+  border-radius: 50%;
+
+  background:
+    rgba(255, 255, 255, 0.035);
+
+  color:
+    rgba(212, 222, 227, 0.76);
+
+  font-size: 1rem;
+
+  cursor: pointer;
+}
+
+
+.school2-search-clear:hover {
+  color: #efb355;
+
+  background:
+    rgba(229, 164, 66, 0.08);
+}
+
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.school2-error {
+  margin:
+    -2px
+    0
+    12px;
+
+  padding:
+    8px
+    11px;
+
+  border:
+    1px solid
+    rgba(235, 112, 112, 0.34);
+
+  border-radius: 8px;
+
+  background:
+    rgba(130, 39, 39, 0.18);
+
+  color: #efadad;
+
+  font-size: 0.63rem;
+
+  line-height: 1.35;
+}
+
+
+/* =========================================================
+   LIST
+   ========================================================= */
+
+.school2-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 9px;
+
+  min-height: 260px;
+  max-height: 315px;
+
+  padding-right: 4px;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  scrollbar-width: thin;
+
+  scrollbar-color:
+    rgba(222, 160, 64, 0.42)
+    transparent;
+}
+
+
+.school2-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+
+.school2-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+
+.school2-list::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(238, 181, 86, 0.56),
+      rgba(176, 109, 31, 0.34)
+    );
+}
+
+
+/* =========================================================
+   SCHOOL CARD
+   ========================================================= */
+
+.school2-card {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns:
+    25px
+    48px
+    minmax(0, 1fr)
+    26px;
+
+  align-items: center;
+
+  gap: 11px;
+
+  flex: 0 0 auto;
+
+  width: 100%;
+  min-height: 68px;
+
+  padding:
+    8px
+    13px;
+
+  overflow: hidden;
+
+  border:
+    1px solid
+    rgba(113, 142, 158, 0.37);
+
+  border-radius: 11px;
+
+  background:
+    linear-gradient(
+      100deg,
+      rgba(7, 28, 40, 0.90),
+      rgba(2, 17, 28, 0.95)
+    );
+
+  color: inherit;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  box-shadow:
+    inset 0 1px 0
+    rgba(255, 255, 255, 0.025);
+
+  transition:
+    transform 150ms ease,
+    border-color 150ms ease,
+    background 150ms ease,
+    box-shadow 150ms ease;
+}
+
+
+.school2-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 125px;
+  height: 100%;
+
+  opacity: 0;
+
+  background:
+    radial-gradient(
+      circle at left center,
+      rgba(238, 178, 81, 0.12),
+      transparent 72%
+    );
+
+  transition:
+    opacity 160ms ease;
+}
+
+
+.school2-card:hover {
+  transform:
+    translateY(-1px);
+
+  border-color:
+    rgba(226, 169, 78, 0.58);
+
+  background:
+    linear-gradient(
+      100deg,
+      rgba(15, 35, 44, 0.96),
+      rgba(2, 17, 28, 0.98)
+    );
+}
+
+
+.school2-card:hover::before {
+  opacity: 1;
+}
+
+
+.school2-card.is-selected {
+  border-color:
+    rgba(255, 207, 111, 0.94);
+
+  background:
+    linear-gradient(
+      100deg,
+      rgba(54, 45, 25, 0.57),
+      rgba(9, 29, 39, 0.97) 38%,
+      rgba(2, 17, 28, 0.98)
+    );
+
+  box-shadow:
+    inset 0 1px 0
+    rgba(255, 242, 204, 0.10),
+
+    0 7px 24px
+    rgba(0, 0, 0, 0.23),
+
+    0 0 20px
+    rgba(231, 166, 66, 0.07);
+}
+
+
+.school2-card.is-selected::before {
+  opacity: 1;
+}
+
+
+/* =========================================================
+   RADIO
+   ========================================================= */
+
+.school2-radio {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+
+  place-items: center;
+
+  width: 21px;
+  height: 21px;
+
+  border:
+    1.5px solid
+    rgba(137, 160, 173, 0.69);
+
+  border-radius: 50%;
+
+  background:
+    rgba(1, 13, 21, 0.74);
+}
+
+
+.school2-radio > span {
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: transparent;
+}
+
+
+.school2-card.is-selected
+.school2-radio {
+  border-color: #efb658;
+}
+
+
+.school2-card.is-selected
+.school2-radio > span {
+  background:
+    linear-gradient(
+      145deg,
+      #fff0ba,
+      #df9836
+    );
+
+  box-shadow:
+    0 0 9px
+    rgba(238, 174, 72, 0.52);
+}
+
+
+/* =========================================================
+   GOLD SCHOOL ICON
+   ========================================================= */
+
+.school2-card-icon {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 45px;
+  height: 45px;
+
+  border-radius: 11px;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(231, 166, 64, 0.10),
+      rgba(3, 18, 27, 0.08) 72%
+    );
+}
+
+
+.school2-card-icon img {
+  display: block;
+
+  width: 41px;
+  min-width: 41px;
+  max-width: 41px;
+
+  height: 41px;
+  min-height: 41px;
+  max-height: 41px;
+
+  object-fit: contain;
+
+  filter:
+    drop-shadow(
+      0 4px 5px
+      rgba(0, 0, 0, 0.48)
+    )
+    drop-shadow(
+      0 0 5px
+      rgba(232, 167, 64, 0.16)
+    );
+}
+
+
+/* =========================================================
+   SCHOOL COPY
+   This is the main typography fix.
+   ========================================================= */
+
+.school2-card-copy {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  gap: 6px;
+
+  min-width: 0;
+}
+
+
+.school2-card-copy > strong {
+  display: block;
+
+  width: 100%;
+
+  overflow: hidden;
+
+  color: #f7f3e9;
+
+  font-family:
+    Inter,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  font-size: 0.83rem;
+
+  font-weight: 650;
+
+  line-height: 1.18;
+
+  letter-spacing: 0.008em;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+
+  text-shadow:
+    0 1px 4px
+    rgba(0, 0, 0, 0.35);
+}
+
+
+.school2-card-meta {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  min-width: 0;
+
+  color:
+    rgba(168, 190, 202, 0.74);
+
+  font-family:
+    Inter,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  font-size: 0.61rem;
+
+  font-weight: 500;
+
+  line-height: 1;
+}
+
+
+.school2-card-meta > span {
+  display: block;
+
+  white-space: nowrap;
+}
+
+
+.school2-card-meta > i {
+  display: block;
+
+  flex: 0 0 1px;
+
+  width: 1px;
+  height: 11px;
+
+  background:
+    rgba(224, 173, 88, 0.28);
+}
+
+
+/* =========================================================
+   CARD ARROW
+   ========================================================= */
+
+.school2-card-arrow {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+
+  place-items: center;
+
+  width: 26px;
+  height: 26px;
+
+  color:
+    rgba(199, 213, 220, 0.72);
+
+  transition:
+    color 150ms ease,
+    transform 150ms ease;
+}
+
+
+.school2-card-arrow svg {
+  width: 17px;
+  height: 17px;
+}
+
+
+.school2-card:hover
+.school2-card-arrow {
+  color: #efb457;
+
+  transform:
+    translateX(2px);
+}
+
+
+.school2-card.is-selected
+.school2-card-arrow {
+  color: #f2b957;
+}
+
+
+/* =========================================================
+   EMPTY / LOADING
+   ========================================================= */
+
+.school2-state {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  min-height: 245px;
+
+  padding: 24px;
+
+  text-align: center;
+
+  color:
+    rgba(179, 199, 209, 0.73);
+}
+
+
+.school2-state > img {
+  display: block;
+
+  width: 64px;
+  height: 64px;
+
+  margin-bottom: 10px;
+
+  object-fit: contain;
+
+  opacity: 0.76;
+}
+
+
+.school2-state strong {
+  margin-bottom: 6px;
+
+  color: #fff6e6;
+
+  font-size: 0.75rem;
+}
+
+
+.school2-state p {
+  max-width: 330px;
+
+  margin: 0;
+
+  font-size: 0.62rem;
+
+  line-height: 1.48;
+}
+
+
+.school2-loader {
+  width: 31px;
+  height: 31px;
+
+  margin-bottom: 13px;
+
+  border:
+    2px solid
+    rgba(233, 175, 82, 0.17);
+
+  border-top-color: #edb254;
+
+  border-radius: 50%;
+
+  animation:
+    school2-spin
+    0.75s
+    linear
+    infinite;
+}
+
+
+@keyframes school2-spin {
+  to {
+    transform:
+      rotate(360deg);
+  }
+}
+
+
+.school2-retry {
+  margin-top: 11px;
+
+  padding:
+    7px
+    15px;
+
+  border:
+    1px solid
+    rgba(231, 171, 76, 0.5);
+
+  border-radius: 8px;
+
+  background:
+    rgba(226, 160, 61, 0.07);
+
+  color: #eeb157;
+
+  font: inherit;
+
+  font-size: 0.61rem;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   ACTIONS
+   ========================================================= */
+
+.school2-actions {
+  display: grid;
+
+  grid-template-columns:
+    0.82fr
+    1.18fr;
+
+  gap: 11px;
+
+  margin-top: 16px;
+}
+
+
+.school2-secondary,
+.school2-primary {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  min-height: 47px;
+
+  padding:
+    0
+    18px;
+
+  border-radius: 9px;
+
+  font-family:
+    Inter,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  font-size: 0.69rem;
+
+  font-weight: 750;
+
+  cursor: pointer;
+
+  transition:
+    transform 150ms ease,
+    border-color 150ms ease,
+    box-shadow 150ms ease,
+    opacity 150ms ease;
+}
+
+
+.school2-secondary {
+  border:
+    1px solid
+    rgba(225, 165, 68, 0.57);
+
+  background:
+    rgba(2, 16, 26, 0.88);
+
+  color:
+    rgba(245, 240, 228, 0.94);
+}
+
+
+.school2-secondary:hover:not(:disabled) {
+  transform:
+    translateY(-1px);
+
+  border-color:
+    rgba(246, 199, 116, 0.84);
+}
+
+
+.school2-primary {
+  border:
+    1px solid
+    #ffe2a2;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffedb8,
+      #f8d17f 35%,
+      #edaf4f 70%,
+      #da8a2d
+    );
+
+  color: #07131b;
+
+  box-shadow:
+    inset 0 1px 0
+    rgba(255, 255, 255, 0.86),
+
+    0 9px 24px
+    rgba(218, 146, 42, 0.18);
+}
+
+
+.school2-primary:hover:not(:disabled) {
+  transform:
+    translateY(-1px);
+
+  box-shadow:
+    0 12px 29px
+    rgba(218, 147, 43, 0.25);
+}
+
+
+.school2-primary:disabled,
+.school2-secondary:disabled {
+  cursor: not-allowed;
+}
+
+
+.school2-primary:disabled {
+  border-color:
+    rgba(124, 143, 154, 0.27);
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(70, 86, 96, 0.34),
+      rgba(31, 48, 58, 0.44)
+    );
+
+  color:
+    rgba(160, 176, 184, 0.44);
+
+  box-shadow: none;
+}
+
+
+.school2-secondary svg,
+.school2-primary svg {
+  width: 16px;
+  height: 16px;
+}
+
+
+/* =========================================================
+   SHORT LAPTOP
+   ========================================================= */
+
+@media (max-height: 820px) {
+
+  .school2-page {
+    min-height: 620px;
+  }
+
+
+  .school2-brand {
+    top: 24px;
+  }
+
+
+  .school2-brand-mark {
+    width: 43px;
+    min-width: 43px;
+    max-width: 43px;
+
+    height: 43px;
+    min-height: 43px;
+    max-height: 43px;
+  }
+
+
+  .school2-brand-name {
+    font-size: 0.94rem;
+  }
+
+
+  .school2-story-copy {
+    top: 92px;
+  }
+
+
+  .school2-story-copy h1 {
+    font-size:
+      clamp(
+        2.35rem,
+        2.9vw,
+        3.15rem
+      );
+  }
+
+
+  .school2-description {
+    margin-top: 13px;
+
+    font-size: 0.72rem;
+  }
+
+
+  .school2-feature-strip {
+    top: 39.5%;
+
+    min-height: 74px;
+
+    padding:
+      7px
+      10px;
+  }
+
+
+  .school2-feature {
+    grid-template-columns:
+      48px
+      minmax(0, 1fr);
+
+    padding:
+      2px
+      7px;
+  }
+
+
+  .school2-feature-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+
+  .school2-feature-icon img {
+    width: 43px;
+    height: 43px;
+  }
+
+
+  .school2-feature strong {
+    font-size: 0.59rem;
+  }
+
+
+  .school2-feature p {
+    font-size: 0.46rem;
+  }
+
+
+  .school2-main {
+    padding:
+      72px
+      30px
+      21px;
+  }
+
+
+  .school2-panel-inner {
+    padding:
+      17px
+      28px
+      18px;
+  }
+
+
+  .school2-divider {
+    margin:
+      11px
+      0
+      13px;
+  }
+
+
+  .school2-header {
+    margin-bottom: 12px;
+  }
+
+
+  .school2-header h2 {
+    font-size: 1.92rem;
+  }
+
+
+  .school2-header p {
+    font-size: 0.62rem;
+  }
+
+
+  .school2-search {
+    height: 44px;
+
+    margin-bottom: 10px;
+  }
+
+
+  .school2-search input {
+    height: 42px;
+
+    font-size: 0.72rem;
+  }
+
+
+  .school2-list {
+    min-height: 210px;
+    max-height: 245px;
+
+    gap: 7px;
+  }
+
+
+  .school2-card {
+    min-height: 56px;
+
+    grid-template-columns:
+      23px
+      40px
+      minmax(0, 1fr)
+      24px;
+
+    gap: 8px;
+
+    padding:
+      6px
+      11px;
+  }
+
+
+  .school2-card-icon {
+    width: 37px;
+    height: 37px;
+  }
+
+
+  .school2-card-icon img {
+    width: 34px;
+    min-width: 34px;
+    max-width: 34px;
+
+    height: 34px;
+    min-height: 34px;
+    max-height: 34px;
+  }
+
+
+  .school2-card-copy {
+    gap: 4px;
+  }
+
+
+  .school2-card-copy > strong {
+    font-size: 0.73rem;
+  }
+
+
+  .school2-card-meta {
+    font-size: 0.55rem;
+  }
+
+
+  .school2-actions {
+    margin-top: 11px;
+  }
+
+
+  .school2-secondary,
+  .school2-primary {
+    min-height: 41px;
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+  .school2-page {
+    display: block;
+
+    height: auto;
+    min-height: 100svh;
+
+    overflow-y: auto;
+  }
+
+
+  .school2-background,
+  .school2-overlay,
+  .school2-vignette {
+    position: fixed;
+  }
+
+
+  .school2-overlay {
+    background:
+      rgba(1, 9, 16, 0.86);
+  }
+
+
+  .school2-story {
+    display: none;
+  }
+
+
+  .school2-main {
+    min-height: 100svh;
+
+    padding:
+      88px
+      22px
+      28px;
+  }
+
+
+  .school2-main::before {
+    background:
+      rgba(1, 10, 17, 0.42);
+  }
+
+
+  .school2-top-back {
+    left: 22px;
+  }
+
+
+  .school2-language {
+    right: 22px;
+  }
+
+
+  .school2-panel {
+    width:
+      min(
+        620px,
+        100%
+      );
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .school2-main {
+    padding:
+      82px
+      12px
+      22px;
+  }
+
+
+  .school2-panel-inner {
+    padding:
+      20px
+      17px;
+  }
+
+
+  .school2-panel .resynq-step-item {
+    min-width: 69px;
+  }
+
+
+  .school2-panel .resynq-step-label {
+    max-width: 70px;
+
+    white-space: normal;
+
+    font-size: 0.46rem;
+  }
+
+
+  .school2-header h2 {
+    font-size: 1.82rem;
+  }
+
+
+  .school2-list {
+    max-height: 360px;
+  }
+
+
+  .school2-card {
+    grid-template-columns:
+      22px
+      38px
+      minmax(0, 1fr)
+      22px;
+
+    gap: 8px;
+
+    padding:
+      8px
+      9px;
+  }
+
+
+  .school2-card-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+
+  .school2-card-icon img {
+    width: 32px;
+    min-width: 32px;
+    max-width: 32px;
+
+    height: 32px;
+    min-height: 32px;
+    max-height: 32px;
+  }
+
+
+  .school2-card-copy > strong {
+    font-size: 0.72rem;
+  }
+
+
+  .school2-card-meta {
+    font-size: 0.52rem;
+  }
+
+
+  .school2-actions {
+    grid-template-columns: 1fr;
+  }
+
+
+  .school2-primary {
+    order: 1;
+  }
+
+
+  .school2-secondary {
+    order: 2;
+  }
+
+}

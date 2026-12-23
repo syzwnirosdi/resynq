@@ -1,0 +1,148 @@
+.resynq-language-toggle {
+  width: 145px;
+  height: 48px;
+
+  display: grid;
+  grid-template-columns:
+    repeat(
+      2,
+      1fr
+    );
+
+  align-items: center;
+
+  padding: 4px;
+
+  border:
+    1px solid
+    rgba(
+      224,
+      172,
+      61,
+      0.78
+    );
+
+  border-radius: 999px;
+
+  background:
+    rgba(
+      3,
+      18,
+      32,
+      0.62
+    );
+
+  backdrop-filter:
+    blur(14px);
+
+  -webkit-backdrop-filter:
+    blur(14px);
+
+  box-shadow:
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.06
+    );
+}
+
+
+.resynq-language-toggle button {
+  width: 100%;
+  height: 38px;
+
+  border: 0;
+
+  border-radius: 999px;
+
+  color:
+    rgba(
+      255,
+      255,
+      255,
+      0.78
+    );
+
+  background:
+    transparent;
+
+  font-family:
+    "Inter",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 180ms ease,
+    color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+
+.resynq-language-toggle
+button:hover {
+  color: #f5d477;
+}
+
+
+.resynq-language-toggle
+button.active {
+  color: #11171c;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffe49c,
+      #efba4b
+    );
+
+  box-shadow:
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.8
+    ),
+    0
+    4px
+    13px
+    rgba(
+      190,
+      128,
+      22,
+      0.24
+    );
+}
+
+
+.resynq-language-toggle
+button:active {
+  transform:
+    scale(0.97);
+}
+
+
+.resynq-language-toggle
+button:focus-visible {
+  outline:
+    2px solid #f4d274;
+
+  outline-offset:
+    2px;
+}

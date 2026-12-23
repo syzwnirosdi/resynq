@@ -1,0 +1,2357 @@
+/* ============================================================
+   RESYNQ SCHOOL SELECTION
+   PREMIUM CREAM + GOLD REFINEMENT
+
+   DESIGN ONLY
+   ------------------------------------------------------------
+   - No API changes
+   - No authentication changes
+   - No database changes
+   - No routing changes
+   - No registration logic changes
+
+   This file intentionally targets only .school2-page
+   ============================================================ */
+
+
+/* ============================================================
+   DESIGN TOKENS
+   ============================================================ */
+
+.school2-page {
+  --school2-cream:
+    #fffaf3;
+
+  --school2-cream-soft:
+    #f9f1e7;
+
+  --school2-cream-warm:
+    #f5e8d7;
+
+  --school2-paper:
+    #fffdf9;
+
+  --school2-ink:
+    #10263a;
+
+  --school2-ink-soft:
+    #34485a;
+
+  --school2-muted:
+    #73808b;
+
+  --school2-gold:
+    #c98520;
+
+  --school2-gold-medium:
+    #dda13c;
+
+  --school2-gold-light:
+    #f4c86d;
+
+  --school2-gold-pale:
+    #ffe7a1;
+
+  --school2-gold-deep:
+    #9d5d11;
+
+  --school2-border:
+    rgba(
+      168,
+      111,
+      31,
+      0.27
+    );
+
+  --school2-soft-border:
+    rgba(
+      96,
+      75,
+      51,
+      0.15
+    );
+}
+
+
+/* ============================================================
+   MAIN RIGHT SIDE
+
+   Keep the existing image and layout.
+   This only softens the right-side treatment.
+   ============================================================ */
+
+.school2-main {
+  isolation:
+    isolate;
+}
+
+
+/* softer transition from image to right content */
+
+.school2-main::before {
+  content:
+    "";
+
+  position:
+    absolute;
+
+  inset:
+    0;
+
+  z-index:
+    -1;
+
+  pointer-events:
+    none;
+
+  background:
+    linear-gradient(
+      90deg,
+
+      rgba(
+        7,
+        18,
+        30,
+        0.02
+      )
+      0%,
+
+      rgba(
+        7,
+        18,
+        30,
+        0.14
+      )
+      25%,
+
+      rgba(
+        7,
+        18,
+        30,
+        0.42
+      )
+      70%,
+
+      rgba(
+        7,
+        18,
+        30,
+        0.72
+      )
+      100%
+    );
+}
+
+
+/* ============================================================
+   TOP BACK BUTTON
+   ============================================================ */
+
+.school2-top-back {
+  width:
+    50px !important;
+
+  height:
+    50px !important;
+
+  display:
+    grid !important;
+
+  place-items:
+    center !important;
+
+  padding:
+    0 !important;
+
+  border:
+    1px solid
+    rgba(
+      190,
+      135,
+      54,
+      0.23
+    ) !important;
+
+  border-radius:
+    50% !important;
+
+  color:
+    #1c3040 !important;
+
+  background:
+    linear-gradient(
+      145deg,
+      #fffdf8,
+      #f7efe6
+    ) !important;
+
+  box-shadow:
+    0
+    8px
+    24px
+    rgba(
+      2,
+      10,
+      18,
+      0.16
+    ),
+
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.95
+    ) !important;
+
+  transition:
+    transform
+    160ms
+    ease,
+    border-color
+    160ms
+    ease,
+    box-shadow
+    160ms
+    ease !important;
+}
+
+
+.school2-top-back:hover {
+  transform:
+    translateY(
+      -2px
+    );
+
+  border-color:
+    rgba(
+      201,
+      133,
+      32,
+      0.55
+    ) !important;
+
+  box-shadow:
+    0
+    12px
+    28px
+    rgba(
+      2,
+      10,
+      18,
+      0.19
+    ) !important;
+}
+
+
+.school2-top-back svg {
+  width:
+    19px;
+
+  height:
+    19px;
+}
+
+
+/* ============================================================
+   LANGUAGE TOGGLE
+   ============================================================ */
+
+.school2-language
+.resynq-language-toggle {
+  width:
+    150px !important;
+
+  height:
+    48px !important;
+
+  padding:
+    4px !important;
+
+  border:
+    1px solid
+    rgba(
+      190,
+      126,
+      31,
+      0.34
+    ) !important;
+
+  border-radius:
+    999px !important;
+
+  background:
+    rgba(
+      255,
+      252,
+      247,
+      0.96
+    ) !important;
+
+  box-shadow:
+    0
+    8px
+    24px
+    rgba(
+      4,
+      12,
+      22,
+      0.13
+    ),
+
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.96
+    ) !important;
+
+  backdrop-filter:
+    blur(
+      15px
+    ) !important;
+
+  -webkit-backdrop-filter:
+    blur(
+      15px
+    ) !important;
+}
+
+
+.school2-language
+.resynq-language-button {
+  height:
+    38px !important;
+
+  border-radius:
+    999px !important;
+
+  color:
+    #293744 !important;
+
+  font-size:
+    0.75rem !important;
+
+  font-weight:
+    800 !important;
+}
+
+
+.school2-language
+.resynq-language-button.active {
+  color:
+    #111b22 !important;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffe6a1
+      0%,
+      #f6c866
+      42%,
+      #d99128
+      100%
+    ) !important;
+
+  box-shadow:
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.88
+    ),
+
+    0
+    5px
+    13px
+    rgba(
+      191,
+      118,
+      24,
+      0.22
+    ) !important;
+}
+
+
+/* ============================================================
+   MAIN CREAM CARD
+   ============================================================ */
+
+.school2-panel {
+  position:
+    relative !important;
+
+  width:
+    min(
+      100%,
+      670px
+    ) !important;
+
+  overflow:
+    hidden !important;
+
+  border:
+    1px solid
+    rgba(
+      218,
+      157,
+      69,
+      0.61
+    ) !important;
+
+  border-radius:
+    31px !important;
+
+  color:
+    var(
+      --school2-ink
+    ) !important;
+
+  background:
+    linear-gradient(
+      145deg,
+
+      rgba(
+        255,
+        253,
+        249,
+        0.995
+      )
+      0%,
+
+      rgba(
+        252,
+        246,
+        239,
+        0.995
+      )
+      52%,
+
+      rgba(
+        248,
+        238,
+        226,
+        0.995
+      )
+      100%
+    ) !important;
+
+  box-shadow:
+    0
+    38px
+    90px
+    rgba(
+      0,
+      0,
+      0,
+      0.25
+    ),
+
+    0
+    10px
+    32px
+    rgba(
+      142,
+      88,
+      22,
+      0.10
+    ),
+
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.98
+    ) !important;
+
+  backdrop-filter:
+    blur(
+      20px
+    );
+
+  -webkit-backdrop-filter:
+    blur(
+      20px
+    );
+}
+
+
+/* subtle warm halo */
+
+.school2-panel::before {
+  content:
+    "";
+
+  position:
+    absolute;
+
+  top:
+    -175px;
+
+  right:
+    -150px;
+
+  width:
+    400px;
+
+  height:
+    310px;
+
+  border-radius:
+    50%;
+
+  pointer-events:
+    none;
+
+  background:
+    radial-gradient(
+      circle,
+
+      rgba(
+        243,
+        185,
+        72,
+        0.12
+      )
+      0%,
+
+      rgba(
+        243,
+        185,
+        72,
+        0.05
+      )
+      43%,
+
+      transparent
+      72%
+    );
+}
+
+
+/* decorative gold line waves */
+
+.school2-panel::after {
+  content:
+    "";
+
+  position:
+    absolute;
+
+  top:
+    -32px;
+
+  right:
+    -58px;
+
+  width:
+    310px;
+
+  height:
+    130px;
+
+  pointer-events:
+    none;
+
+  opacity:
+    0.52;
+
+  transform:
+    rotate(
+      8deg
+    );
+
+  background:
+    repeating-radial-gradient(
+      ellipse
+      at
+      50%
+      100%,
+
+      transparent
+      0px,
+
+      transparent
+      7px,
+
+      rgba(
+        207,
+        142,
+        39,
+        0.46
+      )
+      8px,
+
+      rgba(
+        207,
+        142,
+        39,
+        0.46
+      )
+      9px
+    );
+
+  mask-image:
+    linear-gradient(
+      135deg,
+      transparent,
+      #000
+      22%,
+      #000
+      73%,
+      transparent
+    );
+
+  -webkit-mask-image:
+    linear-gradient(
+      135deg,
+      transparent,
+      #000
+      22%,
+      #000
+      73%,
+      transparent
+    );
+}
+
+
+/* ============================================================
+   PANEL CONTENT
+   ============================================================ */
+
+.school2-panel-inner {
+  position:
+    relative;
+
+  z-index:
+    2;
+
+  padding:
+    31px
+    39px
+    30px !important;
+}
+
+
+/* ============================================================
+   STEPPER
+   ============================================================ */
+
+.school2-stepper {
+  position:
+    relative;
+
+  z-index:
+    5;
+}
+
+
+.school2-panel
+.resynq-step-label {
+  color:
+    #6e7880 !important;
+
+  font-size:
+    0.56rem !important;
+
+  font-weight:
+    650 !important;
+}
+
+
+.school2-panel
+.resynq-step-item.active
+.resynq-step-label,
+.school2-panel
+.resynq-step-label.active {
+  color:
+    #8f560e !important;
+
+  font-weight:
+    800 !important;
+}
+
+
+.school2-panel
+.resynq-step-circle {
+  width:
+    34px !important;
+
+  height:
+    34px !important;
+
+  color:
+    #263847 !important;
+
+  border:
+    1px solid
+    rgba(
+      93,
+      83,
+      70,
+      0.25
+    ) !important;
+
+  background:
+    linear-gradient(
+      145deg,
+      #fffefa,
+      #f3eee8
+    ) !important;
+
+  box-shadow:
+    0
+    4px
+    10px
+    rgba(
+      0,
+      0,
+      0,
+      0.08
+    ) !important;
+}
+
+
+.school2-panel
+.resynq-step-circle.active,
+.school2-panel
+.resynq-step-item.active
+.resynq-step-circle {
+  color:
+    #17222a !important;
+
+  border-color:
+    #d49631 !important;
+
+  background:
+    linear-gradient(
+      145deg,
+      #ffe7a4,
+      #f6c45e
+      42%,
+      #db942c
+    ) !important;
+
+  box-shadow:
+    0
+    6px
+    16px
+    rgba(
+      186,
+      110,
+      18,
+      0.25
+    ),
+
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.82
+    ) !important;
+}
+
+
+.school2-panel
+.resynq-step-line::before {
+  background:
+    linear-gradient(
+      90deg,
+
+      rgba(
+        192,
+        145,
+        83,
+        0.22
+      ),
+
+      rgba(
+        172,
+        122,
+        53,
+        0.48
+      ),
+
+      rgba(
+        192,
+        145,
+        83,
+        0.22
+      )
+    ) !important;
+}
+
+
+/* ============================================================
+   DIVIDER
+   ============================================================ */
+
+.school2-divider {
+  margin:
+    15px
+    0
+    18px !important;
+
+  background:
+    linear-gradient(
+      90deg,
+
+      transparent,
+
+      rgba(
+        184,
+        119,
+        33,
+        0.22
+      ),
+
+      transparent
+    ) !important;
+}
+
+
+/* ============================================================
+   TITLE
+   ============================================================ */
+
+.school2-header {
+  margin-bottom:
+    16px !important;
+}
+
+
+.school2-header h2 {
+  margin:
+    0
+    0
+    8px !important;
+
+  color:
+    #11283c !important;
+
+  font-family:
+    "Cormorant Garamond",
+    Georgia,
+    "Times New Roman",
+    serif !important;
+
+  font-size:
+    clamp(
+      2.25rem,
+      2.65vw,
+      3rem
+    ) !important;
+
+  font-weight:
+    700 !important;
+
+  line-height:
+    0.98 !important;
+
+  letter-spacing:
+    -0.035em !important;
+
+  text-shadow:
+    none !important;
+}
+
+
+.school2-header p {
+  margin:
+    0 !important;
+
+  color:
+    #65717c !important;
+
+  font-size:
+    0.75rem !important;
+
+  font-weight:
+    500 !important;
+
+  line-height:
+    1.55 !important;
+}
+
+
+.school2-header p strong {
+  color:
+    #9f6112 !important;
+
+  font-weight:
+    800 !important;
+}
+
+
+/* ============================================================
+   SEARCH
+   ============================================================ */
+
+.school2-search {
+  height:
+    55px !important;
+
+  margin-bottom:
+    13px !important;
+
+  border:
+    1px solid
+    rgba(
+      200,
+      130,
+      30,
+      0.70
+    ) !important;
+
+  border-radius:
+    14px !important;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.73
+    ) !important;
+
+  box-shadow:
+    0
+    7px
+    20px
+    rgba(
+      100,
+      64,
+      22,
+      0.055
+    ),
+
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.98
+    ) !important;
+}
+
+
+.school2-search:focus-within {
+  border-color:
+    #c77c16 !important;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.95
+    ) !important;
+
+  box-shadow:
+    0
+    0
+    0
+    3px
+    rgba(
+      202,
+      132,
+      29,
+      0.09
+    ),
+
+    0
+    8px
+    23px
+    rgba(
+      109,
+      66,
+      18,
+      0.07
+    ) !important;
+}
+
+
+.school2-search-icon {
+  flex:
+    0
+    0
+    58px !important;
+
+  height:
+    31px !important;
+
+  color:
+    #b76d0f !important;
+
+  border-right:
+    1px solid
+    rgba(
+      167,
+      106,
+      31,
+      0.18
+    ) !important;
+}
+
+
+.school2-search-icon svg {
+  width:
+    20px !important;
+
+  height:
+    20px !important;
+}
+
+
+.school2-search input {
+  height:
+    53px !important;
+
+  color:
+    #243440 !important;
+
+  font-size:
+    0.79rem !important;
+
+  font-weight:
+    550 !important;
+}
+
+
+.school2-search input::placeholder {
+  color:
+    #91979d !important;
+}
+
+
+.school2-search-clear {
+  background:
+    rgba(
+      119,
+      93,
+      58,
+      0.06
+    ) !important;
+
+  color:
+    #7d7062 !important;
+}
+
+
+.school2-search-clear:hover {
+  color:
+    #ad670e !important;
+
+  background:
+    rgba(
+      188,
+      120,
+      28,
+      0.10
+    ) !important;
+}
+
+
+/* ============================================================
+   ERROR
+   ============================================================ */
+
+.school2-error {
+  border:
+    1px solid
+    rgba(
+      181,
+      75,
+      75,
+      0.22
+    ) !important;
+
+  color:
+    #984747 !important;
+
+  background:
+    rgba(
+      207,
+      76,
+      76,
+      0.07
+    ) !important;
+}
+
+
+/* ============================================================
+   LIST
+   ============================================================ */
+
+.school2-list {
+  gap:
+    8px !important;
+
+  min-height:
+    260px !important;
+
+  max-height:
+    310px !important;
+
+  padding-right:
+    8px !important;
+
+  scrollbar-width:
+    thin;
+
+  scrollbar-color:
+    #c98520
+    rgba(
+      170,
+      129,
+      77,
+      0.11
+    ) !important;
+}
+
+
+.school2-list::-webkit-scrollbar {
+  width:
+    6px !important;
+}
+
+
+.school2-list::-webkit-scrollbar-track {
+  border-radius:
+    999px;
+
+  background:
+    rgba(
+      143,
+      106,
+      61,
+      0.08
+    ) !important;
+}
+
+
+.school2-list::-webkit-scrollbar-thumb {
+  border-radius:
+    999px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #e9b64f,
+      #ba7117
+    ) !important;
+
+  box-shadow:
+    0
+    2px
+    6px
+    rgba(
+      123,
+      71,
+      14,
+      0.18
+    );
+}
+
+
+/* ============================================================
+   SCHOOL CARD
+   ============================================================ */
+
+.school2-card {
+  grid-template-columns:
+    27px
+    50px
+    minmax(
+      0,
+      1fr
+    )
+    28px !important;
+
+  gap:
+    11px !important;
+
+  min-height:
+    69px !important;
+
+  padding:
+    8px
+    14px !important;
+
+  border:
+    1px solid
+    rgba(
+      104,
+      89,
+      72,
+      0.17
+    ) !important;
+
+  border-radius:
+    14px !important;
+
+  color:
+    var(
+      --school2-ink
+    ) !important;
+
+  background:
+    linear-gradient(
+      110deg,
+
+      rgba(
+        255,
+        255,
+        255,
+        0.86
+      ),
+
+      rgba(
+        250,
+        246,
+        240,
+        0.94
+      )
+    ) !important;
+
+  box-shadow:
+    0
+    5px
+    14px
+    rgba(
+      63,
+      43,
+      21,
+      0.045
+    ),
+
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.98
+    ) !important;
+
+  transition:
+    transform
+    160ms
+    ease,
+    border-color
+    160ms
+    ease,
+    background
+    160ms
+    ease,
+    box-shadow
+    160ms
+    ease !important;
+}
+
+
+.school2-card:hover {
+  transform:
+    translateY(
+      -1px
+    );
+
+  border-color:
+    rgba(
+      193,
+      126,
+      29,
+      0.48
+    ) !important;
+
+  background:
+    #fffaf2 !important;
+
+  box-shadow:
+    0
+    8px
+    19px
+    rgba(
+      107,
+      67,
+      20,
+      0.075
+    ) !important;
+}
+
+
+/* selected card */
+
+.school2-card.is-selected {
+  border-color:
+    #c7821f !important;
+
+  background:
+    linear-gradient(
+      110deg,
+      #fff9e8,
+      #fae9be
+    ) !important;
+
+  box-shadow:
+    0
+    10px
+    24px
+    rgba(
+      166,
+      97,
+      12,
+      0.13
+    ),
+
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.85
+    ) !important;
+}
+
+
+/* ============================================================
+   RADIO
+   ============================================================ */
+
+.school2-radio {
+  width:
+    24px !important;
+
+  height:
+    24px !important;
+
+  border:
+    1.5px solid
+    rgba(
+      91,
+      91,
+      85,
+      0.34
+    ) !important;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.8
+    ) !important;
+}
+
+
+.school2-card.is-selected
+.school2-radio {
+  border-color:
+    #bb7218 !important;
+
+  background:
+    #fff8eb !important;
+}
+
+
+.school2-card.is-selected
+.school2-radio span {
+  background:
+    linear-gradient(
+      145deg,
+      #efbc59,
+      #b86a12
+    ) !important;
+}
+
+
+/* ============================================================
+   SCHOOL ICON
+   ============================================================ */
+
+.school2-card-icon {
+  width:
+    46px !important;
+
+  height:
+    46px !important;
+
+  border:
+    0 !important;
+
+  background:
+    transparent !important;
+
+  box-shadow:
+    none !important;
+}
+
+
+.school2-card-icon img {
+  width:
+    43px !important;
+
+  min-width:
+    43px !important;
+
+  max-width:
+    43px !important;
+
+  height:
+    43px !important;
+
+  min-height:
+    43px !important;
+
+  max-height:
+    43px !important;
+
+  object-fit:
+    contain !important;
+
+  filter:
+    drop-shadow(
+      0
+      4px
+      6px
+      rgba(
+        176,
+        103,
+        18,
+        0.16
+      )
+    ) !important;
+}
+
+
+/* ============================================================
+   SCHOOL COPY
+   ============================================================ */
+
+.school2-card-copy {
+  gap:
+    5px !important;
+}
+
+
+.school2-card-copy > strong {
+  color:
+    #10263a !important;
+
+  font-size:
+    0.78rem !important;
+
+  font-weight:
+    800 !important;
+
+  letter-spacing:
+    -0.01em !important;
+
+  text-shadow:
+    none !important;
+}
+
+
+.school2-card-meta {
+  color:
+    #73808a !important;
+
+  font-size:
+    0.58rem !important;
+
+  font-weight:
+    550 !important;
+}
+
+
+.school2-card-meta i {
+  background:
+    rgba(
+      116,
+      95,
+      70,
+      0.28
+    ) !important;
+}
+
+
+.school2-card-arrow {
+  color:
+    #263f50 !important;
+}
+
+
+.school2-card:hover
+.school2-card-arrow,
+.school2-card.is-selected
+.school2-card-arrow {
+  color:
+    #a9650e !important;
+}
+
+
+/* ============================================================
+   EMPTY / LOADING STATE
+   ============================================================ */
+
+.school2-state {
+  color:
+    #61707c !important;
+}
+
+
+.school2-state strong {
+  color:
+    #1d3344 !important;
+}
+
+
+.school2-state p {
+  color:
+    #75818b !important;
+}
+
+
+.school2-state img {
+  filter:
+    drop-shadow(
+      0
+      4px
+      10px
+      rgba(
+        180,
+        103,
+        16,
+        0.14
+      )
+    ) !important;
+}
+
+
+.school2-loader {
+  border-color:
+    rgba(
+      170,
+      110,
+      27,
+      0.15
+    ) !important;
+
+  border-top-color:
+    #c67e1d !important;
+}
+
+
+.school2-retry {
+  border-color:
+    rgba(
+      190,
+      120,
+      23,
+      0.5
+    ) !important;
+
+  color:
+    #96580d !important;
+
+  background:
+    rgba(
+      255,
+      250,
+      240,
+      0.84
+    ) !important;
+}
+
+
+/* ============================================================
+   ACTIONS
+   ============================================================ */
+
+.school2-actions {
+  grid-template-columns:
+    0.88fr
+    1.12fr !important;
+
+  gap:
+    15px !important;
+
+  margin-top:
+    16px !important;
+}
+
+
+.school2-secondary,
+.school2-primary {
+  min-height:
+    51px !important;
+
+  border-radius:
+    13px !important;
+
+  font-size:
+    0.75rem !important;
+
+  font-weight:
+    800 !important;
+}
+
+
+/* BACK */
+
+.school2-secondary {
+  border:
+    1.4px solid
+    rgba(
+      190,
+      125,
+      31,
+      0.72
+    ) !important;
+
+  color:
+    #263845 !important;
+
+  background:
+    rgba(
+      255,
+      252,
+      247,
+      0.78
+    ) !important;
+
+  box-shadow:
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.95
+    ) !important;
+}
+
+
+.school2-secondary:hover:not(
+  :disabled
+) {
+  transform:
+    translateY(
+      -1px
+    );
+
+  border-color:
+    #bd7719 !important;
+
+  color:
+    #9b5a0b !important;
+
+  background:
+    #fffaf1 !important;
+}
+
+
+/* CONTINUE */
+
+.school2-primary {
+  border:
+    1px solid
+    rgba(
+      184,
+      110,
+      17,
+      0.55
+    ) !important;
+
+  color:
+    #10191f !important;
+
+  background:
+    linear-gradient(
+      110deg,
+
+      #ffe7a0
+      0%,
+
+      #f4bd52
+      30%,
+
+      #e8a83a
+      61%,
+
+      #c77c1c
+      100%
+    ) !important;
+
+  box-shadow:
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.7
+    ),
+
+    0
+    10px
+    23px
+    rgba(
+      185,
+      106,
+      16,
+      0.22
+    ) !important;
+}
+
+
+.school2-primary:hover:not(
+  :disabled
+) {
+  transform:
+    translateY(
+      -2px
+    );
+
+  background:
+    linear-gradient(
+      110deg,
+
+      #ffecb0
+      0%,
+
+      #f8c862
+      30%,
+
+      #edb044
+      61%,
+
+      #ce8420
+      100%
+    ) !important;
+
+  box-shadow:
+    0
+    13px
+    29px
+    rgba(
+      179,
+      101,
+      13,
+      0.29
+    ) !important;
+}
+
+
+/* disabled Continue remains visibly disabled */
+
+.school2-primary:disabled {
+  border-color:
+    rgba(
+      105,
+      99,
+      90,
+      0.17
+    ) !important;
+
+  color:
+    rgba(
+      78,
+      82,
+      82,
+      0.40
+    ) !important;
+
+  background:
+    linear-gradient(
+      110deg,
+      #eeece8,
+      #e1ded9
+    ) !important;
+
+  box-shadow:
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.8
+    ) !important;
+}
+
+
+/* ============================================================
+   LEFT FEATURE STRIP
+
+   Change dark strip into the cream glass strip
+   from your target reference.
+   ============================================================ */
+
+.school2-feature-strip {
+  border:
+    1px solid
+    rgba(
+      193,
+      131,
+      43,
+      0.37
+    ) !important;
+
+  border-radius:
+    20px !important;
+
+  background:
+    linear-gradient(
+      100deg,
+
+      rgba(
+        255,
+        250,
+        242,
+        0.95
+      ),
+
+      rgba(
+        247,
+        236,
+        222,
+        0.92
+      )
+    ) !important;
+
+  box-shadow:
+    0
+    15px
+    36px
+    rgba(
+      0,
+      0,
+      0,
+      0.20
+    ),
+
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.9
+    ) !important;
+
+  backdrop-filter:
+    blur(
+      14px
+    ) !important;
+
+  -webkit-backdrop-filter:
+    blur(
+      14px
+    ) !important;
+}
+
+
+.school2-feature {
+  color:
+    #142737 !important;
+}
+
+
+.school2-feature strong {
+  color:
+    #13283a !important;
+
+  text-shadow:
+    none !important;
+
+  font-weight:
+    800 !important;
+}
+
+
+.school2-feature p {
+  color:
+    #566676 !important;
+
+  text-shadow:
+    none !important;
+
+  font-weight:
+    500 !important;
+}
+
+
+.school2-feature-icon {
+  border:
+    0 !important;
+
+  background:
+    transparent !important;
+
+  box-shadow:
+    none !important;
+}
+
+
+.school2-feature-icon img {
+  filter:
+    drop-shadow(
+      0
+      4px
+      7px
+      rgba(
+        165,
+        91,
+        13,
+        0.16
+      )
+    ) !important;
+}
+
+
+.school2-feature-separator {
+  background:
+    linear-gradient(
+      180deg,
+      transparent,
+      rgba(
+        128,
+        93,
+        50,
+        0.24
+      ),
+      transparent
+    ) !important;
+}
+
+
+/* ============================================================
+   LEFT HERO POLISH
+   ============================================================ */
+
+.school2-kicker {
+  color:
+    rgba(
+      255,
+      255,
+      255,
+      0.93
+    ) !important;
+}
+
+
+.school2-story-copy h1 > span {
+  color:
+    #fff9ef !important;
+}
+
+
+.school2-story-copy h1 > strong {
+  background:
+    linear-gradient(
+      180deg,
+      #ffe5a0,
+      #e4a84b
+      58%,
+      #bd7423
+    ) !important;
+
+  background-clip:
+    text !important;
+
+  -webkit-background-clip:
+    text !important;
+
+  -webkit-text-fill-color:
+    transparent !important;
+}
+
+
+.school2-description {
+  color:
+    rgba(
+      245,
+      247,
+      248,
+      0.94
+    ) !important;
+}
+
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+.school2-footer > span {
+  background:
+    linear-gradient(
+      90deg,
+      #f7d476,
+      #b56b18
+    ) !important;
+}
+
+
+.school2-footer p {
+  color:
+    rgba(
+      255,
+      245,
+      226,
+      0.88
+    ) !important;
+}
+
+
+/* ============================================================
+   SHORT LAPTOP
+   ============================================================ */
+
+@media (
+  max-height:
+    820px
+) {
+
+  .school2-panel {
+    width:
+      min(
+        100%,
+        650px
+      ) !important;
+  }
+
+
+  .school2-panel-inner {
+    padding:
+      19px
+      29px
+      19px !important;
+  }
+
+
+  .school2-header {
+    margin-bottom:
+      11px !important;
+  }
+
+
+  .school2-header h2 {
+    font-size:
+      2rem !important;
+  }
+
+
+  .school2-search {
+    height:
+      45px !important;
+
+    margin-bottom:
+      9px !important;
+  }
+
+
+  .school2-search input {
+    height:
+      43px !important;
+
+    font-size:
+      0.72rem !important;
+  }
+
+
+  .school2-list {
+    min-height:
+      205px !important;
+
+    max-height:
+      238px !important;
+
+    gap:
+      7px !important;
+  }
+
+
+  .school2-card {
+    min-height:
+      55px !important;
+
+    grid-template-columns:
+      23px
+      39px
+      minmax(
+        0,
+        1fr
+      )
+      24px !important;
+
+    padding:
+      5px
+      11px !important;
+
+    gap:
+      8px !important;
+  }
+
+
+  .school2-card-icon,
+  .school2-card-icon img {
+    width:
+      36px !important;
+
+    min-width:
+      36px !important;
+
+    max-width:
+      36px !important;
+
+    height:
+      36px !important;
+
+    min-height:
+      36px !important;
+
+    max-height:
+      36px !important;
+  }
+
+
+  .school2-card-copy > strong {
+    font-size:
+      0.71rem !important;
+  }
+
+
+  .school2-card-meta {
+    font-size:
+      0.53rem !important;
+  }
+
+
+  .school2-actions {
+    margin-top:
+      10px !important;
+  }
+
+
+  .school2-secondary,
+  .school2-primary {
+    min-height:
+      42px !important;
+  }
+
+}
+
+
+/* ============================================================
+   TABLET
+   ============================================================ */
+
+@media (
+  max-width:
+    1000px
+) {
+
+  .school2-main {
+    padding:
+      90px
+      22px
+      28px !important;
+  }
+
+
+  .school2-panel {
+    width:
+      min(
+        650px,
+        100%
+      ) !important;
+  }
+
+
+  .school2-panel-inner {
+    padding:
+      27px
+      29px
+      28px !important;
+  }
+
+}
+
+
+/* ============================================================
+   MOBILE
+   ============================================================ */
+
+@media (
+  max-width:
+    600px
+) {
+
+  .school2-main {
+    padding:
+      82px
+      12px
+      20px !important;
+  }
+
+
+  .school2-top-back {
+    width:
+      43px !important;
+
+    height:
+      43px !important;
+  }
+
+
+  .school2-language
+  .resynq-language-toggle {
+    width:
+      124px !important;
+
+    height:
+      40px !important;
+  }
+
+
+  .school2-language
+  .resynq-language-button {
+    height:
+      32px !important;
+  }
+
+
+  .school2-panel {
+    border-radius:
+      23px !important;
+  }
+
+
+  .school2-panel-inner {
+    padding:
+      20px
+      17px
+      21px !important;
+  }
+
+
+  .school2-header h2 {
+    font-size:
+      1.92rem !important;
+  }
+
+
+  .school2-header p {
+    font-size:
+      0.69rem !important;
+  }
+
+
+  .school2-search {
+    height:
+      49px !important;
+  }
+
+
+  .school2-search input {
+    height:
+      47px !important;
+  }
+
+
+  .school2-list {
+    max-height:
+      355px !important;
+  }
+
+
+  .school2-card {
+    grid-template-columns:
+      23px
+      40px
+      minmax(
+        0,
+        1fr
+      )
+      22px !important;
+
+    min-height:
+      61px !important;
+
+    padding:
+      7px
+      10px !important;
+  }
+
+
+  .school2-card-icon,
+  .school2-card-icon img {
+    width:
+      38px !important;
+
+    min-width:
+      38px !important;
+
+    max-width:
+      38px !important;
+
+    height:
+      38px !important;
+
+    min-height:
+      38px !important;
+
+    max-height:
+      38px !important;
+  }
+
+
+  .school2-actions {
+    grid-template-columns:
+      1fr !important;
+  }
+
+
+  .school2-secondary,
+  .school2-primary {
+    width:
+      100%;
+  }
+
+}

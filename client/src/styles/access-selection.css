@@ -1,0 +1,51 @@
+/* Dedicated RESYNQ Access Selection styles.
+   Namespaced so Register, Login, Dashboard, Backup and School Selection remain unchanged. */
+.ra-access, .ra-access * { box-sizing: border-box; }
+.ra-access {
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  width: 100%;
+  overflow-x: clip;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 34px 22px 55px;
+  background-color: #fff9f2;
+  background-image: var(--ra-access-scene);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  color: #11233b;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.ra-access__veil {position:absolute; z-index:-1; inset:0; background: linear-gradient(180deg,rgba(255,251,246,.06), rgba(255,248,238,.14) 58%,rgba(255,250,242,.08));pointer-events:none;}
+.ra-access__wrap { width: min(1040px, 100%); position:relative; z-index:1; margin-inline:auto; }
+.ra-access__language { position:absolute;z-index:5;right:clamp(20px,3vw,52px);top:24px; }
+.ra-access__header {display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:34px;}
+.ra-access__mark {width:72px;height:77px;object-fit:contain;margin-bottom:0;filter:drop-shadow(0 3px 3px rgba(144,93,29,.10));}
+.ra-access__brand {font-family:"Cinzel",Georgia,serif;font-size:clamp(32px,3.3vw,44px);font-weight:600;letter-spacing:.155em;margin-top:-7px;color:#10203b;line-height:1.14;}
+.ra-access__subtitle { display:flex;align-items:center;gap:16px;margin:8px 0 25px;color:#172845;font-size:clamp(12px,1.2vw,18px);font-style:italic;white-space:normal; }
+.ra-access__subtitle span {height:1px;width:55px;background:linear-gradient(90deg,#c58c2a,#edbb68);flex:0 0 auto;}
+.ra-access__header h1 {margin:0; font-family:"Cormorant Garamond",Georgia,serif; font-size:clamp(46px,5.2vw,76px);font-weight:700;letter-spacing:-.035em;line-height:1.05;color:#08182f;}
+.ra-access__header h1 em {font-style:italic;font-weight:700;color:#ad701c;}
+.ra-access__description {font-size:clamp(14px,1.4vw,19px);line-height:1.5;margin:8px 0 0;color:#16243d;}
+.ra-access__cards {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:35px;align-items:stretch;}
+.ra-access-card {display:flex;flex-direction:column;align-items:center;min-width:0;min-height:428px;padding:20px 36px 27px;background:rgba(255,252,248,.90);border:1.6px solid #dea447;border-radius:39px;box-shadow:0 5px 16px rgba(103,61,13,.07),0 18px 40px rgba(63,34,6,.09),inset 0 0 0 1px rgba(255,255,255,.7);text-align:center;transition:transform .22s ease,box-shadow .22s ease;backdrop-filter:blur(2px);}
+.ra-access-card:hover {transform:translateY(-3px);box-shadow:0 12px 40px rgba(88,46,6,.16);}
+.ra-access-card__art {height:184px;width:100%;display:flex;align-items:center;justify-content:center;margin:0 0 8px;}
+.ra-access-card__art img {width:auto;max-width:min(100%,250px);height:190px;object-fit:contain;filter:drop-shadow(0 7px 10px rgba(94,55,16,.06));}
+.ra-access-card__title {display:flex;align-items:center;justify-content:center;gap:13px;color:#a77013;margin:1px 0 8px;}
+.ra-access-card__title svg {width:43px;height:43px;flex:none;}
+.ra-access-card h2 {font-family:"Cormorant Garamond",Georgia,serif;color:#071832;font-size:clamp(31px,3vw,42px);font-weight:700;margin:0;line-height:1.1;letter-spacing:-.018em;}
+.ra-access-card p {max-width:345px;min-height:54px;margin:7px auto 18px;font-size:clamp(14px,1.18vw,17px);line-height:1.45;color:#20304b;}
+.ra-access-card__button {margin-top:auto;width:100%;max-width:345px;min-height:56px;display:flex;align-items:center;justify-content:center;position:relative;gap:12px;cursor:pointer;border:1.5px solid #d3a048;border-radius:32px;color:#fff;font:600 clamp(14px,1.23vw,17px) "Inter",sans-serif;background:linear-gradient(130deg,#243047,#111b2d);box-shadow:0 5px 12px rgba(10,17,35,.20),inset 0 0 0 1px rgba(244,212,147,.10);transition:transform .16s ease,box-shadow .16s ease,background .16s ease;}
+.ra-access-card__button svg {width:22px;height:22px;position:absolute;right:19px;color:#f4c96b;}
+.ra-access-card__button:hover {background:linear-gradient(130deg,#293d56,#0d1b30);transform:translateY(-1px);box-shadow:0 7px 16px rgba(10,17,35,.24);}
+.ra-access-card__button:focus-visible {outline:3px solid #b98022;outline-offset:4px;}
+.ra-access__footer {position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#ae822c;font-size:10px;letter-spacing:.24em;font-weight:650;opacity:.66;}
+@media(max-height:800px) and (min-width:800px) { .ra-access{justify-content:flex-start;padding-top:24px;} .ra-access__header{margin-bottom:21px;} .ra-access__mark{width:56px;height:57px;} .ra-access__brand{font-size:33px;} .ra-access__subtitle{margin:5px 0 13px;} .ra-access__header h1{font-size:56px;} .ra-access-card{min-height:342px;padding:11px 28px 18px;} .ra-access-card__art{height:138px;} .ra-access-card__art img{height:148px;} .ra-access-card h2{font-size:32px;} .ra-access-card__title svg{width:34px;height:34px;} .ra-access-card p{margin:5px auto 13px;min-height:39px;} .ra-access-card__button{min-height:48px;} }
+@media(max-width:780px) { .ra-access {justify-content:flex-start;min-height:100svh;padding:94px 22px 65px;background-position:center top;} .ra-access__language{right:18px;top:13px;} .ra-access__cards{gap:18px;} .ra-access-card{min-height:380px;padding:13px 17px 22px;border-radius:27px;} .ra-access-card__art{height:160px;} .ra-access-card__art img{height:160px;} .ra-access-card__title{gap:6px;} .ra-access-card__title svg{width:31px;height:31px;} .ra-access-card h2{font-size:32px;} .ra-access-card p{font-size:13px;} .ra-access-card__button{font-size:12px;min-height:53px;padding:0 30px 0 9px;} .ra-access-card__button svg{right:10px;width:17px;} }
+@media(max-width:600px) { .ra-access {padding-top:79px;background-position:62% top;} .ra-access__header{margin-bottom:20px;} .ra-access__mark{width:56px;height:57px;} .ra-access__brand{font-size:32px;} .ra-access__subtitle{font-size:11px;margin:8px 0 19px;gap:8px;} .ra-access__subtitle span{width:24px;} .ra-access__header h1{font-size:49px;} .ra-access__description{font-size:14px;} .ra-access__cards{grid-template-columns:1fr;gap:17px;width:min(380px,100%);margin:auto;} .ra-access-card{min-height:322px; padding:8px 20px 18px;} .ra-access-card__art{height:128px;margin-bottom:2px;} .ra-access-card__art img{height:145px;} .ra-access-card h2{font-size:32px;} .ra-access-card p{min-height:0;font-size:13.5px;max-width:260px;margin:5px auto 12px;} .ra-access-card__button{width:min(320px,100%);min-height:48px;font-size:13px;} }
+@media(prefers-reduced-motion:reduce){.ra-access-card,.ra-access-card__button{transition:none;}}

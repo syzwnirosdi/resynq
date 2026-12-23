@@ -1,0 +1,58 @@
+
+.resynq-smart-book {
+  grid-column:1/-1;min-width:0;margin:5px 0 16px;padding:17px 18px;
+  border:1px solid #e8cda9;border-radius:17px;
+  background:linear-gradient(135deg,#fffaf3 0%,#fff1db 100%);
+  box-shadow:0 8px 23px rgba(116,71,23,.06);color:#193147;
+  font-family:Inter,system-ui,sans-serif;
+}
+.resynq-smart-book * {box-sizing:border-box;}
+.resynq-smart-book .smart-book-top {display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.resynq-smart-book .smart-book-symbol {
+  display:grid;place-items:center;flex:0 0 45px;width:45px;height:45px;
+  border:1px solid #ead3a5;border-radius:13px;color:#a96c17;
+  background:linear-gradient(135deg,#ffedc7,#fce0a1);font-size:25px;
+}
+.resynq-smart-book .smart-book-copy {flex:1 1 260px;min-width:0;}
+.resynq-smart-book .smart-book-copy strong {display:block;color:#163048;font:700 clamp(21px,2vw,26px)/1.15 "Cormorant Garamond",Georgia,serif;}
+.resynq-smart-book .smart-book-copy p {margin:4px 0 0;color:#617483;font:400 12px/1.5 Inter,system-ui,sans-serif;}
+.resynq-smart-book .smart-book-search-button,.resynq-smart-book .smart-book-apply-button {
+  min-height:41px;padding:10px 16px;border:1px solid #ce963e;border-radius:11px;
+  background:linear-gradient(110deg,#ffe6ad,#f9cc72 52%,#e7aa43);
+  color:#213144;font:700 12px/1.2 Inter,system-ui,sans-serif;cursor:pointer;
+  transition:transform .15s ease,filter .15s ease;
+}
+.resynq-smart-book button:hover:not(:disabled) {filter:brightness(1.03);}
+.resynq-smart-book .smart-book-search-button:hover:not(:disabled),.resynq-smart-book .smart-book-apply-button:hover:not(:disabled) {transform:translateY(-1px);}
+.resynq-smart-book button:disabled {cursor:not-allowed;opacity:.52;}
+.resynq-smart-book button:focus-visible {outline:3px solid #b77f2f;outline-offset:3px;}
+.resynq-smart-book .smart-book-hint {margin:10px 0 0;color:#8b7660;font:400 11px/1.5 Inter,system-ui,sans-serif;}
+.resynq-smart-book .smart-book-message {margin:12px 0 0;padding:11px 12px;border:1px solid #ebd9c1;border-radius:10px;background:#fffcf7;color:#795726;font:500 12px/1.5 Inter,system-ui,sans-serif;}
+.resynq-smart-book .smart-book-match {margin-top:14px;padding:16px;border:1px solid #e7d2b5;border-radius:13px;background:#fffdfa;}
+.resynq-smart-book .smart-book-match-heading {display:flex;align-items:center;gap:11px;}
+.resynq-smart-book .smart-book-match-mark {flex:0 0 29px;display:grid;place-items:center;width:29px;height:29px;border:1px solid #a6d6b7;border-radius:50%;background:#e5f5eb;color:#267343;font-size:16px;}
+.resynq-smart-book .smart-book-match-heading strong {display:block;font:700 20px/1.1 "Cormorant Garamond",Georgia,serif;color:#173448;}
+.resynq-smart-book .smart-book-match-heading small {display:block;margin-top:3px;color:#798693;font-size:11px;}
+.resynq-smart-book .smart-book-match-title {display:flex;gap:7px;flex-direction:column;margin:12px 0 13px;padding:10px 12px;border-left:3px solid #deb267;background:#fff7e8;border-radius:4px 9px 9px 4px;}
+.resynq-smart-book .smart-book-match-title strong {font:700 13px/1.45 Inter,system-ui,sans-serif;color:#1c3446;overflow-wrap:anywhere;}
+.resynq-smart-book .smart-book-match-title span {font:400 11px Inter,system-ui,sans-serif;color:#667786;overflow-wrap:anywhere;}
+.resynq-smart-book .smart-book-facts {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px;}
+.resynq-smart-book .smart-book-facts > div {min-width:0;border:1px solid #efdfca;background:#fffbf6;padding:10px;border-radius:9px;}
+.resynq-smart-book .smart-book-facts dt {font:500 10px Inter,system-ui,sans-serif;color:#73828e;}
+.resynq-smart-book .smart-book-facts dd {margin:5px 0 0;color:#283c4b;font:600 11px/1.45 Inter,system-ui,sans-serif;overflow-wrap:anywhere;}
+.resynq-smart-book .smart-book-facts small {display:block;margin-top:5px;color:#9c6b2c;font:400 10px/1.5 Inter,system-ui,sans-serif;}
+.resynq-smart-book .smart-book-bottom {display:flex;align-items:center;flex-wrap:wrap;gap:12px;}
+.resynq-smart-book .smart-book-alternative-button {padding:9px 8px;border:0;background:transparent;color:#956020;font:600 11px Inter,system-ui,sans-serif;text-decoration:underline;cursor:pointer;}
+.resynq-smart-book .smart-book-alternatives {display:flex;flex-direction:column;gap:7px;margin-top:13px;border-top:1px solid #efd9bb;padding-top:11px;}
+.resynq-smart-book .smart-book-alternatives p {margin:0 0 3px;font:600 11px Inter,system-ui,sans-serif;color:#5d7180;}
+.resynq-smart-book .smart-book-alternatives button {display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;padding:10px;border:1px solid #eadac4;border-radius:9px;background:#fffaf4;color:#2f4354;cursor:pointer;}
+.resynq-smart-book .smart-book-alternatives button strong {font:600 11px/1.4 Inter,system-ui,sans-serif;overflow-wrap:anywhere;}
+.resynq-smart-book .smart-book-alternatives button span {font:400 10px/1.4 Inter,system-ui,sans-serif;color:#7b8a95;}
+.resynq-smart-book .smart-book-disclosure {margin:12px 0 0;color:#768692;font:400 11px/1.55 Inter,system-ui,sans-serif;}
+.resynq-smart-book .smart-book-empty {display:flex;align-items:flex-start;gap:12px;margin-top:12px;padding:13px;border:1px dashed #e1c8a5;border-radius:11px;background:#fffcf8;}
+.resynq-smart-book .smart-book-empty > span {font-size:21px;}
+.resynq-smart-book .smart-book-empty strong {font:700 12px Inter,system-ui,sans-serif;color:#284257;}
+.resynq-smart-book .smart-book-empty p {margin:4px 0 0;font:400 11px/1.55 Inter,system-ui,sans-serif;color:#71818e;}
+@media(max-width:1000px) { .resynq-smart-book .smart-book-facts {grid-template-columns:repeat(2,minmax(0,1fr));} }
+@media(max-width:620px) { .resynq-smart-book {padding:13px;} .resynq-smart-book .smart-book-search-button {width:100%;} .resynq-smart-book .smart-book-facts {grid-template-columns:repeat(2,minmax(0,1fr));} }
+@media(prefers-reduced-motion:reduce) { .resynq-smart-book button {transition:none;} }

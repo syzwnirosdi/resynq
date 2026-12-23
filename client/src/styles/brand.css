@@ -1,0 +1,153 @@
+/* =========================================================
+   RESYNQ GLOBAL BRAND
+   Floating logo, no background panel
+   ========================================================= */
+
+.resynq-brand {
+  appearance: none;
+
+  width: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+
+  display: inline-flex;
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 0 !important;
+  margin: 0;
+
+  border: 0 !important;
+  outline: none;
+
+  border-radius: 0 !important;
+
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+
+  box-shadow: none !important;
+
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+
+  cursor: pointer;
+
+  color: #fff8e9;
+}
+
+
+.resynq-brand:hover,
+.resynq-brand:focus,
+.resynq-brand:active {
+  background: transparent !important;
+  background-color: transparent !important;
+
+  border: 0 !important;
+
+  box-shadow: none !important;
+
+  transform: none;
+}
+
+
+.resynq-brand-mark {
+  display: block;
+
+  width: 54px;
+  height: 54px;
+
+  object-fit: contain;
+
+  flex: 0 0 auto;
+
+  filter:
+    drop-shadow(
+      0 5px 12px
+      rgba(0, 0, 0, 0.5)
+    );
+}
+
+
+.resynq-brand-name {
+  color: #fff8ea;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 1rem;
+
+  font-weight: 500;
+
+  letter-spacing: 0.32em;
+
+  line-height: 1;
+
+  white-space: nowrap;
+
+  text-shadow:
+    0 4px 15px
+    rgba(0, 0, 0, 0.75);
+}
+
+
+/* =========================================================
+   REMOVE OLD BRAND BOXES FROM LEGACY PAGES
+   This catches Welcome/Login/Register old styling too.
+   ========================================================= */
+
+.resynq-onboarding-brand,
+.resynq-login-brand,
+.resynq-welcome-brand,
+.welcome-brand,
+.login-brand,
+.school-brand {
+  width: auto !important;
+  min-width: 0 !important;
+
+  padding: 0 !important;
+
+  border: 0 !important;
+  border-radius: 0 !important;
+
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+
+  box-shadow: none !important;
+
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+
+.resynq-onboarding-brand:hover,
+.resynq-login-brand:hover,
+.resynq-welcome-brand:hover,
+.welcome-brand:hover,
+.login-brand:hover,
+.school-brand:hover {
+  background: transparent !important;
+
+  box-shadow: none !important;
+}
+
+
+@media (max-width: 600px) {
+  .resynq-brand {
+    gap: 10px;
+  }
+
+  .resynq-brand-mark {
+    width: 43px;
+    height: 43px;
+  }
+
+  .resynq-brand-name {
+    font-size: 0.83rem;
+    letter-spacing: 0.25em;
+  }
+}

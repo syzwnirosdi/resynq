@@ -1,0 +1,1537 @@
+/* =========================================================
+   RESYNQ WELCOME
+   TRANSPARENT PREMIUM EDITION
+   ========================================================= */
+
+@import url(
+  "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700;800&display=swap"
+);
+
+
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+.welcome-page,
+.welcome-page * {
+  box-sizing: border-box;
+}
+
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+
+body {
+  overflow-x: hidden;
+}
+
+
+/* =========================================================
+   PAGE
+   ========================================================= */
+
+.welcome-page {
+  --font-brand:
+    "Cinzel",
+    Georgia,
+    serif;
+
+  --font-heading:
+    "Cormorant Garamond",
+    Georgia,
+    serif;
+
+  --font-ui:
+    "Inter",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  --navy:
+    #061b30;
+
+  --navy-deep:
+    #031322;
+
+  --gold:
+    #d7a23e;
+
+  --gold-light:
+    #f3d071;
+
+  width: 100%;
+
+  min-height: 100vh;
+  min-height: 100svh;
+
+  background: var(--navy-deep);
+
+  font-family: var(--font-ui);
+
+  -webkit-font-smoothing: antialiased;
+
+  text-rendering: optimizeLegibility;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.welcome-hero {
+  position: relative;
+
+  width: 100%;
+
+  height: 100vh;
+  height: 100svh;
+
+  min-height: 700px;
+
+  overflow: hidden;
+
+  isolation: isolate;
+
+  background: var(--navy);
+}
+
+
+/* =========================================================
+   CAMPUS IMAGE
+   ========================================================= */
+
+.welcome-background {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: -5;
+
+  background-image:
+    url("/welcome/welcome-campus.png");
+
+  background-size: cover;
+
+  background-repeat: no-repeat;
+
+  background-position:
+    center center;
+}
+
+
+/* =========================================================
+   CINEMATIC NAVY OVERLAY
+   ========================================================= */
+
+.welcome-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: -4;
+
+  background:
+    linear-gradient(
+      90deg,
+
+      rgba(
+        3,
+        17,
+        32,
+        0.95
+      )
+      0%,
+
+      rgba(
+        4,
+        22,
+        39,
+        0.82
+      )
+      26%,
+
+      rgba(
+        6,
+        27,
+        47,
+        0.42
+      )
+      49%,
+
+      rgba(
+        6,
+        28,
+        48,
+        0.08
+      )
+      71%,
+
+      transparent
+      100%
+    );
+}
+
+
+.welcome-overlay::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      180deg,
+
+      rgba(
+        0,
+        7,
+        14,
+        0.12
+      ),
+
+      transparent
+      55%,
+
+      rgba(
+        2,
+        15,
+        27,
+        0.32
+      )
+      100%
+    );
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.welcome-header {
+  position: relative;
+
+  z-index: 30;
+
+  height: 98px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 30px;
+
+  padding:
+    0
+    clamp(
+      52px,
+      6.8vw,
+      112px
+    );
+}
+
+
+/* =========================================================
+   BRAND
+   ========================================================= */
+
+.welcome-brand {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 0;
+
+  border: 0;
+
+  background: transparent;
+
+  cursor: pointer;
+}
+
+
+.welcome-brand-logo {
+  width: 66px;
+
+  height: 66px;
+
+  object-fit: contain;
+
+  filter:
+    drop-shadow(
+      0
+      5px
+      13px
+      rgba(
+        206,
+        147,
+        31,
+        0.18
+      )
+    );
+}
+
+
+.welcome-brand-name {
+  color: var(--gold-light);
+
+  font-family: var(--font-brand);
+
+  font-size: 25px;
+
+  font-weight: 500;
+
+  line-height: 1;
+
+  letter-spacing: 0.19em;
+}
+
+
+.welcome-brand-divider {
+  width: 1px;
+
+  height: 46px;
+
+  margin-left: 15px;
+
+  background:
+    linear-gradient(
+      180deg,
+
+      transparent,
+
+      rgba(
+        232,
+        182,
+        73,
+        0.75
+      ),
+
+      transparent
+    );
+}
+
+
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
+
+.welcome-navigation {
+  display: flex;
+
+  align-items: center;
+
+  gap: 29px;
+}
+
+
+.welcome-nav-link,
+.welcome-signin-button {
+  border: 0;
+
+  font-family: var(--font-ui);
+
+  font-size: 14px;
+
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition:
+    color 160ms ease,
+    transform 160ms ease,
+    background 160ms ease,
+    border-color 160ms ease;
+}
+
+
+.welcome-nav-link {
+  padding:
+    10px
+    0;
+
+  color:
+    rgba(
+      255,
+      255,
+      255,
+      0.94
+    );
+
+  background: transparent;
+}
+
+
+.welcome-nav-link:hover {
+  color: var(--gold-light);
+
+  transform:
+    translateY(
+      -1px
+    );
+}
+
+
+/* =========================================================
+   SIGN IN
+   ========================================================= */
+
+.welcome-signin-button {
+  height: 39px;
+
+  padding:
+    0
+    17px;
+
+  border:
+    1px solid
+    rgba(
+      229,
+      177,
+      67,
+      0.3
+    );
+
+  border-radius: 11px;
+
+  color: #f2ce6c;
+
+  background:
+    rgba(
+      5,
+      21,
+      37,
+      0.28
+    );
+
+  backdrop-filter:
+    blur(
+      9px
+    );
+}
+
+
+.welcome-signin-button:hover {
+  border-color:
+    rgba(
+      240,
+      198,
+      93,
+      0.58
+    );
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.06
+    );
+}
+
+
+/* =========================================================
+   LANGUAGE
+   ========================================================= */
+
+.welcome-language-control {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+
+/* =========================================================
+   MAIN HERO CONTENT
+   ========================================================= */
+
+.welcome-hero-content {
+  position: absolute;
+
+  z-index: 10;
+
+  top: 98px;
+
+  left: 0;
+
+  right: 0;
+
+  bottom: 150px;
+
+  display: flex;
+
+  align-items: center;
+
+  padding:
+    0
+    clamp(
+      58px,
+      7vw,
+      115px
+    );
+}
+
+
+.welcome-copy {
+  width:
+    min(
+      100%,
+      730px
+    );
+
+  transform:
+    translateY(
+      -4px
+    );
+}
+
+
+/* =========================================================
+   KICKER
+   ========================================================= */
+
+.welcome-kicker {
+  display: flex;
+
+  align-items: center;
+
+  gap: 24px;
+
+  margin-bottom: 22px;
+}
+
+
+.welcome-kicker span {
+  color:
+    rgba(
+      255,
+      255,
+      255,
+      0.94
+    );
+
+  font-family: var(--font-ui);
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  line-height: 1;
+
+  letter-spacing: 0.33em;
+
+  white-space: nowrap;
+}
+
+
+.welcome-kicker i {
+  width: 150px;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+
+      var(--gold-light),
+
+      transparent
+    );
+}
+
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+
+.welcome-copy h1 {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: flex-start;
+
+  margin: 0;
+
+  color: #fffdf9;
+
+  font-family: var(--font-heading);
+
+  font-size:
+    clamp(
+      58px,
+      4.75vw,
+      79px
+    );
+
+  font-weight: 600;
+
+  line-height: 0.9;
+
+  letter-spacing: -0.045em;
+
+  text-shadow:
+    0
+    5px
+    22px
+    rgba(
+      0,
+      0,
+      0,
+      0.17
+    );
+}
+
+
+.welcome-copy h1 em {
+  margin-top: 10px;
+
+  color: var(--gold-light);
+
+  font-family: var(--font-heading);
+
+  font-size: 0.94em;
+
+  font-weight: 500;
+
+  font-style: italic;
+
+  line-height: 0.97;
+
+  letter-spacing: -0.04em;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.welcome-description {
+  width:
+    min(
+      100%,
+      605px
+    );
+
+  margin:
+    25px
+    0
+    0;
+
+  color:
+    rgba(
+      255,
+      255,
+      255,
+      0.9
+    );
+
+  font-family: var(--font-ui);
+
+  font-size: 15px;
+
+  font-weight: 400;
+
+  line-height: 1.58;
+
+  letter-spacing: -0.012em;
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.welcome-actions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 22px;
+
+  margin-top: 30px;
+}
+
+
+.welcome-primary-button,
+.welcome-secondary-button {
+  height: 55px;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 15px;
+
+  font-family: var(--font-ui);
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    180ms ease;
+}
+
+
+/* PRIMARY */
+
+.welcome-primary-button {
+  min-width: 245px;
+
+  gap: 37px;
+
+  padding:
+    0
+    28px;
+
+  border:
+    1px solid
+    rgba(
+      255,
+      233,
+      169,
+      0.95
+    );
+
+  color: #11171b;
+
+  background:
+    linear-gradient(
+      135deg,
+
+      #ffe39a,
+
+      #efbd52 62%,
+
+      #dda035
+    );
+
+  box-shadow:
+    0
+    12px
+    28px
+    rgba(
+      192,
+      131,
+      25,
+      0.22
+    );
+}
+
+
+.welcome-primary-button svg {
+  width: 18px;
+
+  height: 18px;
+
+  fill: none;
+
+  stroke: currentColor;
+
+  stroke-width: 1.9;
+
+  stroke-linecap: round;
+
+  stroke-linejoin: round;
+
+  transition:
+    transform
+      180ms ease;
+}
+
+
+.welcome-primary-button:hover {
+  transform:
+    translateY(
+      -2px
+    );
+}
+
+
+.welcome-primary-button:hover svg {
+  transform:
+    translateX(
+      4px
+    );
+}
+
+
+/* SECONDARY */
+
+.welcome-secondary-button {
+  min-width: 170px;
+
+  padding:
+    0
+    25px;
+
+  border:
+    1px solid
+    rgba(
+      234,
+      187,
+      74,
+      0.8
+    );
+
+  color: #ffffff;
+
+  background:
+    rgba(
+      3,
+      18,
+      32,
+      0.22
+    );
+
+  backdrop-filter:
+    blur(
+      10px
+    );
+}
+
+
+.welcome-secondary-button:hover {
+  transform:
+    translateY(
+      -2px
+    );
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.07
+    );
+}
+
+
+/* =========================================================
+   FEATURES
+   COMPLETELY TRANSPARENT
+   ========================================================= */
+
+.welcome-feature-strip {
+  position: absolute;
+
+  z-index: 20;
+
+  left: 0;
+
+  right: 0;
+
+  bottom: 0;
+
+  height: 150px;
+
+  display: flex;
+
+  align-items: center;
+
+  padding:
+    0
+    clamp(
+      68px,
+      7vw,
+      120px
+    );
+
+  /*
+     NO WHITE PANEL
+     NO BORDER
+     NO BOX
+  */
+
+  border: 0;
+
+  box-shadow: none;
+
+  background:
+    linear-gradient(
+      180deg,
+
+      rgba(
+        2,
+        16,
+        29,
+        0
+      )
+      0%,
+
+      rgba(
+        2,
+        16,
+        29,
+        0.28
+      )
+      38%,
+
+      rgba(
+        2,
+        16,
+        29,
+        0.72
+      )
+      100%
+    );
+
+  backdrop-filter:
+    blur(
+      4px
+    );
+
+  -webkit-backdrop-filter:
+    blur(
+      4px
+    );
+}
+
+
+/* =========================================================
+   FEATURE GRID
+   ========================================================= */
+
+.welcome-feature-inner {
+  width:
+    min(
+      100%,
+      1450px
+    );
+
+  margin:
+    0
+    auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      3,
+      minmax(
+        0,
+        1fr
+      )
+    );
+}
+
+
+/* =========================================================
+   SINGLE FEATURE
+   ========================================================= */
+
+.welcome-feature {
+  position: relative;
+
+  min-width: 0;
+
+  display: grid;
+
+  grid-template-columns:
+    82px
+    minmax(
+      0,
+      1fr
+    );
+
+  align-items: center;
+
+  gap: 19px;
+
+  padding:
+    8px
+    43px;
+
+  /*
+     ABSOLUTELY NO FEATURE BOX
+  */
+
+  background: transparent;
+
+  border: 0;
+
+  border-radius: 0;
+
+  box-shadow: none;
+}
+
+
+/* =========================================================
+   ICON
+   ========================================================= */
+
+.welcome-feature-icon {
+  width: 76px;
+
+  height: 76px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  overflow: visible;
+
+  /*
+     NO ICON BOX
+  */
+
+  background: transparent;
+
+  border: 0;
+
+  border-radius: 0;
+
+  outline: 0;
+
+  box-shadow: none;
+}
+
+
+/*
+   This is specifically to blend away
+   the white source image background.
+*/
+
+.welcome-feature-icon img {
+  width: 92px;
+
+  height: 92px;
+
+  display: block;
+
+  max-width: none;
+
+  object-fit: cover;
+
+  background: transparent;
+
+  border: 0;
+
+  outline: 0;
+
+  box-shadow: none;
+
+  mix-blend-mode: multiply;
+
+  filter:
+    brightness(
+      1.32
+    )
+    saturate(
+      1.3
+    )
+    contrast(
+      1.08
+    )
+    drop-shadow(
+      0
+      5px
+      10px
+      rgba(
+        238,
+        181,
+        60,
+        0.22
+      )
+    );
+}
+
+
+/* =========================================================
+   FEATURE TEXT
+   ========================================================= */
+
+.welcome-feature-copy h2 {
+  margin:
+    0
+    0
+    7px;
+
+  color:
+    #fffaf0;
+
+  font-family: var(--font-ui);
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  line-height: 1.2;
+
+  letter-spacing: -0.025em;
+}
+
+
+.welcome-feature-copy p {
+  max-width: 310px;
+
+  margin: 0;
+
+  color:
+    rgba(
+      255,
+      255,
+      255,
+      0.62
+    );
+
+  font-family: var(--font-ui);
+
+  font-size: 11px;
+
+  font-weight: 400;
+
+  line-height: 1.55;
+}
+
+
+/* =========================================================
+   VERY SUBTLE DIVIDER
+   ========================================================= */
+
+.welcome-feature-divider {
+  position: absolute;
+
+  top: 22px;
+
+  right: 0;
+
+  bottom: 22px;
+
+  width: 1px;
+
+  background:
+    linear-gradient(
+      180deg,
+
+      transparent,
+
+      rgba(
+        230,
+        185,
+        81,
+        0.18
+      ),
+
+      transparent
+    );
+}
+
+
+/* =========================================================
+   FOCUS
+   ========================================================= */
+
+.welcome-page button:focus-visible {
+  outline:
+    2px solid
+    var(--gold-light);
+
+  outline-offset:
+    3px;
+}
+
+
+/* =========================================================
+   LAPTOP HEIGHT
+   ========================================================= */
+
+@media
+(
+  min-width: 901px
+)
+and
+(
+  max-height: 820px
+) {
+
+  .welcome-header {
+    height: 82px;
+  }
+
+
+  .welcome-brand-logo {
+    width: 55px;
+    height: 55px;
+  }
+
+
+  .welcome-brand-name {
+    font-size: 21px;
+  }
+
+
+  .welcome-brand-divider {
+    height: 38px;
+  }
+
+
+  .welcome-hero-content {
+    top: 82px;
+    bottom: 128px;
+  }
+
+
+  .welcome-copy h1 {
+    font-size:
+      clamp(
+        47px,
+        4vw,
+        64px
+      );
+  }
+
+
+  .welcome-kicker {
+    margin-bottom: 16px;
+  }
+
+
+  .welcome-description {
+    margin-top: 18px;
+
+    font-size: 13px;
+  }
+
+
+  .welcome-actions {
+    margin-top: 20px;
+  }
+
+
+  .welcome-primary-button,
+  .welcome-secondary-button {
+    height: 48px;
+  }
+
+
+  .welcome-feature-strip {
+    height: 128px;
+  }
+
+
+  .welcome-feature {
+    grid-template-columns:
+      67px
+      1fr;
+
+    gap: 15px;
+
+    padding:
+      5px
+      33px;
+  }
+
+
+  .welcome-feature-icon {
+    width: 64px;
+
+    height: 64px;
+  }
+
+
+  .welcome-feature-icon img {
+    width: 80px;
+
+    height: 80px;
+  }
+
+
+  .welcome-feature-copy h2 {
+    font-size: 14px;
+  }
+
+
+  .welcome-feature-copy p {
+    font-size: 10px;
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media
+(
+  max-width: 900px
+) {
+
+  .welcome-hero {
+    height: auto;
+
+    min-height: 100vh;
+
+    overflow: visible;
+  }
+
+
+  .welcome-header {
+    height: 88px;
+
+    padding:
+      0
+      24px;
+  }
+
+
+  .welcome-brand-logo {
+    width: 52px;
+    height: 52px;
+  }
+
+
+  .welcome-brand-name {
+    font-size: 19px;
+  }
+
+
+  .welcome-brand-divider {
+    display: none;
+  }
+
+
+  .welcome-nav-link,
+  .welcome-signin-button {
+    display: none;
+  }
+
+
+  .welcome-navigation {
+    gap: 0;
+  }
+
+
+  .welcome-hero-content {
+    position: relative;
+
+    top: auto;
+
+    left: auto;
+
+    right: auto;
+
+    bottom: auto;
+
+    min-height: 610px;
+
+    padding:
+      60px
+      32px
+      80px;
+  }
+
+
+  .welcome-copy h1 {
+    font-size:
+      clamp(
+        52px,
+        10vw,
+        72px
+      );
+  }
+
+
+  .welcome-feature-strip {
+    position: relative;
+
+    height: auto;
+
+    padding:
+      24px
+      25px;
+
+    background:
+      rgba(
+        3,
+        18,
+        32,
+        0.74
+      );
+  }
+
+
+  .welcome-feature-inner {
+    grid-template-columns: 1fr;
+  }
+
+
+  .welcome-feature {
+    min-height: 100px;
+
+    grid-template-columns:
+      72px
+      1fr;
+
+    padding:
+      14px
+      12px;
+  }
+
+
+  .welcome-feature-divider {
+    top: auto;
+
+    left: 12px;
+
+    right: 12px;
+
+    bottom: 0;
+
+    width: auto;
+
+    height: 1px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media
+(
+  max-width: 600px
+) {
+
+  .welcome-header {
+    padding:
+      0
+      17px;
+  }
+
+
+  .welcome-brand {
+    gap: 10px;
+  }
+
+
+  .welcome-brand-logo {
+    width: 46px;
+    height: 46px;
+  }
+
+
+  .welcome-brand-name {
+    font-size: 16px;
+
+    letter-spacing: 0.13em;
+  }
+
+
+  .welcome-hero-content {
+    min-height: 570px;
+
+    padding:
+      45px
+      22px
+      65px;
+  }
+
+
+  .welcome-kicker i {
+    display: none;
+  }
+
+
+  .welcome-kicker span {
+    font-size: 8px;
+
+    letter-spacing: 0.21em;
+  }
+
+
+  .welcome-copy h1 {
+    font-size:
+      clamp(
+        45px,
+        14vw,
+        60px
+      );
+  }
+
+
+  .welcome-description {
+    font-size: 14px;
+  }
+
+
+  .welcome-actions {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 11px;
+
+    margin-top: 25px;
+  }
+
+
+  .welcome-primary-button,
+  .welcome-secondary-button {
+    width: 100%;
+
+    min-width: 0;
+
+    height: 53px;
+  }
+
+
+  .welcome-feature {
+    grid-template-columns:
+      61px
+      1fr;
+
+    gap: 12px;
+
+    padding:
+      13px
+      7px;
+  }
+
+
+  .welcome-feature-icon {
+    width: 58px;
+
+    height: 58px;
+  }
+
+
+  .welcome-feature-icon img {
+    width: 72px;
+
+    height: 72px;
+  }
+
+
+  .welcome-feature-copy h2 {
+    font-size: 14px;
+  }
+
+
+  .welcome-feature-copy p {
+    font-size: 10.5px;
+  }
+
+}

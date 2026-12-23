@@ -1,0 +1,7 @@
+/* Role confirmation within the ORIGINAL RESYNQ login form */
+.resynq-selected-portal {display:flex;align-items:center;gap:10px;padding:8px 11px;margin:4px 0 18px;background:#fffaf1;border:1px solid #ead6b3;border-radius:12px;color:#17344a;}
+.resynq-selected-portal > span {display:grid;place-items:center;color:#a97a32;}
+.resynq-selected-portal > span svg {width:24px;height:24px;}
+.resynq-selected-portal strong {font-size:12px;}
+.resynq-selected-portal button {border:0;background:transparent;margin-left:auto;padding:7px 4px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;color:#925e1b;font:inherit;font-size:11px;font-weight:650;}
+.resynq-selected-portal button:focus-visible{outline:2px solid #c18a34;outline-offset:2px;}

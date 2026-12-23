@@ -1,0 +1,451 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap");
+
+.recovery-page { --rr-ink:#14283b; --rr-muted:#647786; --rr-gold:#bc7118; --rr-paper:#fffaf4; --rr-border:#ead5b9; }
+.recovery-page .recovery-main { min-width:0; }
+.recovery-page .recovery-content { padding:20px 21px 36px; }
+
+/* Recovery hero uses the EXISTING public/dashboard artwork. */
+.recovery-page .recovery-hero {
+  height:266px; position:relative; overflow:hidden; isolation:isolate;
+  border:1px solid rgba(197,133,53,.32); border-radius:23px;
+  background: url("/dashboard/dashboard-hero-bg.png") center 54% / cover no-repeat;
+  box-shadow:0 13px 33px rgba(109,73,36,.08);
+}
+.recovery-page .recovery-hero::before {
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(90deg, rgba(255,252,247,.98) 0%,rgba(255,251,245,.96) 29%,rgba(255,248,239,.79) 45%,rgba(255,245,231,.13) 72%,rgba(255,248,239,.04) 100%);
+}
+.recovery-page .recovery-hero::after {
+  content:"";position:absolute;left:0;right:0;bottom:0;height:26px;pointer-events:none;
+  background:linear-gradient(0deg,rgba(252,235,207,.60),transparent);
+  border-bottom:2px solid rgba(208,151,53,.29);
+}
+.recovery-page .recovery-hero-copy { position:relative; padding:23px 0 0 38px; width:min(750px,74%); }
+.recovery-page .recovery-eyebrow { display:flex;align-items:center;gap:13px; font:600 12px/1.4 "Inter",sans-serif;letter-spacing:.20em;color:#1a2937; }
+.recovery-page .recovery-eyebrow span { display:block;width:90px;height:1px;background:linear-gradient(90deg,#b86f14,transparent); }
+.recovery-page .recovery-hero h1 { margin:9px 0 9px; font:700 clamp(48px,4.25vw,69px)/.88 "Cormorant Garamond",Georgia,serif;letter-spacing:-.035em;color:#14243a; }
+.recovery-page .recovery-hero h1 em { display:inline-block;padding:0 0 .11em;font-weight:600;line-height:1.01;color:#ac6513;white-space:nowrap; }
+.recovery-page .recovery-hero p { max-width:650px;margin:0;color:#283b4d;font:400 15px/1.5 "Inter",sans-serif; }
+.recovery-page .recovery-hero-quote { position:absolute;right:32px;bottom:25px;color:#fff4df;letter-spacing:.2em;font:700 11px/1.4 "Inter",sans-serif;text-shadow:0 2px 10px rgba(18,16,12,.75); }
+
+.recovery-page .recovery-workspace { display:grid;grid-template-columns:minmax(380px, .92fr) minmax(520px,1.3fr);gap:16px;margin-top:16px;align-items:start; }
+.recovery-page .recovery-card { min-width:0;border:1px solid rgba(211,157,88,.32);border-radius:20px;background:linear-gradient(140deg,#fffcf8,#fff9f2);box-shadow:0 10px 25px rgba(112,71,28,.07); }
+.recovery-page .recovery-form-card { padding:19px 20px 20px; }
+.recovery-page .recovery-list-card { padding:19px 15px 14px; }
+.recovery-page .recovery-card-heading { display:flex;align-items:center;gap:12px;margin-bottom:17px; }
+.recovery-page .recovery-heading-icon { flex:0 0 62px;width:62px;height:62px;display:grid;place-items:center;border:1px solid #f0d4ac;border-radius:15px;background:linear-gradient(145deg,#fff9ec,#f6e8d6);color:#bd7418; }
+.recovery-page .recovery-heading-icon img { max-width:40px;max-height:40px;object-fit:contain; }
+.recovery-page .recovery-card-heading h2 { margin:0;color:#172639;font:700 clamp(27px,2vw,34px)/1.05 "Cormorant Garamond",Georgia,serif; }
+.recovery-page .recovery-card-heading p { margin:4px 0 0;color:#596c7e;font:400 13px/1.45 "Inter",sans-serif; }
+.recovery-page .recovery-list-heading { margin:0 6px 17px; }
+.recovery-page .recovery-list-heading > div { min-width:0;flex:1; }
+
+.recovery-page .recovery-form-grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 13px; }
+.recovery-page .recovery-full { grid-column:1 / -1; }
+.recovery-page .recovery-field { min-width:0;display:block; }
+.recovery-page .recovery-field > span { display:block;margin:0 0 6px;color:#142b3f;font:600 13px "Inter",sans-serif; }
+.recovery-page .recovery-required { color:#c07314; }
+.recovery-page .recovery-input-shell { display:flex;align-items:center;width:100%;min-height:43px;border:1px solid #ecd0aa;border-radius:10px;background:linear-gradient(145deg,#fffdf9,#fbf5ed);box-shadow:0 3px 10px rgba(79,48,17,.035);color:#b97216; }
+.recovery-page .recovery-input-shell > svg { flex:0 0 43px;width:20px;height:20px;padding:11px;margin:0 0 0 10px;box-sizing:content-box;border-right:1px solid #f0dfc8; }
+.recovery-page .recovery-input-shell input, .recovery-page .recovery-input-shell select { min-width:0;width:100%;height:43px;border:0;outline:none;background:transparent;color:#344657;padding:0 10px;font:400 13px "Inter",sans-serif; }
+.recovery-page .recovery-input-shell select { cursor:pointer; }
+.recovery-page .recovery-input-shell:focus-within { border-color:#ce872b;box-shadow:0 0 0 3px rgba(203,136,36,.08); }
+.recovery-page .recovery-input-shell input[readonly] { cursor:default; }
+
+.recovery-page .recovery-alert { display:flex;align-items:flex-start;gap:10px;margin:17px 0 0;padding:12px 13px;color:#755020;border-radius:13px;background:linear-gradient(145deg,#fff5e5,#f9ebd5);font:400 12px/1.5 "Inter",sans-serif; }
+.recovery-page .recovery-alert > svg { flex:0 0 20px; }
+.recovery-page .recovery-alert strong { display:block;margin-bottom:3px;color:#463219;font-weight:700; }
+.recovery-page .recovery-alert p { margin:0; }
+.recovery-page .recovery-alert.is-error { color:#a43d2c;background:#fff0e9; }
+.recovery-page .recovery-selection-summary { min-height:59px;margin:13px 0 0;padding:11px 14px;border:1px dashed #ebd6ba;border-radius:12px;color:#77818b;font:400 12px/1.35 "Inter",sans-serif; }
+.recovery-page .recovery-selection-summary span { display:block;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#946e3e; }
+.recovery-page .recovery-selection-summary strong { display:block;margin-top:4px;color:#253849;font-weight:600;overflow-wrap:anywhere; }
+.recovery-page .recovery-selection-summary small { display:block;margin-top:3px;color:#6d7a83; }
+.recovery-page .recovery-actions { display:grid;grid-template-columns:1fr 1.15fr;gap:12px;margin-top:13px; }
+.recovery-page .recovery-btn { display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:8px 12px;border-radius:11px;font:600 13px/1.2 "Inter",sans-serif;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease; }
+.recovery-page .recovery-btn:hover:not(:disabled) { transform:translateY(-1px); }
+.recovery-page .recovery-btn:disabled { opacity:.5;cursor:not-allowed; }
+.recovery-page .recovery-outline { background:#fffaf4;border:1px solid #c98a34;color:#65411f; }
+.recovery-page .recovery-gold { border:1px solid #db9c37;color:#1a2735;background:linear-gradient(115deg,#ffe2a0,#f9c969 40%,#e4a039);box-shadow:0 7px 15px rgba(191,125,30,.15); }
+
+.recovery-page .recovery-refresh { display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:0 0 auto;min-height:37px;padding:8px 12px;border:1px solid #ebd5bb;border-radius:12px;background:#fffaf4;color:#59442d;font:500 12px "Inter",sans-serif;cursor:pointer; }
+.recovery-page .recovery-refresh:disabled { opacity:.55; }
+.recovery-page .recovery-table-tabs { display:flex;gap:8px;padding:0 8px 13px;border-bottom:1px solid #f0e2d2; }
+.recovery-page .recovery-table-tabs button { display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border-radius:99px;border:1px solid #ecdac6;background:#fffaf5;color:#28384a;font:500 12px "Inter",sans-serif;cursor:pointer; }
+.recovery-page .recovery-table-tabs button.is-active { background:#102a3d;color:#ffe7ac;border-color:#c18b38; }
+.recovery-page .recovery-table-tabs button b { display:grid;place-items:center;min-width:22px;height:22px;border-radius:50%;background:#f7ebdc;color:#5f4b34;font-size:11px; }
+.recovery-page .recovery-table-tabs button.is-active b { background:#f7c966;color:#162534; }
+.recovery-page .recovery-table-scroll { min-height:252px;overflow-x:auto; }
+.recovery-page .recovery-table { width:100%;border-collapse:collapse;color:#253748;table-layout:fixed;font:400 12px/1.4 "Inter",sans-serif; }
+.recovery-page .recovery-table th { padding:13px 9px;background:#faf0e3;color:#564333;text-align:left;font-size:11px;letter-spacing:.11em;font-weight:600; }
+.recovery-page .recovery-table td { padding:12px 9px;border-bottom:1px solid #f2e6d9;vertical-align:middle; }
+.recovery-page .recovery-table th:first-child, .recovery-page .recovery-table td:first-child { width:48px;text-align:center; }
+.recovery-page .recovery-table th:nth-child(2) { width:36%; }
+.recovery-page .recovery-table th:nth-child(3) { width:24%; }
+.recovery-page .recovery-table th:nth-child(4) { width:22%; }
+.recovery-page .recovery-table th:last-child, .recovery-page .recovery-table td:last-child { width:42px; }
+.recovery-page .recovery-table tr.is-selected td { background:rgba(253,238,210,.5); }
+.recovery-page .recovery-record-link { display:block;max-width:100%;padding:0;border:0;background:none;text-align:left;color:#172b3c;font:600 12px/1.45 "Inter",sans-serif;cursor:pointer;overflow-wrap:anywhere; }
+.recovery-page .recovery-record-link:hover { color:#a96712;text-decoration:underline; }
+.recovery-page .recovery-table td small { display:block;color:#81909b;margin-top:3px;font-size:11px; }
+.recovery-page .recovery-status { display:inline-flex;align-items:center;gap:5px;max-width:100%;padding:6px 9px;border:1px solid #c7e9d4;border-radius:99px;background:#e6f6eb;color:#1d7643;font-size:10px;font-weight:600;white-space:nowrap; }
+.recovery-page .recovery-status.status-draft { background:#ecf5ff;border-color:#c7dfef;color:#246995; }
+.recovery-page .recovery-status.status-recovered { background:#e7f7ee;border-color:#b7ddc8;color:#196c40; }
+.recovery-page .recovery-row-eye { display:grid;place-items:center;width:30px;height:30px;border:0;border-radius:7px;color:#9b6118;background:transparent;cursor:pointer; }
+.recovery-page .recovery-row-eye:hover { background:#f8ecd9; }
+.recovery-page .recovery-empty { min-height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:18px;color:#a47b45;text-align:center; }
+.recovery-page .recovery-empty strong { color:#34495c;font-size:14px; }
+.recovery-page .recovery-empty p { max-width:290px;margin:0;color:#7b8791;font:400 12px/1.6 "Inter",sans-serif; }
+.recovery-page .recovery-table-footer { display:flex;justify-content:space-between;align-items:center;min-height:58px;padding:9px 14px;color:#576c7b;font:400 12px "Inter",sans-serif; }
+.recovery-page .recovery-pagination { display:flex;align-items:center;gap:8px; }
+.recovery-page .recovery-pagination button { display:grid;place-items:center;width:35px;height:35px;border:1px solid #f0ddc6;border-radius:10px;background:#fffaf4;color:#aa6a1f;cursor:pointer; }
+.recovery-page .recovery-pagination button:disabled { opacity:.35;cursor:not-allowed; }
+.recovery-page .recovery-pagination strong { display:grid;place-items:center;width:35px;height:35px;border-radius:10px;background:linear-gradient(120deg,#f6da97,#e5a53a);box-shadow:0 5px 12px rgba(176,108,19,.2);color:#4a3012; }
+.recovery-page .recovery-footer-note { display:flex;align-items:center;gap:8px;margin:13px 3px;color:#827868;font:400 11px/1.5 "Inter",sans-serif; }
+
+/* Dialog: no status writes, no AINS submission. */
+.recovery-modal-overlay { position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:16px;background:rgba(2,14,22,.64);backdrop-filter:blur(5px); }
+.recovery-modal { display:flex;flex-direction:column;width:min(720px,100%);max-height:min(90vh,820px);overflow:hidden;background:#fffaf5;border:1px solid #e5ba73;border-radius:22px;box-shadow:0 30px 90px rgba(4,15,22,.35);color:#1c3042;font-family:"Inter",sans-serif; }
+.recovery-modal-heading { display:flex;justify-content:space-between;gap:14px;padding:21px 25px;border-bottom:1px solid #eddec8;background:linear-gradient(120deg,#fffdf8,#f8ecdc); }
+.recovery-modal-heading span { color:#a46922;letter-spacing:.16em;font-size:11px;font-weight:700; }
+.recovery-modal-heading h2 { margin:5px 0;font:700 31px/1.04 "Cormorant Garamond",Georgia,serif;overflow-wrap:anywhere; }
+.recovery-modal-heading p { margin:0;color:#6e7a83;font-size:12px; }
+.recovery-modal-heading > button { align-self:start;border:0;background:transparent;color:#80501a;cursor:pointer; }
+.recovery-modal-body { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:20px 25px;overflow:auto; }
+.recovery-preview-field { border-bottom:1px solid #f0e4d5;padding:0 0 9px;min-width:0; }
+.recovery-preview-field span { display:block;color:#75818a;font-size:11px; }
+.recovery-preview-field strong { display:block;margin-top:4px;color:#293b4c;font-size:12px;font-weight:600;overflow-wrap:anywhere; }
+.recovery-preview-long { grid-column:1/-1;background:#fff6eb;padding:13px;border:1px solid #efdfc8;border-radius:11px; }
+.recovery-preview-long strong { color:#9e5f11;font:600 12px "Inter",sans-serif; }
+.recovery-preview-long p { margin:6px 0 0;color:#425465;white-space:pre-wrap;overflow-wrap:anywhere;font:400 12px/1.65 "Inter",sans-serif; }
+.recovery-modal-body .recovery-alert { grid-column:1/-1;margin-top:0; }
+.recovery-modal-actions { display:flex;align-items:center;justify-content:flex-end;gap:10px;padding:12px 25px 20px;border-top:1px solid #f0e4d6;flex-wrap:wrap; }
+.recovery-modal-actions > span { flex:1;color:#287143;font-size:11px;min-width:200px; }
+.recovery-modal-actions .recovery-btn { min-height:40px; }
+.sr-only { position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0; }
+
+@media(max-width:1350px) { .recovery-page .recovery-workspace { grid-template-columns:minmax(360px, .92fr) minmax(430px,1.16fr); } .recovery-page .recovery-hero h1 { font-size:57px; } .recovery-page .recovery-list-heading .recovery-heading-icon { width:52px;height:52px;flex-basis:52px; } }
+@media(max-width:1150px) { .recovery-page .recovery-workspace { grid-template-columns:1fr; } .recovery-page .recovery-form-card, .recovery-page .recovery-list-card { max-width:none; } }
+@media(max-width:760px) { .recovery-page .recovery-content { padding:12px 13px 28px; } .recovery-page .recovery-hero { height:270px; } .recovery-page .recovery-hero-copy { padding:24px 21px 0;width:95%; } .recovery-page .recovery-hero h1 { font-size:clamp(42px,9vw,57px); } .recovery-page .recovery-hero h1 em { white-space:normal; } .recovery-page .recovery-hero-quote { display:none; } .recovery-page .recovery-hero p { font-size:13px; } .recovery-page .recovery-list-heading { flex-wrap:wrap; } .recovery-page .recovery-refresh { margin-left:auto; } }
+@media(max-width:480px) { .recovery-page .recovery-card-heading { gap:9px; } .recovery-page .recovery-heading-icon { width:48px;height:48px;flex-basis:48px; } .recovery-page .recovery-card-heading h2 { font-size:25px; } .recovery-page .recovery-form-card, .recovery-page .recovery-list-card { padding:15px 12px; } .recovery-page .recovery-form-grid { grid-template-columns:1fr; } .recovery-page .recovery-actions { grid-template-columns:1fr; } .recovery-page .recovery-card-heading p { font-size:12px; } .recovery-page .recovery-table { min-width:580px; } .recovery-modal-body { grid-template-columns:1fr;padding:13px; } .recovery-modal-heading { padding:16px; } .recovery-modal-actions { padding:14px; } }
+
+
+/* ================================================================
+   RECOVERY ACTIONS V2 — separate read-only preview and preparation
+   Scoped entirely to Recovery. Do not replace existing My Records CSS.
+   ================================================================ */
+.recovery-preview-readonly {
+  display:inline-flex;align-items:center;gap:7px;
+  flex:1;min-width:180px;margin:0;color:#6b7c86;
+  font:400 11px/1.5 "Inter",sans-serif;
+}
+.recovery-prepare-modal {width:min(790px,100%);}
+.recovery-prepare-body {padding:18px 24px;overflow:auto;display:flex;flex-direction:column;gap:14px;min-height:0;}
+.recovery-prepare-overline {display:block;color:#a36d2a;letter-spacing:.14em;font:700 10px/1.3 "Inter",sans-serif;}
+.recovery-prepare-status {display:flex;align-items:center;justify-content:space-between;gap:18px;padding:17px;border:1px solid #eadac3;border-radius:14px;background:linear-gradient(135deg,#fffdf9,#f9efe3);}
+.recovery-prepare-status strong, .recovery-prepare-section-title strong {display:block;margin-top:7px;color:#1b3146;font:700 23px/1.1 "Cormorant Garamond",Georgia,serif;}
+.recovery-prepare-status p {margin:6px 0 0;color:#6c7d87;font:400 11px/1.6 "Inter",sans-serif;}
+.recovery-prepare-status-right {display:flex;flex-shrink:0;flex-direction:column;align-items:flex-end;gap:9px;}
+.recovery-companion-badge {display:inline-flex;align-items:center;justify-content:center;padding:7px 11px;border-radius:99px;font:600 11px "Inter",sans-serif;color:#995827;border:1px solid #eed0a3;background:#fff3da;white-space:nowrap;}
+.recovery-companion-badge.is-connected {background:#e7f7ed;color:#1d7645;border-color:#b9dfc6;}
+.recovery-companion-badge.is-checking {background:#f1f6ff;color:#366288;border-color:#c6deed;}
+.recovery-mini-button {display:inline-flex;align-items:center;gap:6px;padding:7px 9px;border:1px solid #ead5b9;border-radius:9px;color:#7c5124;background:#fffaf5;cursor:pointer;font:500 11px "Inter",sans-serif;}
+.recovery-companion-version {margin:-6px 4px 0;color:#73818c;font:400 11px "Inter",sans-serif;}
+.recovery-prepare-note {display:flex;align-items:flex-start;gap:11px;padding:12px 14px;border:1px solid #f0ddbb;background:#fff3de;border-radius:12px;color:#805325;}
+.recovery-prepare-note p {margin:0;font:400 11px/1.65 "Inter",sans-serif;}
+.recovery-prepare-note svg {flex:0 0 auto;margin-top:2px;}
+.recovery-prepare-note.is-next-step {background:#f3f8f1;color:#477151;border-color:#cfe2ca;}
+.recovery-prepare-section-title {padding:4px 3px 0;}
+.recovery-prepared-field-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}
+.recovery-prepared-field {display:flex;align-items:start;justify-content:space-between;gap:9px;min-width:0;padding:10px 11px;border:1px solid #f0e1cd;border-radius:11px;background:#fffbf6;}
+.recovery-prepared-field > div {min-width:0;flex:1;}
+.recovery-prepared-field span {display:block;color:#777e86;font:500 10px/1.5 "Inter",sans-serif;}
+.recovery-prepared-field strong {display:block;max-height:96px;margin-top:4px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;color:#20394c;font:500 12px/1.5 "Inter",sans-serif;}
+.recovery-copy-field {display:grid;place-items:center;flex:0 0 29px;width:29px;height:29px;border:1px solid #edd8b8;border-radius:8px;background:#fff5e5;color:#b37b2f;cursor:pointer;}
+.recovery-copy-field:disabled {opacity:.35;cursor:default;}
+.recovery-copy-field:hover:not(:disabled) {background:#ffe5b8;}
+.recovery-copy-feedback {color:#417248!important;overflow-wrap:anywhere;}
+.recovery-prepare-actions {gap:10px;}
+@media(max-width:600px) {
+ .recovery-prepare-body {padding:13px;}
+ .recovery-prepare-status {flex-direction:column;align-items:flex-start;}
+ .recovery-prepare-status-right {width:100%;flex-direction:row;align-items:center;justify-content:space-between;}
+ .recovery-prepared-field-list {grid-template-columns:1fr;}
+ .recovery-prepare-actions {justify-content:stretch;}
+ .recovery-prepare-actions .recovery-btn {flex:1;}
+}
+
+/* ================================================================
+   RESYNQ RECOVERY V3: calendar, searchable title and polished modal
+   These rules apply only to the Recovery page.
+   ================================================================ */
+.recovery-page .recovery-field > label {
+  display:block;margin:0 0 7px;color:#142b3f;
+  font:600 13px/1.4 "Inter",sans-serif;
+}
+.recovery-page .recovery-date-area {min-width:0;position:relative;}
+.recovery-page .recovery-date-shell {
+  display:flex;align-items:center;min-width:0;overflow:hidden;
+  background:#fffaf5;border:1px solid #ead1af;
+}
+.recovery-page .recovery-date-shell .recovery-calendar-trigger {
+  flex:0 0 50px;min-height:45px;display:grid;place-items:center;
+  padding:0;margin:0;border:0;border-right:1px solid #eedec9;
+  border-radius:10px 0 0 10px;background:#fff8ef;color:#ba741a;cursor:pointer;
+}
+.recovery-page .recovery-date-shell .recovery-calendar-trigger:hover {background:#fff0da;}
+.recovery-page .recovery-date-shell input[type="date"] {
+  display:block;flex:1;min-width:0;height:45px;padding:0 10px;
+  color:#31485a;font:400 13px/1.4 "Inter",sans-serif;
+  background:transparent;border:0;outline:0;
+  color-scheme:light;
+}
+.recovery-page .recovery-date-shell input[type="date"]::-webkit-calendar-picker-indicator {cursor:pointer;opacity:.67;}
+.recovery-page .recovery-clear-date {
+  display:inline-flex;align-items:center;gap:4px;margin-top:5px;padding:3px 2px;
+  color:#a46c22;border:0;background:transparent;font:600 11px/1.3 "Inter",sans-serif;
+  cursor:pointer;
+}
+.recovery-page .recovery-clear-date:hover {text-decoration:underline;}
+.recovery-page .recovery-picker {position:relative;min-width:0;}
+.recovery-page .recovery-record-shell {background:#fffaf5;min-height:47px;}
+.recovery-page .recovery-record-shell input[type="text"] {
+  min-width:0;flex:1;height:46px;padding:0 9px;background:transparent;
+  color:#243b4d;font:400 13px/1.4 "Inter",sans-serif;
+}
+.recovery-page .recovery-record-shell input::placeholder {color:#8795a0;opacity:1;}
+.recovery-page .recovery-record-toggle,
+.recovery-page .recovery-record-clear {
+  flex:0 0 28px;width:28px;height:32px;display:grid;place-items:center;
+  margin-right:5px;padding:0;border:0;border-radius:8px;background:transparent;color:#9c671b;
+  cursor:pointer;
+}
+.recovery-page .recovery-record-toggle:hover,
+.recovery-page .recovery-record-clear:hover {background:#fbeacb;}
+.recovery-page .recovery-record-toggle:disabled {cursor:not-allowed;opacity:.35;}
+.recovery-page .recovery-field-hint {
+  display:block;margin-top:7px;color:#748595;font:400 11px/1.5 "Inter",sans-serif;
+}
+.recovery-page .recovery-suggestions {
+  position:absolute;top:calc(100% + 7px);left:0;right:0;
+  z-index:80;max-height:285px;overflow-y:auto;overscroll-behavior:contain;
+  padding:6px;border:1px solid #ddbb87;border-radius:13px;
+  background:#fffefa;box-shadow:0 18px 34px rgba(38,31,18,.17);
+}
+.recovery-page .recovery-suggestion {
+  display:flex;align-items:center;gap:10px;width:100%;padding:10px;
+  border:0;border-radius:9px;background:transparent;text-align:left;
+  color:#243d52;cursor:pointer;font-family:"Inter",sans-serif;
+}
+.recovery-page .recovery-suggestion > svg:first-child {flex:0 0 auto;color:#bc7a26;}
+.recovery-page .recovery-suggestion > span {flex:1;min-width:0;}
+.recovery-page .recovery-suggestion strong {
+  display:block;white-space:normal;overflow-wrap:anywhere;
+  font:600 12px/1.5 "Inter",sans-serif;color:#183047;
+}
+.recovery-page .recovery-suggestion small {
+  display:block;margin-top:3px;color:#7d8b96;font:400 11px/1.4 "Inter",sans-serif;
+}
+.recovery-page .recovery-suggestion.is-highlighted,
+.recovery-page .recovery-suggestion:hover {background:#faebd3;}
+.recovery-page .recovery-suggestion.is-chosen {background:#fff3dd;}
+.recovery-page .recovery-no-suggestions {
+  padding:15px;color:#687c8d;text-align:center;
+  font:400 12px/1.5 "Inter",sans-serif;
+}
+
+/* Explicit modal styles. These do not depend on My Records rules.
+   Prevents the content from collapsing into unstyled text as seen in screenshot. */
+.recovery-page .recovery-modal-overlay {
+  position:fixed;inset:0;z-index:12000;display:grid;place-items:center;
+  padding:22px;background:rgba(6,22,33,.69);backdrop-filter:blur(7px);
+}
+.recovery-page .recovery-modal.recovery-prepare-modal {
+  display:flex;flex-direction:column;position:relative;
+  width:min(900px,100%);max-height:min(88dvh,830px);min-height:0;
+  overflow:hidden;border:1px solid #e8c48d;border-radius:23px;
+  background:#fffaf5;color:#203449;
+  box-shadow:0 30px 90px rgba(5,15,24,.38);
+  font-family:"Inter",sans-serif;
+}
+.recovery-page .recovery-prepare-modal .recovery-modal-heading {
+  display:flex;align-items:flex-start;justify-content:space-between;gap:16px;
+  flex:0 0 auto;padding:21px 26px 18px;
+  border:0;border-bottom:1px solid #e9d9c6;
+  background:linear-gradient(125deg,#fffdf9 0%,#fff3e2 100%);
+}
+.recovery-page .recovery-prepare-modal .recovery-modal-heading > div {min-width:0;flex:1;}
+.recovery-page .recovery-prepare-modal .recovery-modal-heading span {
+  display:block;color:#ad6c1f;font:700 10px/1.3 "Inter",sans-serif;letter-spacing:.18em;
+}
+.recovery-page .recovery-prepare-modal .recovery-modal-heading h2 {
+  margin:5px 0 5px;color:#152e45;
+  font:700 clamp(26px,3vw,36px)/1.05 "Cormorant Garamond",Georgia,serif;
+  letter-spacing:-.01em;
+}
+.recovery-page .recovery-prepare-modal .recovery-modal-heading p {
+  margin:0;color:#617383;overflow-wrap:anywhere;font:400 12px/1.5 "Inter",sans-serif;
+}
+.recovery-page .recovery-prepare-modal .recovery-modal-heading > button {
+  display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;
+  border:1px solid #e5d1b7;border-radius:50%;
+  background:#fffaf5;color:#955f1c;cursor:pointer;
+}
+.recovery-page .recovery-prepare-modal .recovery-modal-heading > button:hover {background:#fbe7c9;}
+.recovery-page .recovery-prepare-modal .recovery-prepare-body.recovery-preparation-content {
+  display:flex;flex-direction:column;flex:1 1 auto;min-height:0;gap:15px;
+  overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;
+  padding:20px 26px 22px;background:#fffaf5;
+}
+.recovery-page .recovery-prepare-modal .recovery-prepare-step {
+  display:flex;flex-direction:row;align-items:center;
+  justify-content:space-between;gap:24px;
+  padding:17px 18px;border:1px solid #ead7bf;border-radius:14px;
+  background:linear-gradient(120deg,#fffdf9,#f9eddf);
+}
+.recovery-page .recovery-prepare-modal .recovery-prepare-status > div:first-child {flex:1;min-width:0;}
+.recovery-page .recovery-prepare-modal .recovery-prepare-overline {
+  display:block;color:#a46b24;
+  font:700 10px/1.3 "Inter",sans-serif;letter-spacing:.16em;
+}
+.recovery-page .recovery-prepare-modal .recovery-prepare-status strong,
+.recovery-page .recovery-prepare-modal .recovery-prepare-section-title strong {
+  display:block;margin-top:6px;color:#1b344b;
+  font:700 24px/1.08 "Cormorant Garamond",Georgia,serif;
+}
+.recovery-page .recovery-prepare-modal .recovery-prepare-status p {
+  display:block;margin:6px 0 0;max-width:480px;color:#687b88;
+  font:400 12px/1.55 "Inter",sans-serif;
+}
+.recovery-page .recovery-prepare-modal .recovery-prepare-status-right {
+  display:flex;flex-direction:column;align-items:flex-end;gap:9px;flex:0 0 auto;
+}
+.recovery-page .recovery-prepare-modal .recovery-companion-badge {
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:8px 13px;border:1px solid #edc995;border-radius:999px;
+  color:#99601e;background:#fff3dc;
+  font:600 11px/1.2 "Inter",sans-serif;
+}
+.recovery-page .recovery-prepare-modal .recovery-companion-badge.is-connected {
+  background:#e8f7ed;border-color:#b7ddc4;color:#177342;
+}
+.recovery-page .recovery-prepare-modal .recovery-companion-badge.is-checking {
+  background:#edf5fe;border-color:#c0d8ed;color:#35668a;
+}
+.recovery-page .recovery-prepare-modal .recovery-mini-button {
+  display:inline-flex;align-items:center;gap:6px;
+  padding:8px 10px;border:1px solid #e5cfaf;border-radius:9px;
+  background:#fff9f0;color:#83571f;
+  font:600 11px/1.2 "Inter",sans-serif;cursor:pointer;
+}
+.recovery-page .recovery-prepare-modal .recovery-mini-button:hover {background:#fce7c6;}
+.recovery-page .recovery-prepare-modal .recovery-companion-version {
+  display:block;color:#72808d;font:400 11px/1.4 "Inter",sans-serif;
+}
+.recovery-page .recovery-prepare-modal .recovery-prepare-note {
+  display:flex;align-items:flex-start;gap:10px;
+  padding:13px 15px;border:1px solid #efd8ac;border-radius:12px;
+  background:#fff2dd;color:#795321;
+}
+.recovery-page .recovery-prepare-modal .recovery-prepare-note > svg {flex:0 0 auto;margin-top:2px;}
+.recovery-page .recovery-prepare-modal .recovery-prepare-note p {
+  margin:0;font:400 12px/1.58 "Inter",sans-serif;
+}
+.recovery-page .recovery-prepare-modal .recovery-prepare-note.is-next-step {
+  background:#f0f8ef;border-color:#cbe1cb;color:#326443;
+}
+.recovery-page .recovery-prepare-modal .recovery-prepare-section-title {
+  display:block;padding:2px 2px 0;
+}
+.recovery-page .recovery-prepare-modal .recovery-prepare-grid {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;
+}
+.recovery-page .recovery-prepare-modal .recovery-prepared-field {
+  display:flex;flex-direction:row;align-items:flex-start;justify-content:space-between;
+  gap:11px;min-width:0;padding:12px 13px;
+  border:1px solid #ead9c3;border-radius:12px;
+  background:#fffefa;
+}
+.recovery-page .recovery-prepare-modal .recovery-prepared-field > div {flex:1;min-width:0;}
+.recovery-page .recovery-prepare-modal .recovery-prepared-field span {
+  display:block;color:#7b8892;font:500 11px/1.4 "Inter",sans-serif;
+}
+.recovery-page .recovery-prepare-modal .recovery-prepared-field strong {
+  display:block;margin-top:5px;max-height:100px;
+  white-space:pre-wrap;overflow-wrap:anywhere;overflow-y:auto;
+  color:#183348;font:600 12px/1.5 "Inter",sans-serif;
+}
+.recovery-page .recovery-prepare-modal .recovery-copy-field {
+  display:grid;place-items:center;flex:0 0 32px;
+  width:32px;height:32px;margin:0;padding:0;
+  background:#fff4e2;color:#ad752b;border:1px solid #e9d3b2;border-radius:9px;
+  cursor:pointer;
+}
+.recovery-page .recovery-prepare-modal .recovery-copy-field:hover:not(:disabled) {background:#ffe4bd;}
+.recovery-page .recovery-prepare-modal .recovery-copy-field:disabled {opacity:.35;cursor:not-allowed;}
+.recovery-page .recovery-prepare-modal .recovery-modal-actions.recovery-prepare-actions {
+  display:flex;flex:0 0 auto;align-items:center;justify-content:flex-end;
+  gap:10px;flex-wrap:wrap;padding:15px 26px 18px;
+  border-top:1px solid #ecdcc9;background:#fffaf5;
+}
+.recovery-page .recovery-prepare-modal .recovery-copy-feedback {
+  flex:1;min-width:150px;color:#267146;overflow-wrap:anywhere;
+  font:500 11px/1.4 "Inter",sans-serif;
+}
+.recovery-page .recovery-prepare-modal .recovery-btn {
+  display:inline-flex;align-items:center;justify-content:center;
+  gap:9px;min-height:42px;padding:9px 15px;
+  border-radius:10px;font:600 12px/1.3 "Inter",sans-serif;
+  cursor:pointer;
+}
+.recovery-page .recovery-prepare-modal .recovery-btn.recovery-outline {
+  background:#fffaf4;color:#65411f;border:1px solid #c98a34;
+}
+.recovery-page .recovery-prepare-modal .recovery-btn.recovery-gold {
+  background:linear-gradient(110deg,#ffe4a4,#f8c768,#e5a13d);
+  border:1px solid #dba04c;color:#1b2835;
+}
+.recovery-page .recovery-modal-overlay button:focus-visible,
+.recovery-page .recovery-record-shell button:focus-visible,
+.recovery-page .recovery-date-shell button:focus-visible {
+  outline:3px solid #ba873f;outline-offset:2px;
+}
+@media (max-width:760px) {
+  .recovery-page .recovery-modal-overlay {padding:10px;}
+  .recovery-page .recovery-modal.recovery-prepare-modal {max-height:94dvh;border-radius:17px;}
+  .recovery-page .recovery-prepare-modal .recovery-modal-heading {padding:15px 17px;}
+  .recovery-page .recovery-prepare-modal .recovery-prepare-body.recovery-preparation-content {padding:14px 17px;}
+  .recovery-page .recovery-prepare-modal .recovery-prepare-grid {grid-template-columns:1fr;}
+  .recovery-page .recovery-prepare-modal .recovery-modal-actions.recovery-prepare-actions {padding:12px 17px;}
+}
+@media (max-width:490px) {
+  .recovery-page .recovery-prepare-modal .recovery-prepare-step {flex-direction:column;align-items:stretch;gap:12px;}
+  .recovery-page .recovery-prepare-modal .recovery-prepare-status-right {flex-direction:row;align-items:center;justify-content:space-between;}
+  .recovery-page .recovery-prepare-modal .recovery-copy-feedback {flex-basis:100%;}
+  .recovery-page .recovery-prepare-modal .recovery-btn {flex:1;}
+}
+
+/* RESYNQ Phase 2, additive recovery staging action */
+.recovery-page .recovery-prepare-modal .recovery-stage-row {display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 14px;background:#fffaf3;border:1px solid #e9c99d;border-radius:12px}
+.recovery-page .recovery-prepare-modal .recovery-stage-row .recovery-btn {flex:0 0 auto;min-width:190px}
+.recovery-page .recovery-prepare-modal .recovery-stage-row .recovery-btn:disabled {opacity:.55;cursor:not-allowed}
+.recovery-page .recovery-prepare-modal .recovery-stage-feedback {flex:1;min-width:170px;margin:0;color:#80572b;font:500 11px/1.55 "Inter",sans-serif;overflow-wrap:anywhere}
+@media(max-width:650px){.recovery-page .recovery-prepare-modal .recovery-stage-row .recovery-btn{width:100%}}
+
+
+/* =========================================================
+   RECOVERY ELIGIBILITY GUARD, v4
+   Scoped to Recovery only; no shared sidebar/topbar changes.
+   ========================================================= */
+.recovery-page .recovery-eligibility-caption {
+  display:flex; align-items:center; gap:8px;
+  margin:0 8px 13px; color:#7b6a56;
+  font:500 11px/1.5 "Inter",sans-serif;
+}
+.recovery-page .recovery-eligibility-caption > svg {
+  flex:0 0 auto; color:#b57b2e;
+}
+.recovery-page .recovery-status.status-backup {
+  background:#ecf5ff; border-color:#c7dfef; color:#246995;
+}
