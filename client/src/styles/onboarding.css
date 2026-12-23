@@ -1,0 +1,6982 @@
+/* =========================================================
+   RESYNQ SCHOOL SELECTION
+   ========================================================= */
+
+
+/* =========================================================
+   LEFT HERO
+   ========================================================= */
+
+.resynq-school-story-copy {
+  position: absolute;
+  z-index: 15;
+
+  top: 126px;
+  left: clamp(50px, 5.5vw, 92px);
+
+  width: min(620px, 47vw);
+}
+
+
+.resynq-school-story-copy::before {
+  content: "";
+
+  position: absolute;
+  z-index: -1;
+
+  top: -38px;
+  left: -40px;
+
+  width: 115%;
+  height: calc(100% + 70px);
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      ellipse at 25% 45%,
+      rgba(0, 4, 9, 0.7),
+      rgba(0, 6, 12, 0.38) 47%,
+      transparent 77%
+    );
+
+  filter: blur(8px);
+}
+
+
+.resynq-school-story-copy h1 {
+  margin: 0;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(
+      2.85rem,
+      3.6vw,
+      4.1rem
+    );
+
+  font-weight: 400;
+  line-height: 1.02;
+
+  letter-spacing: -0.04em;
+
+  text-shadow:
+    0 4px 12px
+    rgba(0, 0, 0, 0.92);
+}
+
+
+.resynq-school-story-copy h1 span,
+.resynq-school-story-copy h1 strong {
+  display: block;
+}
+
+
+.resynq-school-story-copy h1 strong {
+  font-weight: 400;
+
+  background:
+    linear-gradient(
+      180deg,
+      #fff1bd 0%,
+      #ffd783 27%,
+      #eca945 63%,
+      #b96c24 100%
+    );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  color: transparent;
+
+  -webkit-text-fill-color:
+    transparent;
+
+  filter:
+    drop-shadow(
+      0 3px 5px
+      rgba(0, 0, 0, 0.62)
+    );
+}
+
+
+.resynq-school-hero-description {
+  max-width: 600px;
+
+  margin:
+    18px
+    0
+    0;
+
+  color:
+    rgba(
+      226,
+      235,
+      240,
+      0.92
+    );
+
+  font-size: 0.86rem;
+  line-height: 1.52;
+
+  text-shadow:
+    0 3px 8px
+    rgba(0, 0, 0, 0.92);
+}
+
+
+/* =========================================================
+   LEFT FEATURE STRIP
+   ========================================================= */
+
+.resynq-school-feature-strip {
+  position: absolute;
+  z-index: 18;
+
+  top: 43%;
+
+  left:
+    clamp(
+      50px,
+      5.5vw,
+      92px
+    );
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 12px;
+
+  width:
+    min(
+      730px,
+      49vw
+    );
+}
+
+
+.resynq-school-feature {
+  display: grid;
+
+  grid-template-columns:
+    58px
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 10px;
+
+  min-width: 0;
+
+  padding:
+    10px
+    10px;
+
+  border:
+    1px solid
+    transparent;
+
+  border-radius: 17px;
+
+  transition:
+    border-color 180ms ease,
+    background 180ms ease,
+    transform 180ms ease;
+}
+
+
+.resynq-school-feature:hover {
+  transform:
+    translateY(-2px);
+
+  border-color:
+    rgba(
+      233,
+      177,
+      86,
+      0.18
+    );
+
+  background:
+    rgba(
+      2,
+      15,
+      24,
+      0.27
+    );
+}
+
+
+.resynq-school-feature-icon {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 52px;
+  height: 52px;
+
+  border:
+    1px solid
+    rgba(
+      238,
+      180,
+      84,
+      0.8
+    );
+
+  border-radius: 50%;
+
+  color: #efb554;
+
+  background:
+    radial-gradient(
+      circle at 35% 25%,
+      rgba(
+        238,
+        177,
+        75,
+        0.13
+      ),
+      rgba(
+        1,
+        13,
+        21,
+        0.74
+      )
+      67%
+    );
+
+  box-shadow:
+    inset
+    0 1px 0
+    rgba(
+      255,
+      255,
+      255,
+      0.07
+    ),
+
+    0 7px 20px
+    rgba(
+      0,
+      0,
+      0,
+      0.28
+    ),
+
+    0 0 17px
+    rgba(
+      228,
+      158,
+      56,
+      0.08
+    );
+}
+
+
+.resynq-school-feature-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+
+.resynq-school-feature strong {
+  display: block;
+
+  margin-bottom: 4px;
+
+  color: #fff7e9;
+
+  font-size: 0.67rem;
+
+  font-weight: 750;
+
+  line-height: 1.25;
+
+  text-shadow:
+    0 2px 6px
+    rgba(0, 0, 0, 0.92);
+}
+
+
+.resynq-school-feature p {
+  margin: 0;
+
+  color:
+    rgba(
+      216,
+      228,
+      234,
+      0.84
+    );
+
+  font-size: 0.53rem;
+
+  line-height: 1.45;
+
+  text-shadow:
+    0 2px 5px
+    rgba(0, 0, 0, 0.9);
+}
+
+
+/* =========================================================
+   RIGHT PANEL
+   ========================================================= */
+
+.resynq-school-panel {
+  width:
+    min(
+      100%,
+      625px
+    );
+}
+
+
+.resynq-school-panel-inner {
+  padding:
+    22px
+    35px
+    25px;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.resynq-school-header {
+  margin-bottom: 17px;
+}
+
+
+.resynq-school-header h2 {
+  margin:
+    0
+    0
+    7px;
+
+  color: #fff9ef;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(
+      2rem,
+      2.4vw,
+      2.65rem
+    );
+
+  font-weight: 400;
+
+  line-height: 1.04;
+
+  letter-spacing:
+    -0.033em;
+}
+
+
+.resynq-school-header p {
+  max-width: 500px;
+
+  margin: 0;
+
+  color:
+    rgba(
+      205,
+      219,
+      227,
+      0.82
+    );
+
+  font-size: 0.72rem;
+
+  line-height: 1.5;
+}
+
+
+.resynq-school-header p strong {
+  color: #e8ae51;
+
+  font-weight: 650;
+}
+
+
+/* =========================================================
+   SEARCH
+   ========================================================= */
+
+.resynq-school-search {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  width: 100%;
+
+  min-height: 47px;
+
+  margin-bottom: 16px;
+
+  border:
+    1px solid
+    rgba(
+      229,
+      166,
+      68,
+      0.72
+    );
+
+  border-radius: 9px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(
+        3,
+        21,
+        32,
+        0.96
+      ),
+      rgba(
+        1,
+        13,
+        22,
+        0.98
+      )
+    );
+
+  box-shadow:
+    inset
+    0 1px 0
+    rgba(
+      255,
+      255,
+      255,
+      0.035
+    ),
+
+    inset
+    0 5px 16px
+    rgba(
+      0,
+      0,
+      0,
+      0.16
+    );
+
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+
+.resynq-school-search:focus-within {
+  border-color: #f3c16b;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(
+      234,
+      173,
+      76,
+      0.06
+    ),
+
+    0 0 22px
+    rgba(
+      224,
+      155,
+      53,
+      0.1
+    );
+}
+
+
+.resynq-school-search-icon {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex:
+    0 0
+    51px;
+
+  height: 27px;
+
+  border-right:
+    1px solid
+    rgba(
+      229,
+      176,
+      90,
+      0.32
+    );
+
+  color: #f0b65b;
+}
+
+
+.resynq-school-search-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+
+.resynq-school-search input {
+  flex: 1;
+
+  min-width: 0;
+
+  height: 45px;
+
+  padding:
+    0
+    14px;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+
+  color: #fff9ef;
+
+  font-family: inherit;
+
+  font-size: 0.69rem;
+}
+
+
+.resynq-school-search input::placeholder {
+  color:
+    rgba(
+      147,
+      165,
+      175,
+      0.83
+    );
+}
+
+
+.resynq-school-search-clear {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 31px;
+  height: 31px;
+
+  margin-right: 7px;
+
+  padding: 0;
+
+  border: 0;
+
+  border-radius: 50%;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.035
+    );
+
+  color:
+    rgba(
+      206,
+      217,
+      223,
+      0.8
+    );
+
+  font-size: 1rem;
+
+  cursor: pointer;
+}
+
+
+.resynq-school-search-clear:hover {
+  color: #efb658;
+
+  background:
+    rgba(
+      234,
+      174,
+      79,
+      0.08
+    );
+}
+
+
+/* =========================================================
+   LIST
+   ========================================================= */
+
+.resynq-school-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 9px;
+
+  max-height: 319px;
+
+  padding-right: 4px;
+
+  overflow-y: auto;
+
+  scrollbar-width: thin;
+
+  scrollbar-color:
+    rgba(
+      219,
+      157,
+      61,
+      0.38
+    )
+    transparent;
+}
+
+
+.resynq-school-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+
+.resynq-school-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+
+.resynq-school-list::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(
+        240,
+        187,
+        96,
+        0.57
+      ),
+      rgba(
+        181,
+        111,
+        29,
+        0.34
+      )
+    );
+}
+
+
+/* =========================================================
+   SCHOOL CARD
+   ========================================================= */
+
+.resynq-school-card {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns:
+    27px
+    47px
+    minmax(0, 1fr)
+    auto;
+
+  align-items: center;
+
+  gap: 10px;
+
+  width: 100%;
+
+  min-height: 67px;
+
+  padding:
+    8px
+    13px;
+
+  border:
+    1px solid
+    rgba(
+      113,
+      140,
+      155,
+      0.42
+    );
+
+  border-radius: 11px;
+
+  background:
+    linear-gradient(
+      100deg,
+      rgba(
+        7,
+        28,
+        40,
+        0.89
+      ),
+      rgba(
+        2,
+        17,
+        28,
+        0.94
+      )
+    );
+
+  color: inherit;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  overflow: hidden;
+
+  box-shadow:
+    inset
+    0 1px 0
+    rgba(
+      255,
+      255,
+      255,
+      0.025
+    );
+
+  transition:
+    transform 150ms ease,
+    border-color 150ms ease,
+    background 150ms ease,
+    box-shadow 150ms ease;
+}
+
+
+.resynq-school-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 110px;
+  height: 100%;
+
+  opacity: 0;
+
+  background:
+    radial-gradient(
+      circle at left center,
+      rgba(
+        238,
+        178,
+        81,
+        0.13
+      ),
+      transparent
+      72%
+    );
+
+  transition:
+    opacity 160ms ease;
+}
+
+
+.resynq-school-card:hover {
+  transform:
+    translateY(-1px);
+
+  border-color:
+    rgba(
+      226,
+      169,
+      78,
+      0.58
+    );
+
+  background:
+    linear-gradient(
+      100deg,
+      rgba(
+        16,
+        34,
+        43,
+        0.94
+      ),
+      rgba(
+        2,
+        17,
+        28,
+        0.97
+      )
+    );
+}
+
+
+.resynq-school-card:hover::before {
+  opacity: 1;
+}
+
+
+/* =========================================================
+   SELECTED CARD
+   ========================================================= */
+
+.resynq-school-card.is-selected {
+  border-color:
+    rgba(
+      255,
+      210,
+      119,
+      0.96
+    );
+
+  background:
+    linear-gradient(
+      100deg,
+      rgba(
+        58,
+        47,
+        25,
+        0.58
+      ),
+      rgba(
+        8,
+        28,
+        38,
+        0.96
+      )
+      39%,
+      rgba(
+        2,
+        17,
+        27,
+        0.98
+      )
+    );
+
+  box-shadow:
+    inset
+    0 1px 0
+    rgba(
+      255,
+      240,
+      200,
+      0.12
+    ),
+
+    0 0 0 1px
+    rgba(
+      216,
+      143,
+      36,
+      0.07
+    ),
+
+    0 8px 24px
+    rgba(
+      0,
+      0,
+      0,
+      0.25
+    ),
+
+    0 0 22px
+    rgba(
+      231,
+      166,
+      66,
+      0.09
+    );
+}
+
+
+.resynq-school-card.is-selected::before {
+  opacity: 1;
+}
+
+
+/* =========================================================
+   RADIO
+   ========================================================= */
+
+.resynq-school-radio {
+  position: relative;
+
+  z-index: 2;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 21px;
+  height: 21px;
+
+  border:
+    1.5px solid
+    rgba(
+      136,
+      159,
+      172,
+      0.68
+    );
+
+  border-radius: 50%;
+
+  background:
+    rgba(
+      1,
+      13,
+      21,
+      0.74
+    );
+}
+
+
+.resynq-school-radio span {
+  width: 9px;
+  height: 9px;
+
+  border-radius: 50%;
+
+  background: transparent;
+
+  transition:
+    background 160ms ease,
+    box-shadow 160ms ease;
+}
+
+
+.resynq-school-card.is-selected
+.resynq-school-radio {
+  border-color: #f2bc60;
+}
+
+
+.resynq-school-card.is-selected
+.resynq-school-radio span {
+  background:
+    linear-gradient(
+      145deg,
+      #fff0b9,
+      #e29a36
+    );
+
+  box-shadow:
+    0 0 8px
+    rgba(
+      239,
+      176,
+      77,
+      0.48
+    );
+}
+
+
+/* =========================================================
+   GOLD SCHOOL ICON
+   ========================================================= */
+
+.resynq-school-card-icon {
+  position: relative;
+
+  z-index: 2;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+}
+
+
+.resynq-school-card-icon::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 4px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(
+        233,
+        169,
+        70,
+        0.13
+      ),
+      transparent
+      67%
+    );
+
+  filter: blur(4px);
+}
+
+
+.resynq-school-card-icon img {
+  position: relative;
+
+  z-index: 2;
+
+  display: block;
+
+  width: 42px;
+  height: 42px;
+
+  object-fit: contain;
+
+  filter:
+    drop-shadow(
+      0 4px 4px
+      rgba(
+        0,
+        0,
+        0,
+        0.48
+      )
+    )
+    drop-shadow(
+      0 0 5px
+      rgba(
+        232,
+        167,
+        64,
+        0.18
+      )
+    );
+}
+
+
+/* =========================================================
+   CARD INFORMATION
+   ========================================================= */
+
+.resynq-school-card-info {
+  position: relative;
+
+  z-index: 2;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+
+  min-width: 0;
+}
+
+
+.resynq-school-card-info
+> strong {
+  overflow: hidden;
+
+  color: #fff9ef;
+
+  font-size: 0.72rem;
+
+  font-weight: 700;
+
+  line-height: 1.2;
+
+  white-space: nowrap;
+
+  text-overflow: ellipsis;
+}
+
+
+.resynq-school-card-meta {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color:
+    rgba(
+      174,
+      194,
+      204,
+      0.78
+    );
+
+  font-size: 0.57rem;
+}
+
+
+.resynq-school-card-meta i {
+  display: block;
+
+  width: 1px;
+  height: 11px;
+
+  background:
+    rgba(
+      223,
+      174,
+      92,
+      0.3
+    );
+}
+
+
+/* =========================================================
+   SELECTED BADGE
+   ========================================================= */
+
+.resynq-school-selected-badge {
+  position: relative;
+
+  z-index: 2;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  padding:
+    5px
+    8px;
+
+  border:
+    1px solid
+    rgba(
+      231,
+      172,
+      77,
+      0.37
+    );
+
+  border-radius: 999px;
+
+  background:
+    rgba(
+      222,
+      157,
+      57,
+      0.08
+    );
+
+  color: #edb158;
+
+  font-size: 0.48rem;
+
+  font-weight: 750;
+}
+
+
+.resynq-school-selected-badge svg {
+  width: 11px;
+  height: 11px;
+}
+
+
+/* =========================================================
+   CARD ARROW
+   ========================================================= */
+
+.resynq-school-card-arrow {
+  position: relative;
+
+  z-index: 2;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 29px;
+  height: 29px;
+
+  color:
+    rgba(
+      202,
+      215,
+      221,
+      0.73
+    );
+
+  transition:
+    color 150ms ease,
+    transform 150ms ease;
+}
+
+
+.resynq-school-card-arrow svg {
+  width: 17px;
+  height: 17px;
+}
+
+
+.resynq-school-card:hover
+.resynq-school-card-arrow {
+  color: #efb457;
+
+  transform:
+    translateX(2px);
+}
+
+
+/* =========================================================
+   EMPTY / LOADING STATE
+   ========================================================= */
+
+.resynq-school-state {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-height: 190px;
+
+  padding: 22px;
+
+  color:
+    rgba(
+      186,
+      203,
+      211,
+      0.76
+    );
+
+  text-align: center;
+}
+
+
+.resynq-school-state-icon {
+  width: 69px;
+  height: 69px;
+
+  margin-bottom: 8px;
+
+  object-fit: contain;
+
+  opacity: 0.72;
+
+  filter:
+    drop-shadow(
+      0 4px 7px
+      rgba(
+        0,
+        0,
+        0,
+        0.5
+      )
+    );
+}
+
+
+.resynq-school-state strong {
+  margin-bottom: 5px;
+
+  color: #fff7e8;
+
+  font-size: 0.72rem;
+}
+
+
+.resynq-school-state p {
+  max-width: 320px;
+
+  margin: 0;
+
+  font-size: 0.58rem;
+
+  line-height: 1.45;
+}
+
+
+.resynq-school-loader {
+  width: 31px;
+  height: 31px;
+
+  margin-bottom: 12px;
+
+  border:
+    2px solid
+    rgba(
+      234,
+      176,
+      83,
+      0.18
+    );
+
+  border-top-color:
+    #edb45a;
+
+  border-radius: 50%;
+
+  animation:
+    resynq-school-spin
+    0.75s
+    linear
+    infinite;
+}
+
+
+@keyframes resynq-school-spin {
+  to {
+    transform:
+      rotate(360deg);
+  }
+}
+
+
+.resynq-school-retry {
+  margin-top: 11px;
+
+  padding:
+    7px
+    16px;
+
+  border:
+    1px solid
+    rgba(
+      231,
+      172,
+      79,
+      0.52
+    );
+
+  border-radius: 7px;
+
+  background:
+    rgba(
+      227,
+      161,
+      62,
+      0.07
+    );
+
+  color: #eeb45a;
+
+  font: inherit;
+
+  font-size: 0.58rem;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.resynq-school-actions {
+  display: grid;
+
+  grid-template-columns:
+    0.86fr
+    1.14fr;
+
+  gap: 11px;
+
+  margin-top: 17px;
+}
+
+
+.resynq-school-back-button,
+.resynq-school-continue-button {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  min-height: 45px;
+
+  padding:
+    0
+    18px;
+
+  border-radius: 9px;
+
+  font-family: inherit;
+
+  font-size: 0.67rem;
+
+  font-weight: 750;
+
+  cursor: pointer;
+
+  transition:
+    transform 150ms ease,
+    border-color 150ms ease,
+    box-shadow 150ms ease,
+    opacity 150ms ease;
+}
+
+
+.resynq-school-back-button {
+  border:
+    1px solid
+    rgba(
+      224,
+      165,
+      70,
+      0.53
+    );
+
+  background:
+    rgba(
+      2,
+      16,
+      26,
+      0.87
+    );
+
+  color:
+    rgba(
+      244,
+      239,
+      227,
+      0.94
+    );
+}
+
+
+.resynq-school-back-button:hover {
+  transform:
+    translateY(-1px);
+
+  border-color:
+    rgba(
+      245,
+      198,
+      119,
+      0.8
+    );
+}
+
+
+.resynq-school-continue-button {
+  border:
+    1px solid
+    #ffe4a6;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffefbd,
+      #f9d481 35%,
+      #edaf50 70%,
+      #d9872d
+    );
+
+  color: #06121b;
+
+  box-shadow:
+    inset
+    0 1px 0
+    rgba(
+      255,
+      255,
+      255,
+      0.9
+    ),
+
+    0 10px 26px
+    rgba(
+      219,
+      147,
+      43,
+      0.19
+    );
+}
+
+
+.resynq-school-continue-button:hover:not(
+  :disabled
+) {
+  transform:
+    translateY(-1px);
+
+  box-shadow:
+    0 13px 32px
+    rgba(
+      219,
+      149,
+      45,
+      0.27
+    );
+}
+
+
+.resynq-school-continue-button:disabled {
+  border-color:
+    rgba(
+      122,
+      142,
+      154,
+      0.29
+    );
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(
+        65,
+        83,
+        94,
+        0.34
+      ),
+      rgba(
+        30,
+        47,
+        58,
+        0.44
+      )
+    );
+
+  color:
+    rgba(
+      161,
+      177,
+      186,
+      0.45
+    );
+
+  box-shadow: none;
+
+  cursor: not-allowed;
+}
+
+
+.resynq-school-back-button svg,
+.resynq-school-continue-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+
+/* =========================================================
+   SHORT LAPTOP
+   ========================================================= */
+
+@media (max-height: 820px) {
+
+  .resynq-school-story-copy {
+    top: 100px;
+  }
+
+
+  .resynq-school-story-copy h1 {
+    font-size:
+      clamp(
+        2.4rem,
+        3vw,
+        3.25rem
+      );
+  }
+
+
+  .resynq-school-hero-description {
+    margin-top: 11px;
+
+    font-size: 0.72rem;
+  }
+
+
+  .resynq-school-feature-strip {
+    top: 39%;
+  }
+
+
+  .resynq-school-feature {
+    grid-template-columns:
+      45px
+      1fr;
+
+    padding:
+      6px
+      5px;
+  }
+
+
+  .resynq-school-feature-icon {
+    width: 41px;
+    height: 41px;
+  }
+
+
+  .resynq-school-feature-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+
+  .resynq-school-feature strong {
+    font-size: 0.58rem;
+  }
+
+
+  .resynq-school-feature p {
+    font-size: 0.46rem;
+  }
+
+
+  .resynq-school-panel-inner {
+    padding:
+      17px
+      31px
+      18px;
+  }
+
+
+  .resynq-school-header {
+    margin-bottom: 11px;
+  }
+
+
+  .resynq-school-header h2 {
+    font-size: 1.86rem;
+  }
+
+
+  .resynq-school-header p {
+    font-size: 0.61rem;
+  }
+
+
+  .resynq-school-search {
+    min-height: 40px;
+
+    margin-bottom: 11px;
+  }
+
+
+  .resynq-school-search input {
+    height: 38px;
+  }
+
+
+  .resynq-school-list {
+    max-height: 245px;
+
+    gap: 7px;
+  }
+
+
+  .resynq-school-card {
+    min-height: 55px;
+
+    grid-template-columns:
+      24px
+      39px
+      minmax(0, 1fr)
+      auto;
+
+    padding:
+      5px
+      11px;
+  }
+
+
+  .resynq-school-card-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+
+  .resynq-school-card-icon img {
+    width: 35px;
+    height: 35px;
+  }
+
+
+  .resynq-school-card-info
+  > strong {
+    font-size: 0.64rem;
+  }
+
+
+  .resynq-school-card-meta {
+    font-size: 0.51rem;
+  }
+
+
+  .resynq-school-actions {
+    margin-top: 11px;
+  }
+
+
+  .resynq-school-back-button,
+  .resynq-school-continue-button {
+    min-height: 39px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .resynq-school-panel-inner {
+    padding:
+      21px
+      18px;
+  }
+
+
+  .resynq-school-header h2 {
+    font-size: 1.9rem;
+  }
+
+
+  .resynq-school-list {
+    max-height: 380px;
+  }
+
+
+  .resynq-school-card {
+    grid-template-columns:
+      23px
+      39px
+      minmax(0, 1fr)
+      auto;
+
+    padding:
+      8px
+      9px;
+  }
+
+
+  .resynq-school-card-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+
+  .resynq-school-card-icon img {
+    width: 35px;
+    height: 35px;
+  }
+
+
+  .resynq-school-selected-badge {
+    display: none;
+  }
+
+
+  .resynq-school-actions {
+    grid-template-columns:
+      1fr;
+  }
+}
+
+/* =========================================================
+   RESYNQ PREMIUM ONBOARDING
+   ========================================================= */
+
+
+
+.resynq-onboarding-page {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(620px, 1.08fr)
+    minmax(590px, 0.92fr);
+
+  width: 100%;
+
+  height: 100svh;
+
+  min-height: 690px;
+
+  overflow: hidden;
+
+  background: #020a12;
+
+  color: #fff9ef;
+}
+
+
+/* =========================================================
+   BACKGROUND
+   ========================================================= */
+
+.resynq-onboarding-background {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 0;
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-repeat: no-repeat;
+}
+
+
+.resynq-onboarding-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 1;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      90deg,
+
+      rgba(0, 5, 10, 0.42)
+      0%,
+
+      rgba(0, 7, 13, 0.2)
+      32%,
+
+      rgba(1, 8, 15, 0.19)
+      49%,
+
+      rgba(1, 9, 17, 0.62)
+      68%,
+
+      rgba(0, 7, 14, 0.96)
+      100%
+    );
+}
+
+
+.resynq-onboarding-vignette {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 2;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      180deg,
+
+      rgba(0, 3, 7, 0.3),
+
+      transparent 24%,
+
+      transparent 66%,
+
+      rgba(0, 4, 8, 0.81)
+    );
+
+  box-shadow:
+    inset
+    0 0 140px
+    rgba(0, 0, 0, 0.38);
+}
+
+
+/* =========================================================
+   LEFT SIDE
+   ========================================================= */
+
+.resynq-onboarding-story {
+  position: relative;
+
+  z-index: 10;
+
+  height: 100%;
+
+  min-width: 0;
+
+  padding:
+    29px
+    clamp(50px, 5.5vw, 92px)
+    33px;
+}
+
+
+.resynq-onboarding-story::before {
+  content: "";
+
+  position: absolute;
+
+  z-index: -1;
+
+  inset:
+    0 auto 0 0;
+
+  width: 76%;
+
+  background:
+    linear-gradient(
+      90deg,
+
+      rgba(0, 6, 11, 0.7),
+
+      rgba(0, 7, 13, 0.4)
+      43%,
+
+      transparent
+      100%
+    );
+}
+
+
+/* =========================================================
+   BRAND
+   ========================================================= */
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.resynq-onboarding-story-copy {
+  position: absolute;
+
+  z-index: 15;
+
+  top: 125px;
+
+  left:
+    clamp(50px, 5.5vw, 92px);
+
+  width:
+    min(610px, 46vw);
+}
+
+
+.resynq-onboarding-story-copy::before {
+  content: "";
+
+  position: absolute;
+
+  z-index: -1;
+
+  top: -35px;
+  left: -38px;
+
+  width: 112%;
+
+  height:
+    calc(100% + 65px);
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      ellipse at 24% 45%,
+
+      rgba(0, 4, 9, 0.66),
+
+      rgba(0, 6, 11, 0.36)
+      46%,
+
+      transparent
+      76%
+    );
+
+  filter: blur(8px);
+}
+
+
+.resynq-onboarding-kicker {
+  margin:
+    0
+    0
+    15px;
+
+  color:
+    rgba(247, 249, 250, 0.96);
+
+  font-size: 0.6rem;
+
+  font-weight: 700;
+
+  letter-spacing: 0.42em;
+
+  text-shadow:
+    0 3px 8px
+    rgba(0, 0, 0, 1);
+}
+
+
+.resynq-onboarding-story-copy h1 {
+  margin: 0;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(
+      2.8rem,
+      3.45vw,
+      3.9rem
+    );
+
+  font-weight: 400;
+
+  line-height: 1.01;
+
+  letter-spacing:
+    -0.035em;
+
+  text-shadow:
+    0 4px 11px
+    rgba(0, 0, 0, 0.88);
+}
+
+
+.resynq-onboarding-story-copy
+h1 > span {
+  display: block;
+}
+
+
+.resynq-onboarding-story-copy
+h1 strong {
+  display: inline-block;
+
+  margin-right: 10px;
+
+  font-weight: 400;
+
+  background:
+    linear-gradient(
+      180deg,
+
+      #fff4c6 0%,
+
+      #ffd98a 28%,
+
+      #eeaf4f 60%,
+
+      #be7123 100%
+    );
+
+  background-clip: text;
+
+  -webkit-background-clip:
+    text;
+
+  color: transparent;
+
+  -webkit-text-fill-color:
+    transparent;
+
+  filter:
+    drop-shadow(
+      0 3px 4px
+      rgba(0, 0, 0, 0.7)
+    );
+}
+
+
+.resynq-inline-ending {
+  display: inline !important;
+
+  color: #fff9f1;
+}
+
+
+/* =========================================================
+   PREMIUM FEATURE STRIP
+   ========================================================= */
+
+.resynq-premium-feature-strip {
+  position: absolute;
+
+  z-index: 18;
+
+  top: 43%;
+
+  left:
+    clamp(50px, 5.5vw, 92px);
+
+  display: grid;
+
+  grid-template-columns:
+    1fr auto
+    1fr auto
+    1fr;
+
+  align-items: stretch;
+
+  width:
+    min(720px, 49vw);
+
+  min-height: 96px;
+
+  padding:
+    10px
+    13px;
+
+  border:
+    1px solid
+    rgba(235, 181, 87, 0.28);
+
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      105deg,
+
+      rgba(2, 14, 23, 0.77),
+
+      rgba(12, 24, 32, 0.62),
+
+      rgba(3, 14, 22, 0.8)
+    );
+
+  box-shadow:
+    inset
+    0 1px 0
+    rgba(255, 255, 255, 0.06),
+
+    0 16px 45px
+    rgba(0, 0, 0, 0.34),
+
+    0 0 30px
+    rgba(224, 156, 57, 0.07);
+
+  backdrop-filter:
+    blur(17px);
+
+  -webkit-backdrop-filter:
+    blur(17px);
+}
+
+
+.resynq-premium-feature-strip::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+
+  left: 12%;
+
+  width: 76%;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+
+      transparent,
+
+      rgba(
+        255,
+        224,
+        162,
+        0.56
+      ),
+
+      transparent
+    );
+}
+
+
+/* =========================================================
+   FEATURE
+   ========================================================= */
+
+.resynq-premium-feature {
+  display: grid;
+
+  grid-template-columns:
+    72px
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 7px;
+
+  min-width: 0;
+
+  padding:
+    5px
+    9px;
+}
+
+
+/* =========================================================
+   IMAGE ICON
+   ========================================================= */
+
+.resynq-premium-feature-icon {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 67px;
+
+  height: 67px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+
+      rgba(
+        242,
+        179,
+        70,
+        0.15
+      ),
+
+      rgba(
+        238,
+        167,
+        57,
+        0.04
+      )
+      55%,
+
+      transparent
+      72%
+    );
+}
+
+
+.resynq-premium-feature-icon::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 5px;
+
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 24px
+    rgba(233, 166, 65, 0.14);
+}
+
+
+.resynq-premium-feature-icon img {
+  position: relative;
+
+  z-index: 2;
+
+  display: block;
+
+  width: 66px;
+
+  height: 66px;
+
+  object-fit: contain;
+
+  filter:
+    drop-shadow(
+      0 5px 6px
+      rgba(0, 0, 0, 0.55)
+    )
+    drop-shadow(
+      0 0 9px
+      rgba(240, 176, 71, 0.3)
+    );
+
+  transition:
+    transform 180ms ease,
+    filter 180ms ease;
+}
+
+
+.resynq-premium-feature:hover
+.resynq-premium-feature-icon img {
+  transform:
+    translateY(-2px)
+    scale(1.04);
+
+  filter:
+    drop-shadow(
+      0 7px 8px
+      rgba(0, 0, 0, 0.6)
+    )
+    drop-shadow(
+      0 0 13px
+      rgba(247, 189, 83, 0.4)
+    );
+}
+
+
+/* =========================================================
+   FEATURE TEXT
+   ========================================================= */
+
+.resynq-premium-feature-copy {
+  min-width: 0;
+}
+
+
+.resynq-premium-feature-copy
+strong {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #fff8ec;
+
+  font-size: 0.69rem;
+
+  font-weight: 750;
+
+  line-height: 1.25;
+
+  text-shadow:
+    0 2px 6px
+    rgba(0, 0, 0, 0.86);
+}
+
+
+.resynq-premium-feature-copy p {
+  margin: 0;
+
+  color:
+    rgba(
+      221,
+      231,
+      236,
+      0.83
+    );
+
+  font-size: 0.54rem;
+
+  line-height: 1.42;
+
+  text-shadow:
+    0 2px 5px
+    rgba(0, 0, 0, 0.8);
+}
+
+
+/* =========================================================
+   FEATURE DIVIDER
+   ========================================================= */
+
+.resynq-feature-separator {
+  align-self: center;
+
+  width: 1px;
+
+  height: 57px;
+
+  margin:
+    0
+    3px;
+
+  background:
+    linear-gradient(
+      180deg,
+
+      transparent,
+
+      rgba(
+        224,
+        174,
+        91,
+        0.38
+      ),
+
+      transparent
+    );
+}
+
+
+/* =========================================================
+   LEFT FOOTER
+   ========================================================= */
+
+.resynq-onboarding-footer {
+  position: absolute;
+
+  z-index: 18;
+
+  left:
+    clamp(50px, 5.5vw, 92px);
+
+  bottom: 28px;
+}
+
+
+.resynq-onboarding-footer > span {
+  display: block;
+
+  width: 47px;
+
+  height: 1px;
+
+  margin-bottom: 11px;
+
+  background:
+    linear-gradient(
+      90deg,
+
+      #cb7928,
+
+      #f7cf81
+    );
+}
+
+
+.resynq-onboarding-footer p {
+  margin: 0;
+
+  color:
+    rgba(
+      237,
+      242,
+      245,
+      0.75
+    );
+
+  font-size: 0.56rem;
+
+  letter-spacing: 0.28em;
+
+  text-shadow:
+    0 2px 6px
+    rgba(0, 0, 0, 0.9);
+}
+
+
+/* =========================================================
+   RIGHT SIDE
+   ========================================================= */
+
+.resynq-onboarding-main {
+  position: relative;
+
+  z-index: 20;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  height: 100%;
+
+  min-width: 0;
+
+  padding:
+    80px
+    clamp(31px, 3.4vw, 55px)
+    30px;
+}
+
+
+/* =========================================================
+   LANGUAGE TOP
+   ========================================================= */
+
+.resynq-onboarding-language {
+  position: absolute;
+
+  z-index: 40;
+
+  top: 27px;
+
+  right:
+    clamp(31px, 3.5vw, 56px);
+}
+
+
+/* =========================================================
+   BACK BUTTON
+   ========================================================= */
+
+.resynq-onboarding-back {
+  position: absolute;
+
+  z-index: 40;
+
+  top: 29px;
+
+  left: 21px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 39px;
+
+  height: 39px;
+
+  padding: 0;
+
+  border:
+    1px solid
+    rgba(
+      232,
+      174,
+      82,
+      0.46
+    );
+
+  border-radius: 50%;
+
+  background:
+    rgba(
+      2,
+      15,
+      24,
+      0.74
+    );
+
+  color: #eab055;
+
+  cursor: pointer;
+
+  backdrop-filter:
+    blur(12px);
+
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease;
+}
+
+
+.resynq-onboarding-back svg {
+  width: 16px;
+
+  height: 16px;
+}
+
+
+.resynq-onboarding-back:hover {
+  transform:
+    translateX(-2px);
+
+  border-color:
+    rgba(
+      250,
+      207,
+      127,
+      0.8
+    );
+}
+
+
+/* =========================================================
+   MAIN PANEL
+   ========================================================= */
+
+.resynq-onboarding-panel {
+  position: relative;
+
+  width:
+    min(100%, 625px);
+
+  padding: 1px;
+
+  border-radius: 25px;
+
+  background:
+    linear-gradient(
+      145deg,
+
+      rgba(
+        250,
+        207,
+        126,
+        0.94
+      ),
+
+      rgba(
+        104,
+        120,
+        131,
+        0.19
+      )
+      28%,
+
+      rgba(
+        88,
+        104,
+        115,
+        0.14
+      )
+      68%,
+
+      rgba(
+        229,
+        159,
+        56,
+        0.91
+      )
+    );
+
+  box-shadow:
+    0
+    27px
+    75px
+    rgba(
+      0,
+      0,
+      0,
+      0.46
+    ),
+
+    0
+    0
+    45px
+    rgba(
+      218,
+      152,
+      53,
+      0.09
+    );
+}
+
+
+.resynq-onboarding-card-glow {
+  position: absolute;
+
+  top: -10px;
+
+  left: -10px;
+
+  width: 175px;
+
+  height: 160px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(
+      232,
+      169,
+      73,
+      0.14
+    );
+
+  filter: blur(50px);
+}
+
+
+.resynq-onboarding-panel-inner {
+  position: relative;
+
+  z-index: 2;
+
+  padding:
+    23px
+    37px
+    24px;
+
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      145deg,
+
+      rgba(
+        4,
+        21,
+        32,
+        0.975
+      ),
+
+      rgba(
+        1,
+        11,
+        19,
+        0.988
+      )
+    );
+
+  backdrop-filter:
+    blur(23px);
+}
+
+
+/* =========================================================
+   PREMIUM STEPPER
+   ========================================================= */
+
+.resynq-stepper {
+  display: flex;
+
+  align-items: flex-start;
+
+  justify-content: center;
+
+  width: 100%;
+
+  padding:
+    2px
+    8px
+    0;
+}
+
+
+.resynq-step-wrapper {
+  position: relative;
+
+  display: flex;
+
+  align-items: flex-start;
+
+  flex: 1;
+
+  min-width: 0;
+}
+
+
+.resynq-step-wrapper:last-child {
+  flex:
+    0 0 auto;
+}
+
+
+.resynq-step-item {
+  position: relative;
+
+  z-index: 4;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  min-width: 102px;
+
+  gap: 8px;
+}
+
+
+.resynq-step-circle-shell {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 41px;
+
+  height: 41px;
+
+  border-radius: 50%;
+}
+
+
+.resynq-step-circle-shell::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  border:
+    1px solid
+    rgba(
+      143,
+      163,
+      175,
+      0.25
+    );
+
+  border-radius: 50%;
+}
+
+
+.resynq-step-item.is-active
+.resynq-step-circle-shell::before {
+  content: "";
+
+  position: absolute;
+
+  inset: -12px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+
+      rgba(
+        255,
+        209,
+        118,
+        0.27
+      ),
+
+      transparent
+      67%
+    );
+
+  filter: blur(5px);
+
+  animation:
+    resynq-step-glow
+    2.6s
+    ease-in-out
+    infinite;
+}
+
+
+.resynq-step-circle {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 33px;
+
+  height: 33px;
+
+  overflow: hidden;
+
+  border:
+    1px solid
+    rgba(
+      139,
+      160,
+      172,
+      0.62
+    );
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      145deg,
+
+      #102937,
+
+      #03131f
+    );
+
+  color:
+    rgba(
+      205,
+      217,
+      223,
+      0.85
+    );
+
+  box-shadow:
+    inset
+    0 1px 0
+    rgba(
+      255,
+      255,
+      255,
+      0.05
+    ),
+
+    0
+    5px
+    13px
+    rgba(
+      0,
+      0,
+      0,
+      0.3
+    );
+}
+
+
+.resynq-step-shine {
+  position: absolute;
+
+  top: 3px;
+
+  left: 8px;
+
+  width: 15px;
+
+  height: 6px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.11
+    );
+
+  filter:
+    blur(1px);
+
+  transform:
+    rotate(-16deg);
+}
+
+
+.resynq-step-circle.active {
+  border-color:
+    #ffe5aa;
+
+  background:
+    linear-gradient(
+      145deg,
+
+      #fff0be,
+
+      #ffd77e
+      26%,
+
+      #efa940
+      65%,
+
+      #bd711f
+    );
+
+  color: #06121b;
+
+  box-shadow:
+    inset
+    0 1px 0
+    rgba(
+      255,
+      255,
+      255,
+      0.95
+    ),
+
+    0
+    0
+    19px
+    rgba(
+      238,
+      174,
+      70,
+      0.35
+    ),
+
+    0
+    6px
+    15px
+    rgba(
+      0,
+      0,
+      0,
+      0.33
+    );
+}
+
+
+.resynq-step-circle.completed {
+  border-color:
+    rgba(
+      236,
+      179,
+      84,
+      0.84
+    );
+
+  color: #f1b758;
+
+  background:
+    linear-gradient(
+      145deg,
+
+      #152b37,
+
+      #04131f
+    );
+}
+
+
+.resynq-step-circle.completed svg {
+  width: 16px;
+
+  height: 16px;
+}
+
+
+.resynq-step-number {
+  position: relative;
+
+  z-index: 2;
+
+  font-size: 0.7rem;
+
+  font-weight: 800;
+}
+
+
+.resynq-step-label {
+  position: relative;
+
+  max-width: 105px;
+
+  color:
+    rgba(
+      193,
+      207,
+      214,
+      0.75
+    );
+
+  font-size: 0.55rem;
+
+  text-align: center;
+
+  white-space: nowrap;
+}
+
+
+.resynq-step-label.active {
+  color: #efb653;
+
+  font-weight: 750;
+
+  text-shadow:
+    0
+    0
+    11px
+    rgba(
+      225,
+      157,
+      55,
+      0.25
+    );
+}
+
+
+.resynq-step-label.active::after {
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+
+  bottom: -6px;
+
+  width: 21px;
+
+  height: 1px;
+
+  transform:
+    translateX(-50%);
+
+  background:
+    linear-gradient(
+      90deg,
+
+      transparent,
+
+      #efb454,
+
+      transparent
+    );
+}
+
+
+.resynq-step-label.completed {
+  color:
+    rgba(
+      244,
+      241,
+      230,
+      0.92
+    );
+}
+
+
+.resynq-step-line {
+  position: relative;
+
+  flex: 1;
+
+  height: 41px;
+
+  min-width: 35px;
+
+  margin:
+    0
+    5px;
+}
+
+
+.resynq-step-line::before {
+  content: "";
+
+  position: absolute;
+
+  top: 20px;
+
+  left: 0;
+
+  right: 0;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+
+      rgba(
+        120,
+        145,
+        159,
+        0.22
+      ),
+
+      rgba(
+        148,
+        170,
+        181,
+        0.53
+      ),
+
+      rgba(
+        120,
+        145,
+        159,
+        0.22
+      )
+    );
+}
+
+
+.resynq-step-line.completed::before {
+  background:
+    linear-gradient(
+      90deg,
+
+      #cf812b,
+
+      #f1b95a,
+
+      #f5d086
+    );
+}
+
+
+@keyframes resynq-step-glow {
+
+  0%,
+  100% {
+    opacity: 0.6;
+
+    transform:
+      scale(0.95);
+  }
+
+  50% {
+    opacity: 1;
+
+    transform:
+      scale(1.07);
+  }
+}
+
+
+.resynq-onboarding-divider {
+  width: 100%;
+
+  height: 1px;
+
+  margin:
+    19px
+    0
+    17px;
+
+  background:
+    linear-gradient(
+      90deg,
+
+      transparent,
+
+      rgba(
+        232,
+        178,
+        91,
+        0.32
+      ),
+
+      transparent
+    );
+}
+
+
+/* =========================================================
+   FORM HEADER
+   ========================================================= */
+
+.resynq-register-header {
+  margin-bottom: 16px;
+}
+
+
+.resynq-register-header h2 {
+  margin:
+    0
+    0
+    7px;
+
+  color: #fffaf1;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(
+      1.85rem,
+      2.15vw,
+      2.45rem
+    );
+
+  font-weight: 400;
+
+  line-height: 1.04;
+
+  letter-spacing:
+    -0.027em;
+}
+
+
+.resynq-register-header p {
+  max-width: 490px;
+
+  margin: 0;
+
+  color:
+    rgba(
+      205,
+      217,
+      224,
+      0.81
+    );
+
+  font-size: 0.66rem;
+
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.resynq-onboarding-error {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  margin-bottom: 12px;
+
+  padding:
+    8px
+    11px;
+
+  border:
+    1px solid
+    rgba(
+      232,
+      107,
+      107,
+      0.32
+    );
+
+  border-radius: 8px;
+
+  background:
+    rgba(
+      127,
+      37,
+      37,
+      0.2
+    );
+
+  color: #efabab;
+
+  font-size: 0.62rem;
+}
+
+
+.resynq-onboarding-error > span {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 18px;
+
+  height: 18px;
+
+  border:
+    1px solid
+    currentColor;
+
+  border-radius: 50%;
+}
+
+
+.resynq-onboarding-error p {
+  margin: 0;
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.resynq-register-form {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 9px;
+}
+
+
+.resynq-onboarding-form-group {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+
+.resynq-onboarding-form-group
+> label {
+  color: #fff0d2;
+
+  font-size: 0.64rem;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   INPUT
+   ========================================================= */
+
+.resynq-onboarding-input {
+  display: flex;
+
+  align-items: center;
+
+  min-height: 41px;
+
+  padding:
+    0
+    10px;
+
+  border:
+    1px solid
+    rgba(
+      221,
+      157,
+      55,
+      0.64
+    );
+
+  border-radius: 8px;
+
+  background:
+    rgba(
+      2,
+      15,
+      24,
+      0.9
+    );
+
+  box-shadow:
+    inset
+    0
+    4px
+    13px
+    rgba(
+      0,
+      0,
+      0,
+      0.23
+    );
+}
+
+
+.resynq-onboarding-input:focus-within {
+  border-color:
+    #f0bf69;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(
+      230,
+      173,
+      83,
+      0.06
+    ),
+
+    0 0 18px
+    rgba(
+      220,
+      154,
+      57,
+      0.1
+    );
+}
+
+
+.resynq-onboarding-input-icon {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex:
+    0 0
+    37px;
+
+  height: 24px;
+
+  margin-right: 10px;
+
+  padding-right: 10px;
+
+  border-right:
+    1px solid
+    rgba(
+      235,
+      181,
+      91,
+      0.38
+    );
+
+  color: #eeb457;
+}
+
+
+.resynq-onboarding-input-icon svg {
+  width: 16px;
+
+  height: 16px;
+}
+
+
+.resynq-onboarding-input input {
+  flex: 1;
+
+  min-width: 0;
+
+  height: 39px;
+
+  padding: 0;
+
+  border: 0;
+
+  outline: none;
+
+  background: transparent;
+
+  color: #fffaf2;
+
+  font-family: inherit;
+
+  font-size: 0.69rem;
+}
+
+
+.resynq-onboarding-input
+input::placeholder {
+  color:
+    rgba(
+      135,
+      153,
+      164,
+      0.88
+    );
+}
+
+
+/* =========================================================
+   EYE
+   ========================================================= */
+
+.resynq-onboarding-eye {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 34px;
+
+  height: 34px;
+
+  padding: 0;
+
+  border: 0;
+
+  border-radius: 50%;
+
+  background: transparent;
+
+  color: #e8ae52;
+
+  cursor: pointer;
+}
+
+
+.resynq-onboarding-eye:hover {
+  background:
+    rgba(
+      225,
+      166,
+      74,
+      0.08
+    );
+
+  color: #ffd083;
+}
+
+
+.resynq-onboarding-eye svg {
+  width: 17px;
+
+  height: 17px;
+}
+
+
+/* =========================================================
+   HELP TEXT
+   ========================================================= */
+
+.resynq-onboarding-helper {
+  color:
+    rgba(
+      168,
+      185,
+      195,
+      0.72
+    );
+
+  font-size: 0.51rem;
+
+  line-height: 1.35;
+}
+
+
+/* =========================================================
+   LANGUAGE CHOICE
+   ========================================================= */
+
+.resynq-language-choice {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 8px;
+}
+
+
+.resynq-language-choice button {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  min-height: 38px;
+
+  padding:
+    0
+    13px;
+
+  border:
+    1px solid
+    rgba(
+      132,
+      154,
+      166,
+      0.52
+    );
+
+  border-radius: 8px;
+
+  background:
+    rgba(
+      2,
+      16,
+      26,
+      0.9
+    );
+
+  color:
+    rgba(
+      211,
+      221,
+      226,
+      0.81
+    );
+
+  font-family: inherit;
+
+  font-size: 0.63rem;
+
+  cursor: pointer;
+}
+
+
+.resynq-language-choice
+button.active {
+  border-color:
+    #eab050;
+
+  color:
+    #f1b954;
+
+  background:
+    linear-gradient(
+      135deg,
+
+      rgba(
+        209,
+        141,
+        42,
+        0.15
+      ),
+
+      rgba(
+        3,
+        20,
+        31,
+        0.94
+      )
+    );
+
+  box-shadow:
+    0 0 14px
+    rgba(
+      222,
+      157,
+      57,
+      0.06
+    );
+}
+
+
+.language-globe {
+  font-size: 1rem;
+
+  line-height: 1;
+}
+
+
+/* =========================================================
+   TERMS
+   ========================================================= */
+
+.resynq-terms-row {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 8px;
+
+  color:
+    rgba(
+      211,
+      221,
+      226,
+      0.81
+    );
+
+  font-size: 0.57rem;
+
+  line-height: 1.4;
+
+  cursor: pointer;
+}
+
+
+.resynq-terms-row > input {
+  position: absolute;
+
+  opacity: 0;
+}
+
+
+.resynq-terms-box {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex:
+    0 0
+    16px;
+
+  width: 16px;
+
+  height: 16px;
+
+  border:
+    1px solid
+    rgba(
+      231,
+      175,
+      84,
+      0.66
+    );
+
+  border-radius: 4px;
+
+  color: #06121b;
+}
+
+
+.resynq-terms-box svg {
+  width: 10px;
+
+  height: 10px;
+
+  opacity: 0;
+}
+
+
+.resynq-terms-row
+input:checked
++
+.resynq-terms-box {
+  background:
+    linear-gradient(
+      135deg,
+
+      #ffe8a8,
+
+      #d9993b
+    );
+
+  border-color:
+    #efbd67;
+}
+
+
+.resynq-terms-row
+input:checked
++
+.resynq-terms-box svg {
+  opacity: 1;
+}
+
+
+.resynq-terms-text button {
+  padding: 0;
+
+  border: 0;
+
+  background: none;
+
+  color: #edb158;
+
+  font: inherit;
+
+  font-weight: 700;
+
+  text-decoration: underline;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   PRIMARY
+   ========================================================= */
+
+.resynq-onboarding-primary {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  width: 100%;
+
+  min-height: 43px;
+
+  margin-top: 1px;
+
+  border:
+    1px solid
+    #ffe1a0;
+
+  border-radius: 8px;
+
+  background:
+    linear-gradient(
+      135deg,
+
+      #ffecb5,
+
+      #f8cf80 34%,
+
+      #edaf52 70%,
+
+      #dc8c2e
+    );
+
+  color: #06121b;
+
+  font-family: inherit;
+
+  font-size: 0.68rem;
+
+  font-weight: 800;
+
+  cursor: pointer;
+
+  box-shadow:
+    inset
+    0
+    1px
+    0
+    rgba(
+      255,
+      255,
+      255,
+      0.82
+    ),
+
+    0
+    9px
+    25px
+    rgba(
+      217,
+      148,
+      44,
+      0.19
+    );
+
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease;
+}
+
+
+.resynq-onboarding-primary:hover:not(
+  :disabled
+) {
+  transform:
+    translateY(-1px);
+
+  box-shadow:
+    0
+    13px
+    33px
+    rgba(
+      216,
+      147,
+      44,
+      0.28
+    );
+}
+
+
+.resynq-onboarding-primary svg {
+  width: 16px;
+
+  height: 16px;
+}
+
+
+.resynq-onboarding-primary:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   LOGIN LINK
+   ========================================================= */
+
+.resynq-existing-account {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 6px;
+
+  margin-top: 14px;
+
+  padding-top: 13px;
+
+  border-top:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.065
+    );
+
+  color:
+    rgba(
+      175,
+      190,
+      199,
+      0.78
+    );
+
+  font-size: 0.59rem;
+}
+
+
+.resynq-existing-account a {
+  color: #eab056;
+
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+
+.resynq-existing-account a:hover {
+  color: #ffd084;
+
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   SHORT LAPTOP
+   ========================================================= */
+
+@media (max-height: 820px) {
+
+  .resynq-onboarding-page {
+    min-height: 620px;
+  }
+
+
+  .resynq-onboarding-story {
+    padding-top: 20px;
+  }
+
+
+ 
+
+
+
+  .resynq-onboarding-story-copy {
+    top: 99px;
+  }
+
+
+  .resynq-onboarding-story-copy h1 {
+    font-size:
+      clamp(
+        2.35rem,
+        2.9vw,
+        3.2rem
+      );
+  }
+
+
+  .resynq-onboarding-kicker {
+    font-size: 0.53rem;
+
+    margin-bottom: 11px;
+  }
+
+
+  .resynq-premium-feature-strip {
+    top: 39%;
+
+    min-height: 79px;
+
+    padding:
+      7px
+      10px;
+  }
+
+
+  .resynq-premium-feature {
+    grid-template-columns:
+      56px
+      1fr;
+
+    padding:
+      2px
+      7px;
+  }
+
+
+  .resynq-premium-feature-icon {
+    width: 54px;
+
+    height: 54px;
+  }
+
+
+  .resynq-premium-feature-icon img {
+    width: 53px;
+
+    height: 53px;
+  }
+
+
+  .resynq-premium-feature-copy
+  strong {
+    font-size: 0.6rem;
+  }
+
+
+  .resynq-premium-feature-copy
+  p {
+    font-size: 0.48rem;
+  }
+
+
+  .resynq-feature-separator {
+    height: 47px;
+  }
+
+
+  .resynq-onboarding-main {
+    padding-top: 68px;
+  }
+
+
+  .resynq-onboarding-panel-inner {
+    padding:
+      17px
+      32px
+      18px;
+  }
+
+
+  .resynq-step-circle-shell {
+    width: 36px;
+
+    height: 36px;
+  }
+
+
+  .resynq-step-circle {
+    width: 29px;
+
+    height: 29px;
+  }
+
+
+  .resynq-step-item {
+    min-width: 89px;
+
+    gap: 6px;
+  }
+
+
+  .resynq-step-line {
+    height: 36px;
+  }
+
+
+  .resynq-step-line::before {
+    top: 17px;
+  }
+
+
+  .resynq-step-label {
+    font-size: 0.49rem;
+  }
+
+
+  .resynq-onboarding-divider {
+    margin:
+      13px
+      0
+      12px;
+  }
+
+
+  .resynq-register-header {
+    margin-bottom: 11px;
+  }
+
+
+  .resynq-register-header h2 {
+    font-size: 1.8rem;
+  }
+
+
+  .resynq-register-header p {
+    font-size: 0.58rem;
+  }
+
+
+  .resynq-register-form {
+    gap: 7px;
+  }
+
+
+  .resynq-onboarding-input {
+    min-height: 37px;
+  }
+
+
+  .resynq-onboarding-input input {
+    height: 35px;
+
+    font-size: 0.65rem;
+  }
+
+
+  .resynq-language-choice button {
+    min-height: 35px;
+  }
+
+
+  .resynq-onboarding-primary {
+    min-height: 39px;
+  }
+
+
+  .resynq-existing-account {
+    margin-top: 9px;
+
+    padding-top: 9px;
+  }
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 980px) {
+
+  .resynq-onboarding-page {
+    display: block;
+
+    height: auto;
+
+    min-height: 100svh;
+
+    overflow-y: auto;
+  }
+
+
+  .resynq-onboarding-background {
+    position: fixed;
+
+    background-position:
+      37% center;
+  }
+
+
+  .resynq-onboarding-overlay {
+    position: fixed;
+
+    background:
+      rgba(
+        1,
+        9,
+        16,
+        0.87
+      );
+  }
+
+
+  .resynq-onboarding-vignette {
+    position: fixed;
+  }
+
+
+  .resynq-onboarding-story {
+    display: none;
+  }
+
+
+  .resynq-onboarding-main {
+    min-height: 100svh;
+
+    padding:
+      95px
+      24px
+      34px;
+  }
+
+
+  .resynq-onboarding-back {
+    left: 24px;
+  }
+
+
+  .resynq-onboarding-language {
+    right: 24px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .resynq-onboarding-main {
+    padding:
+      87px
+      13px
+      24px;
+  }
+
+
+  .resynq-onboarding-panel-inner {
+    padding:
+      22px
+      19px;
+  }
+
+
+  .resynq-step-item {
+    min-width: 70px;
+  }
+
+
+  .resynq-step-label {
+    max-width: 72px;
+
+    font-size: 0.48rem;
+
+    white-space: normal;
+  }
+
+
+  .resynq-register-header h2 {
+    font-size: 1.9rem;
+  }
+
+
+  .resynq-language-choice {
+    grid-template-columns: 1fr;
+  }
+}
+/* =========================================================
+   SCHOOL SELECTION - FINAL OVERRIDE
+   Keep this at the VERY BOTTOM of onboarding.css
+   ========================================================= */
+
+.resynq-onboarding-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  height: 100vh;
+  overflow: hidden;
+  background: #020d15;
+}
+
+/* =========================================================
+   LEFT + RIGHT MAIN LAYOUT
+   ========================================================= */
+
+.resynq-onboarding-story {
+  position: absolute;
+  inset: 0 auto 0 0;
+
+  width: 57%;
+  height: 100vh;
+
+  overflow: hidden;
+}
+
+.resynq-onboarding-main {
+  position: absolute !important;
+
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+
+  width: 43% !important;
+  height: 100vh !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  padding:
+    88px
+    34px
+    28px !important;
+
+  overflow: hidden !important;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(1, 11, 18, 0.38),
+      rgba(1, 12, 20, 0.9) 18%,
+      rgba(1, 12, 20, 0.98)
+    );
+}
+
+
+/* =========================================================
+   BACKGROUND
+   ========================================================= */
+
+.resynq-onboarding-background {
+  position: fixed !important;
+  inset: 0 !important;
+
+  width: 100vw !important;
+  height: 100vh !important;
+
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+
+  z-index: 0 !important;
+}
+
+.resynq-onboarding-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(1, 8, 13, 0.18) 0%,
+      rgba(1, 10, 17, 0.06) 41%,
+      rgba(1, 12, 20, 0.72) 58%,
+      rgba(1, 12, 20, 0.96) 100%
+    );
+}
+
+.resynq-onboarding-vignette {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.13),
+      transparent 22%,
+      transparent 72%,
+      rgba(0, 0, 0, 0.54)
+    );
+}
+
+
+/* =========================================================
+   BRAND
+   ========================================================= */
+
+
+
+
+
+
+
+
+/* =========================================================
+   LEFT HERO
+   ========================================================= */
+
+.resynq-school-story-copy {
+  position: absolute !important;
+
+  top: 128px !important;
+  left: 56px !important;
+
+  z-index: 15 !important;
+
+  width: 690px !important;
+  max-width: calc(100% - 105px) !important;
+}
+
+.resynq-school-story-copy .resynq-onboarding-kicker {
+  margin:
+    0
+    0
+    18px !important;
+
+  color:
+    rgba(237, 243, 247, 0.88) !important;
+
+  font-size:
+    0.65rem !important;
+
+  font-weight:
+    700 !important;
+
+  letter-spacing:
+    0.34em !important;
+
+  line-height:
+    1 !important;
+
+  text-shadow:
+    0 3px 10px
+    rgba(0, 0, 0, 0.95);
+}
+
+.resynq-school-story-copy h1 {
+  display: block !important;
+
+  width: 100% !important;
+
+  margin: 0 !important;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif !important;
+
+  font-size:
+    clamp(
+      3rem,
+      3.6vw,
+      4.15rem
+    ) !important;
+
+  font-weight:
+    400 !important;
+
+  line-height:
+    1.02 !important;
+
+  letter-spacing:
+    -0.045em !important;
+
+  text-align:
+    left !important;
+
+  color:
+    #fff8ed !important;
+}
+
+.resynq-school-story-copy h1 span {
+  display: block !important;
+
+  color:
+    #fff8ed !important;
+}
+
+.resynq-school-story-copy h1 strong {
+  display: block !important;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif !important;
+
+  font-weight:
+    400 !important;
+
+  background:
+    linear-gradient(
+      180deg,
+      #fff0bb 0%,
+      #fbd27f 30%,
+      #e8a044 64%,
+      #b96b27 100%
+    ) !important;
+
+  background-clip:
+    text !important;
+
+  -webkit-background-clip:
+    text !important;
+
+  color:
+    transparent !important;
+
+  -webkit-text-fill-color:
+    transparent !important;
+}
+
+.resynq-school-hero-description {
+  width: 575px !important;
+  max-width: 100% !important;
+
+  margin:
+    20px
+    0
+    0 !important;
+
+  color:
+    rgba(
+      227,
+      236,
+      241,
+      0.88
+    ) !important;
+
+  font-size:
+    0.8rem !important;
+
+  font-weight:
+    400 !important;
+
+  line-height:
+    1.55 !important;
+
+  text-align:
+    left !important;
+
+  text-shadow:
+    0 3px 9px
+    rgba(0, 0, 0, 0.94);
+}
+
+
+/* =========================================================
+   FEATURE STRIP
+   ========================================================= */
+
+.resynq-school-feature-strip {
+  position: absolute !important;
+
+  top: 390px !important;
+  left: 56px !important;
+
+  z-index: 15 !important;
+
+  width:
+    calc(100% - 110px) !important;
+
+  display: grid !important;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr)) !important;
+
+  gap: 14px !important;
+}
+
+.resynq-school-feature {
+  display: grid !important;
+
+  grid-template-columns:
+    54px
+    minmax(0, 1fr) !important;
+
+  align-items:
+    center !important;
+
+  gap:
+    10px !important;
+
+  padding:
+    8px !important;
+
+  background:
+    transparent !important;
+}
+
+.resynq-school-feature-icon {
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  width: 48px !important;
+  height: 48px !important;
+
+  border:
+    1px solid
+    #d99a38 !important;
+
+  border-radius:
+    50% !important;
+
+  color:
+    #ebb052 !important;
+}
+
+.resynq-school-feature-icon svg {
+  width: 21px !important;
+  height: 21px !important;
+
+  max-width: 21px !important;
+  max-height: 21px !important;
+}
+
+.resynq-school-feature strong {
+  display:
+    block !important;
+
+  color:
+    #fff8ed !important;
+
+  font-size:
+    0.64rem !important;
+}
+
+.resynq-school-feature p {
+  margin:
+    4px
+    0
+    0 !important;
+
+  color:
+    rgba(
+      214,
+      226,
+      233,
+      0.74
+    ) !important;
+
+  font-size:
+    0.5rem !important;
+
+  line-height:
+    1.4 !important;
+}
+
+
+/* =========================================================
+   LANGUAGE + BACK
+   ========================================================= */
+
+.resynq-onboarding-language {
+  position: absolute !important;
+
+  top: 28px !important;
+  right: 38px !important;
+
+  z-index: 40 !important;
+}
+
+.resynq-onboarding-back {
+  position: absolute !important;
+
+  top: 29px !important;
+  left: 26px !important;
+
+  z-index: 40 !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  width: 42px !important;
+  height: 42px !important;
+
+  padding:
+    0 !important;
+
+  border:
+    1px solid
+    rgba(
+      224,
+      163,
+      65,
+      0.5
+    ) !important;
+
+  border-radius:
+    50% !important;
+
+  background:
+    rgba(
+      1,
+      15,
+      24,
+      0.8
+    ) !important;
+
+  color:
+    #e9ae50 !important;
+}
+
+.resynq-onboarding-back svg {
+  width:
+    18px !important;
+
+  height:
+    18px !important;
+}
+
+
+/* =========================================================
+   PANEL
+   ========================================================= */
+
+.resynq-school-panel {
+  position: relative !important;
+
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+
+  width:
+    min(
+      100%,
+      625px
+    ) !important;
+
+  height:
+    auto !important;
+
+  max-height:
+    calc(100vh - 135px) !important;
+
+  margin:
+    0 !important;
+
+  overflow:
+    hidden !important;
+
+  border:
+    1px solid
+    rgba(
+      224,
+      165,
+      72,
+      0.52
+    ) !important;
+
+  border-radius:
+    22px !important;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(
+        4,
+        23,
+        34,
+        0.97
+      ),
+      rgba(
+        1,
+        14,
+        23,
+        0.98
+      )
+    ) !important;
+
+  box-shadow:
+    0
+    22px
+    65px
+    rgba(
+      0,
+      0,
+      0,
+      0.38
+    ),
+
+    inset
+    0 1px 0
+    rgba(
+      255,
+      255,
+      255,
+      0.035
+    ) !important;
+}
+
+.resynq-school-panel-inner {
+  width:
+    100% !important;
+
+  height:
+    100% !important;
+
+  padding:
+    22px
+    34px
+    24px !important;
+
+  box-sizing:
+    border-box !important;
+}
+
+
+/* =========================================================
+   SCHOOL ICON - CRITICAL FIX
+   ========================================================= */
+
+/*
+  This is the part that fixes the enormous school icon.
+*/
+
+.resynq-school-card-icon,
+.resynq-school-state-icon,
+.resynq-school-card img,
+.resynq-school-state img {
+  max-width:
+    none;
+}
+
+.resynq-school-card-icon {
+  position:
+    relative !important;
+
+  display:
+    flex !important;
+
+  align-items:
+    center !important;
+
+  justify-content:
+    center !important;
+
+  width:
+    42px !important;
+
+  min-width:
+    42px !important;
+
+  height:
+    42px !important;
+
+  min-height:
+    42px !important;
+
+  overflow:
+    hidden !important;
+}
+
+.resynq-school-card-icon img {
+  display:
+    block !important;
+
+  width:
+    38px !important;
+
+  min-width:
+    0 !important;
+
+  max-width:
+    38px !important;
+
+  height:
+    38px !important;
+
+  min-height:
+    0 !important;
+
+  max-height:
+    38px !important;
+
+  object-fit:
+    contain !important;
+
+  position:
+    static !important;
+
+  inset:
+    auto !important;
+
+  transform:
+    none !important;
+}
+
+.resynq-school-state-icon {
+  display:
+    block !important;
+
+  width:
+    65px !important;
+
+  min-width:
+    0 !important;
+
+  max-width:
+    65px !important;
+
+  height:
+    65px !important;
+
+  min-height:
+    0 !important;
+
+  max-height:
+    65px !important;
+
+  object-fit:
+    contain !important;
+
+  position:
+    static !important;
+
+  transform:
+    none !important;
+}
+
+
+/* Any SVG inside a school card must NEVER inherit full-screen sizing */
+
+.resynq-school-card svg {
+  width:
+    18px !important;
+
+  max-width:
+    18px !important;
+
+  height:
+    18px !important;
+
+  max-height:
+    18px !important;
+}
+
+.resynq-school-radio {
+  width:
+    21px !important;
+
+  min-width:
+    21px !important;
+
+  height:
+    21px !important;
+}
+
+.resynq-school-radio span {
+  width:
+    8px !important;
+
+  height:
+    8px !important;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.resynq-school-header h2 {
+  margin:
+    0
+    0
+    8px !important;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif !important;
+
+  font-size:
+    2.35rem !important;
+
+  font-weight:
+    400 !important;
+
+  line-height:
+    1.05 !important;
+
+  color:
+    #fff8ed !important;
+}
+
+.resynq-school-header p {
+  margin:
+    0 !important;
+
+  color:
+    rgba(
+      207,
+      222,
+      230,
+      0.81
+    ) !important;
+
+  font-size:
+    0.71rem !important;
+
+  line-height:
+    1.5 !important;
+}
+
+
+/* =========================================================
+   SCHOOL LIST
+   ========================================================= */
+
+.resynq-school-list {
+  width:
+    100% !important;
+
+  max-height:
+    285px !important;
+
+  overflow-y:
+    auto !important;
+
+  overflow-x:
+    hidden !important;
+}
+
+.resynq-school-card {
+  width:
+    100% !important;
+
+  min-height:
+    63px !important;
+
+  box-sizing:
+    border-box !important;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.resynq-onboarding-footer {
+  position:
+    absolute !important;
+
+  z-index:
+    15 !important;
+
+  left:
+    56px !important;
+
+  bottom:
+    29px !important;
+
+  width:
+    auto !important;
+}
+
+
+/* =========================================================
+   LAPTOP SIZE
+   ========================================================= */
+
+@media (max-height: 850px) {
+
+  .resynq-school-story-copy {
+    top:
+      102px !important;
+  }
+
+  .resynq-school-story-copy h1 {
+    font-size:
+      2.85rem !important;
+  }
+
+  .resynq-school-feature-strip {
+    top:
+      330px !important;
+  }
+
+  .resynq-onboarding-main {
+    padding-top:
+      75px !important;
+  }
+
+  .resynq-school-panel {
+    max-height:
+      calc(
+        100vh - 105px
+      ) !important;
+  }
+
+  .resynq-school-panel-inner {
+    padding:
+      17px
+      28px
+      18px !important;
+  }
+
+  .resynq-school-list {
+    max-height:
+      225px !important;
+  }
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+  .resynq-onboarding-story {
+    display:
+      none !important;
+  }
+
+  .resynq-onboarding-main {
+    width:
+      100% !important;
+
+    padding:
+      85px
+      22px
+      25px !important;
+  }
+
+  .resynq-school-panel {
+    width:
+      min(
+        600px,
+        100%
+      ) !important;
+  }
+}
+/* ============================================================
+   RESYNQ SCHOOL SELECTION
+   ============================================================ */
+
+.resynq-school-story-title {
+  max-width: 720px;
+}
+
+.resynq-school-story-title span,
+.resynq-school-story-title strong {
+  display: block;
+}
+
+.resynq-school-story-title strong {
+  color: #e6ad4e;
+  font-weight: inherit;
+}
+
+
+.resynq-school-story-description {
+  width: min(620px, 88%);
+  margin-top: 18px;
+
+  color: rgba(242, 247, 250, 0.82);
+
+  font-size: clamp(
+    0.88rem,
+    1vw,
+    1.04rem
+  );
+
+  line-height: 1.62;
+}
+
+
+/* ============================================================
+   LEFT PREMIUM FEATURE STRIP
+   ============================================================ */
+
+.resynq-school-feature-strip {
+  position: relative;
+  z-index: 5;
+
+  width: min(780px, 91%);
+
+  display: grid;
+  grid-template-columns:
+    1fr auto 1fr auto 1fr;
+
+  align-items: center;
+
+  margin-top: 48px;
+
+  padding: 12px 14px;
+
+  border:
+    1px solid
+    rgba(216, 157, 64, 0.28);
+
+  border-radius: 22px;
+
+  background:
+    linear-gradient(
+      110deg,
+      rgba(5, 18, 27, 0.88),
+      rgba(4, 17, 26, 0.72)
+    );
+
+  box-shadow:
+    0 20px 50px
+      rgba(0, 0, 0, 0.30),
+    inset 0 1px 0
+      rgba(255, 255, 255, 0.035);
+
+  backdrop-filter: blur(14px);
+}
+
+
+.resynq-school-feature {
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 4px 8px;
+}
+
+
+.resynq-school-feature-icon {
+  flex: 0 0 auto;
+
+  width: 52px;
+  height: 52px;
+
+  display: grid;
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(238, 180, 79, 0.68);
+
+  border-radius: 50%;
+
+  color: #f0b84f;
+
+  background:
+    radial-gradient(
+      circle at 30% 25%,
+      rgba(255, 222, 148, 0.12),
+      rgba(6, 21, 30, 0.86) 58%
+    );
+
+  box-shadow:
+    inset 0 0 14px
+      rgba(226, 161, 56, 0.08),
+    0 0 18px
+      rgba(211, 145, 42, 0.08);
+}
+
+
+.resynq-school-feature-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+
+.resynq-school-feature-copy {
+  min-width: 0;
+}
+
+
+.resynq-school-feature-copy strong {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #fff5dd;
+
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+
+.resynq-school-feature-copy p {
+  margin: 0;
+
+  color:
+    rgba(198, 211, 220, 0.72);
+
+  font-size: 0.63rem;
+
+  line-height: 1.45;
+}
+
+
+.resynq-school-feature-separator {
+  width: 1px;
+  height: 44px;
+
+  background:
+    linear-gradient(
+      transparent,
+      rgba(225, 168, 72, 0.25),
+      transparent
+    );
+}
+
+
+/* ============================================================
+   RIGHT SCHOOL PANEL
+   ============================================================ */
+
+.resynq-school-panel {
+  max-height: min(
+    720px,
+    calc(100vh - 150px)
+  );
+}
+
+
+.resynq-school-header {
+  margin-bottom: 20px;
+}
+
+
+.resynq-school-header h2 {
+  margin: 0;
+
+  color: #fff8e9;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(
+      1.9rem,
+      2.4vw,
+      2.75rem
+    );
+
+  font-weight: 500;
+
+  line-height: 1.05;
+}
+
+
+.resynq-school-header p {
+  max-width: 520px;
+
+  margin:
+    11px 0 0;
+
+  color:
+    rgba(
+      197,
+      211,
+      222,
+      0.78
+    );
+
+  font-size: 0.84rem;
+
+  line-height: 1.5;
+}
+
+
+.resynq-school-header strong {
+  color: #eab454;
+
+  font-weight: 700;
+}
+
+
+/* ============================================================
+   SEARCH
+   ============================================================ */
+
+.resynq-school-search {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+  height: 52px;
+
+  margin-bottom: 16px;
+
+  border:
+    1px solid
+    rgba(213, 151, 54, 0.72);
+
+  border-radius: 11px;
+
+  background:
+    rgba(2, 16, 25, 0.72);
+
+  overflow: hidden;
+
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+
+.resynq-school-search:focus-within {
+  border-color:
+    rgba(249, 193, 90, 0.98);
+
+  box-shadow:
+    0 0 0 3px
+      rgba(218, 157, 58, 0.08),
+    0 8px 24px
+      rgba(0, 0, 0, 0.18);
+}
+
+
+.resynq-school-search-icon {
+  flex: 0 0 auto;
+
+  width: 54px;
+  height: 100%;
+
+  display: grid;
+  place-items: center;
+
+  color: #e8aa41;
+
+  border-right:
+    1px solid
+    rgba(223, 165, 71, 0.22);
+}
+
+
+.resynq-school-search-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+
+.resynq-school-search input {
+  flex: 1;
+
+  min-width: 0;
+  height: 100%;
+
+  padding:
+    0 16px;
+
+  border: 0;
+  outline: 0;
+
+  background: transparent;
+
+  color: #f8f5eb;
+
+  font: inherit;
+
+  font-size: 0.82rem;
+}
+
+
+.resynq-school-search input::placeholder {
+  color:
+    rgba(184, 201, 211, 0.55);
+}
+
+
+.resynq-school-search-clear {
+  flex: 0 0 auto;
+
+  width: 36px;
+  height: 36px;
+
+  margin-right: 7px;
+
+  border: 0;
+  border-radius: 50%;
+
+  background:
+    rgba(255, 255, 255, 0.045);
+
+  color:
+    rgba(230, 238, 243, 0.72);
+
+  cursor: pointer;
+
+  font-size: 1.2rem;
+
+  transition:
+    background 160ms ease,
+    color 160ms ease;
+}
+
+
+.resynq-school-search-clear:hover {
+  background:
+    rgba(225, 166, 70, 0.1);
+
+  color: #efb956;
+}
+
+
+/* ============================================================
+   SCHOOL LIST
+   ============================================================ */
+
+.resynq-school-list {
+  min-height: 235px;
+  max-height: 305px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+
+  overflow-y: auto;
+
+  padding-right: 3px;
+
+  scrollbar-width: thin;
+
+  scrollbar-color:
+    rgba(221, 159, 62, 0.4)
+    rgba(255, 255, 255, 0.03);
+}
+
+
+.resynq-school-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+
+.resynq-school-list::-webkit-scrollbar-track {
+  background:
+    rgba(255, 255, 255, 0.025);
+}
+
+
+.resynq-school-list::-webkit-scrollbar-thumb {
+  border-radius: 20px;
+
+  background:
+    rgba(222, 160, 62, 0.4);
+}
+
+
+/* ============================================================
+   SCHOOL CARD
+   ============================================================ */
+
+.resynq-school-card {
+  position: relative;
+
+  flex: 0 0 auto;
+
+  min-height: 68px;
+
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    28px 46px minmax(0, 1fr) 28px;
+
+  align-items: center;
+
+  column-gap: 10px;
+
+  padding:
+    9px 13px;
+
+  border:
+    1px solid
+    rgba(121, 151, 168, 0.32);
+
+  border-radius: 11px;
+
+  background:
+    linear-gradient(
+      100deg,
+      rgba(10, 29, 40, 0.86),
+      rgba(5, 22, 32, 0.76)
+    );
+
+  color: #e9f0f3;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease,
+    background 160ms ease,
+    box-shadow 160ms ease;
+}
+
+
+.resynq-school-card:hover {
+  transform:
+    translateY(-1px);
+
+  border-color:
+    rgba(226, 165, 65, 0.52);
+
+  background:
+    linear-gradient(
+      100deg,
+      rgba(18, 35, 43, 0.94),
+      rgba(8, 25, 34, 0.9)
+    );
+}
+
+
+.resynq-school-card.selected {
+  border-color:
+    rgba(247, 191, 85, 0.96);
+
+  background:
+    linear-gradient(
+      110deg,
+      rgba(37, 35, 27, 0.93),
+      rgba(13, 29, 35, 0.94)
+    );
+
+  box-shadow:
+    inset 0 0 0 1px
+      rgba(250, 199, 102, 0.08),
+    0 8px 28px
+      rgba(205, 137, 35, 0.09);
+}
+
+
+.resynq-school-card:disabled {
+  cursor: default;
+  opacity: 0.62;
+}
+
+
+/* RADIO */
+
+.resynq-school-radio {
+  width: 20px;
+  height: 20px;
+
+  display: grid;
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(147, 174, 188, 0.62);
+
+  border-radius: 50%;
+}
+
+
+.resynq-school-radio span {
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: transparent;
+
+  transition:
+    background 160ms ease,
+    box-shadow 160ms ease;
+}
+
+
+.resynq-school-card.selected
+.resynq-school-radio {
+  border-color: #f2bb58;
+}
+
+
+.resynq-school-card.selected
+.resynq-school-radio span {
+  background: #f2bb58;
+
+  box-shadow:
+    0 0 10px
+      rgba(240, 183, 76, 0.65);
+}
+
+
+/* SCHOOL ICON */
+
+.resynq-school-card-icon {
+  width: 40px;
+  height: 40px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 10px;
+
+  color:
+    rgba(223, 232, 237, 0.82);
+
+  background:
+    rgba(255, 255, 255, 0.035);
+}
+
+
+.resynq-school-card-icon svg {
+  width: 25px;
+  height: 25px;
+}
+
+
+.resynq-school-card.selected
+.resynq-school-card-icon {
+  color: #f1ba57;
+
+  background:
+    rgba(224, 161, 59, 0.08);
+}
+
+
+/* INFO */
+
+.resynq-school-card-info {
+  min-width: 0;
+
+  display: block;
+}
+
+
+.resynq-school-card-info strong {
+  display: block;
+
+  margin-bottom: 5px;
+
+  overflow: hidden;
+
+  color: #f5f3ed;
+
+  font-size: 0.84rem;
+  font-weight: 680;
+
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.resynq-school-card-info > span {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  color:
+    rgba(174, 195, 207, 0.66);
+
+  font-size: 0.68rem;
+}
+
+
+.resynq-school-card-info i {
+  display: block;
+
+  width: 1px;
+  height: 13px;
+
+  background:
+    rgba(186, 205, 215, 0.25);
+}
+
+
+/* ARROW */
+
+.resynq-school-card-arrow {
+  display: grid;
+  place-items: center;
+
+  color:
+    rgba(193, 211, 220, 0.7);
+}
+
+
+.resynq-school-card-arrow svg {
+  width: 20px;
+  height: 20px;
+}
+
+
+.resynq-school-card.selected
+.resynq-school-card-arrow {
+  color: #f0b653;
+}
+
+
+/* ============================================================
+   EMPTY / LOADING STATE
+   ============================================================ */
+
+.resynq-school-state {
+  flex: 1;
+
+  min-height: 220px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 28px;
+
+  text-align: center;
+}
+
+
+.resynq-school-state-icon {
+  width: 54px;
+  height: 54px;
+
+  display: grid;
+  place-items: center;
+
+  margin-bottom: 12px;
+
+  border:
+    1px solid
+    rgba(222, 163, 65, 0.26);
+
+  border-radius: 50%;
+
+  color: #dfaa4d;
+
+  background:
+    rgba(217, 153, 53, 0.05);
+}
+
+
+.resynq-school-state-icon svg {
+  width: 29px;
+  height: 29px;
+}
+
+
+.resynq-school-state strong {
+  color: #f4f0e6;
+
+  font-size: 0.78rem;
+}
+
+
+.resynq-school-state p {
+  max-width: 330px;
+
+  margin:
+    7px 0 0;
+
+  color:
+    rgba(173, 194, 206, 0.62);
+
+  font-size: 0.67rem;
+
+  line-height: 1.45;
+}
+
+
+/* LOADER */
+
+.resynq-school-loader {
+  width: 28px;
+  height: 28px;
+
+  margin-bottom: 14px;
+
+  border:
+    2px solid
+    rgba(236, 180, 81, 0.16);
+
+  border-top-color:
+    #edb654;
+
+  border-radius: 50%;
+
+  animation:
+    resynqSchoolSpin
+    0.8s linear infinite;
+}
+
+
+@keyframes resynqSchoolSpin {
+  to {
+    transform:
+      rotate(360deg);
+  }
+}
+
+
+/* ============================================================
+   ACTION BUTTONS
+   ============================================================ */
+
+.resynq-school-actions {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 0.85fr)
+    minmax(0, 1.15fr);
+
+  gap: 12px;
+
+  margin-top: 18px;
+}
+
+
+.resynq-school-secondary {
+  min-height: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  border:
+    1px solid
+    rgba(213, 151, 55, 0.62);
+
+  border-radius: 10px;
+
+  background:
+    rgba(4, 20, 29, 0.68);
+
+  color:
+    rgba(240, 241, 237, 0.9);
+
+  font-weight: 650;
+
+  cursor: pointer;
+
+  transition:
+    border-color 160ms ease,
+    background 160ms ease,
+    transform 160ms ease;
+}
+
+
+.resynq-school-secondary svg {
+  width: 18px;
+  height: 18px;
+}
+
+
+.resynq-school-secondary:hover:not(:disabled) {
+  transform:
+    translateY(-1px);
+
+  border-color:
+    rgba(242, 184, 84, 0.88);
+
+  background:
+    rgba(218, 155, 52, 0.06);
+}
+
+
+.resynq-school-continue {
+  margin: 0;
+  min-height: 50px;
+}
+
+
+.resynq-school-continue:disabled {
+  opacity: 0.42;
+
+  cursor: not-allowed;
+
+  box-shadow: none;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 1100px) {
+
+  .resynq-school-feature-strip {
+    width: 94%;
+  }
+
+  .resynq-school-feature-copy p {
+    display: none;
+  }
+
+}
+
+
+@media (max-width: 850px) {
+
+  .resynq-school-feature-strip {
+    display: none;
+  }
+
+  .resynq-school-panel {
+    max-height: none;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .resynq-school-header h2 {
+    font-size: 1.85rem;
+  }
+
+
+  .resynq-school-list {
+    max-height: 330px;
+  }
+
+
+  .resynq-school-card {
+    grid-template-columns:
+      24px 38px
+      minmax(0, 1fr)
+      22px;
+
+    padding:
+      9px 10px;
+  }
+
+
+  .resynq-school-actions {
+    grid-template-columns: 1fr;
+  }
+
+
+  .resynq-school-secondary {
+    order: 2;
+  }
+
+
+  .resynq-school-continue {
+    order: 1;
+  }
+
+}
+
+/* ============================================================
+   RESYNQ GLOBAL BRAND
+   One shared version for Welcome / Login / Register /
+   School Selection / Complete / Extension Setup
+   No card, no capsule, no background.
+   ============================================================ */
+
+.resynq-brand {
+  position: relative;
+  z-index: 50;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+
+  width: fit-content;
+  max-width: max-content;
+  height: auto;
+
+  margin: 0;
+  padding: 0;
+
+  color: inherit;
+  text-decoration: none;
+
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+
+  border: 0 !important;
+  border-radius: 0 !important;
+  outline: 0 !important;
+
+  box-shadow: none !important;
+
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+
+  overflow: visible;
+  cursor: pointer;
+}
+
+.resynq-brand::before,
+.resynq-brand::after {
+  content: none !important;
+  display: none !important;
+}
+
+.resynq-brand__logo {
+  position: static !important;
+
+  display: block !important;
+  flex: 0 0 auto;
+
+  width: 58px !important;
+  min-width: 58px !important;
+  max-width: 58px !important;
+
+  height: 58px !important;
+  min-height: 58px !important;
+  max-height: 58px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  object-fit: contain !important;
+  object-position: center !important;
+
+  transform: none !important;
+  opacity: 1 !important;
+
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+
+  filter:
+    drop-shadow(
+      0 3px 8px
+      rgba(235, 167, 48, 0.22)
+    );
+
+  user-select: none;
+  pointer-events: none;
+}
+
+.resynq-brand__name {
+  display: block;
+  flex: 0 0 auto;
+
+  margin: 0;
+  padding: 0;
+
+  color: #f7f1e7;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.32em;
+
+  white-space: nowrap;
+  text-transform: uppercase;
+
+  text-shadow:
+    0 2px 8px
+    rgba(0, 0, 0, 0.45);
+}
+
+.resynq-brand:hover,
+.resynq-brand:focus,
+.resynq-brand:focus-visible,
+.resynq-brand:active {
+  color: inherit;
+  text-decoration: none;
+
+  background: transparent !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+
+.resynq-brand:hover .resynq-brand__logo {
+  filter:
+    drop-shadow(
+      0 4px 11px
+      rgba(239, 171, 51, 0.34)
+    );
+}
+
+.resynq-brand:hover .resynq-brand__name {
+  color: #fff8e9;
+}
+
+/* Keep the brand transparent inside the story area. */
+.resynq-onboarding-story > .resynq-brand {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Never let broad image selectors enlarge the R mark. */
+.resynq-onboarding-story
+  > .resynq-brand
+  > .resynq-brand__logo {
+  width: 58px !important;
+  min-width: 58px !important;
+  max-width: 58px !important;
+
+  height: 58px !important;
+  min-height: 58px !important;
+  max-height: 58px !important;
+}
+
+@media (max-width: 1100px) {
+  .resynq-brand {
+    gap: 12px;
+  }
+
+  .resynq-brand__logo,
+  .resynq-onboarding-story
+    > .resynq-brand
+    > .resynq-brand__logo {
+    width: 52px !important;
+    min-width: 52px !important;
+    max-width: 52px !important;
+
+    height: 52px !important;
+    min-height: 52px !important;
+    max-height: 52px !important;
+  }
+
+  .resynq-brand__name {
+    font-size: 0.94rem;
+    letter-spacing: 0.27em;
+  }
+}
+
+@media (max-width: 700px) {
+  .resynq-brand {
+    gap: 10px;
+  }
+
+  .resynq-brand__logo,
+  .resynq-onboarding-story
+    > .resynq-brand
+    > .resynq-brand__logo {
+    width: 44px !important;
+    min-width: 44px !important;
+    max-width: 44px !important;
+
+    height: 44px !important;
+    min-height: 44px !important;
+    max-height: 44px !important;
+  }
+
+  .resynq-brand__name {
+    font-size: 0.82rem;
+    letter-spacing: 0.23em;
+  }
+}
+/* ============================================================
+   RESYNQ SCHOOL SELECTION
+   PREMIUM CREAM PANEL OVERRIDE
+   ------------------------------------------------------------
+   SAFE DESIGN-ONLY OVERRIDE
+
+   DO NOT change SchoolSelection.jsx
+   DO NOT change API
+   DO NOT change registration logic
+   DO NOT change school selection logic
+   DO NOT change routing
+   DO NOT change database
+
+   This block ONLY restyles the right school-selection panel.
+   ============================================================ */
+
+
+/* ============================================================
+   1. MAIN WHITE / CREAM PANEL
+   ============================================================ */
+
+.resynq-school-panel {
+  position: relative !important;
+
+  overflow: hidden !important;
+
+  border:
+    1.5px solid
+    rgba(190, 126, 33, 0.78) !important;
+
+  border-radius:
+    28px !important;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 253, 248, 0.985) 0%,
+      rgba(252, 246, 238, 0.985) 48%,
+      rgba(247, 236, 224, 0.985) 100%
+    ) !important;
+
+  box-shadow:
+    0 30px 70px
+      rgba(0, 0, 0, 0.22),
+
+    0 10px 28px
+      rgba(151, 92, 17, 0.08),
+
+    inset 0 1px 0
+      rgba(255, 255, 255, 0.96) !important;
+
+  backdrop-filter:
+    blur(18px) !important;
+
+  -webkit-backdrop-filter:
+    blur(18px) !important;
+}
+
+
+/* subtle premium glow inside card */
+
+.resynq-school-panel::before {
+  content: "";
+
+  position: absolute;
+
+  z-index: 0;
+
+  top: -120px;
+  right: -115px;
+
+  width: 290px;
+  height: 290px;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(229, 168, 69, 0.18) 0%,
+      rgba(244, 211, 151, 0.10) 36%,
+      transparent 72%
+    );
+
+  filter:
+    blur(5px);
+}
+
+
+/* second subtle light */
+
+.resynq-school-panel::after {
+  content: "";
+
+  position: absolute;
+
+  z-index: 0;
+
+  bottom: -140px;
+  left: -120px;
+
+  width: 300px;
+  height: 300px;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(255, 232, 190, 0.22),
+      transparent 70%
+    );
+}
+
+
+.resynq-school-panel-inner {
+  position: relative !important;
+
+  z-index: 2 !important;
+}
+
+
+/* ============================================================
+   2. HEADER
+   ============================================================ */
+
+.resynq-school-header h2 {
+  color:
+    #162333 !important;
+
+  text-shadow:
+    none !important;
+}
+
+
+.resynq-school-header h2 strong,
+.resynq-school-header strong,
+.resynq-school-header p strong {
+  color:
+    #b8781c !important;
+}
+
+
+.resynq-school-header p {
+  color:
+    #536070 !important;
+
+  text-shadow:
+    none !important;
+}
+
+
+/* ============================================================
+   3. SEARCH BOX
+   ============================================================ */
+
+.resynq-school-search {
+  border:
+    1px solid
+    rgba(194, 126, 28, 0.66) !important;
+
+  border-radius:
+    15px !important;
+
+  background:
+    rgba(255, 255, 255, 0.64) !important;
+
+  box-shadow:
+    0 7px 22px
+      rgba(112, 74, 28, 0.06),
+
+    inset 0 1px 0
+      rgba(255, 255, 255, 0.95) !important;
+}
+
+
+.resynq-school-search:focus-within {
+  border-color:
+    rgba(206, 135, 30, 0.94) !important;
+
+  background:
+    rgba(255, 255, 255, 0.9) !important;
+
+  box-shadow:
+    0 0 0 3px
+      rgba(216, 154, 57, 0.10),
+
+    0 10px 26px
+      rgba(128, 82, 20, 0.08) !important;
+}
+
+
+.resynq-school-search-icon {
+  color:
+    #b87418 !important;
+
+  border-right:
+    none !important;
+}
+
+
+.resynq-school-search input {
+  color:
+    #202a34 !important;
+
+  background:
+    transparent !important;
+}
+
+
+.resynq-school-search input::placeholder {
+  color:
+    #8d9298 !important;
+}
+
+
+.resynq-school-search-clear {
+  color:
+    #80613b !important;
+
+  background:
+    rgba(184, 124, 35, 0.06) !important;
+}
+
+
+.resynq-school-search-clear:hover {
+  color:
+    #a96612 !important;
+
+  background:
+    rgba(184, 124, 35, 0.12) !important;
+}
+
+
+/* ============================================================
+   4. SCHOOL LIST
+   ============================================================ */
+
+.resynq-school-list {
+  scrollbar-width:
+    thin !important;
+
+  scrollbar-color:
+    rgba(186, 121, 28, 0.72)
+    transparent !important;
+}
+
+
+.resynq-school-list::-webkit-scrollbar {
+  width:
+    6px !important;
+}
+
+
+.resynq-school-list::-webkit-scrollbar-track {
+  background:
+    transparent !important;
+}
+
+
+.resynq-school-list::-webkit-scrollbar-thumb {
+  border-radius:
+    999px !important;
+
+  background:
+    linear-gradient(
+      180deg,
+      #e7b354,
+      #b77217
+    ) !important;
+}
+
+
+.resynq-school-list::-webkit-scrollbar-thumb:hover {
+  background:
+    linear-gradient(
+      180deg,
+      #efc36e,
+      #a96412
+    ) !important;
+}
+
+
+/* ============================================================
+   5. SCHOOL CARDS
+   ============================================================ */
+
+.resynq-school-card {
+  border:
+    1px solid
+    rgba(124, 104, 77, 0.18) !important;
+
+  border-radius:
+    14px !important;
+
+  color:
+    #192634 !important;
+
+  background:
+    linear-gradient(
+      110deg,
+      rgba(255, 255, 255, 0.68),
+      rgba(250, 245, 238, 0.75)
+    ) !important;
+
+  box-shadow:
+    0 6px 16px
+      rgba(70, 48, 22, 0.035),
+
+    inset 0 1px 0
+      rgba(255, 255, 255, 0.92) !important;
+
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    background 160ms ease !important;
+}
+
+
+.resynq-school-card:hover {
+  transform:
+    translateY(-1px) !important;
+
+  border-color:
+    rgba(202, 137, 38, 0.48) !important;
+
+  background:
+    linear-gradient(
+      110deg,
+      rgba(255, 255, 255, 0.94),
+      rgba(254, 246, 231, 0.93)
+    ) !important;
+
+  box-shadow:
+    0 10px 24px
+      rgba(104, 67, 19, 0.08) !important;
+}
+
+
+/* support both currently-used selected class names */
+
+.resynq-school-card.selected,
+.resynq-school-card.is-selected {
+  border-color:
+    rgba(205, 137, 31, 0.92) !important;
+
+  background:
+    linear-gradient(
+      110deg,
+      #fff9ea,
+      #fce9bd
+    ) !important;
+
+  box-shadow:
+    0 10px 26px
+      rgba(183, 113, 17, 0.13),
+
+    inset 0 0 0 1px
+      rgba(255, 255, 255, 0.72) !important;
+}
+
+
+/* ============================================================
+   6. RADIO
+   ============================================================ */
+
+.resynq-school-radio {
+  border-color:
+    rgba(105, 104, 99, 0.42) !important;
+
+  background:
+    rgba(255, 255, 255, 0.72) !important;
+}
+
+
+.resynq-school-card.selected
+.resynq-school-radio,
+.resynq-school-card.is-selected
+.resynq-school-radio {
+  border-color:
+    #c88420 !important;
+
+  background:
+    #fff8e9 !important;
+}
+
+
+.resynq-school-card.selected
+.resynq-school-radio span,
+.resynq-school-card.is-selected
+.resynq-school-radio span {
+  background:
+    linear-gradient(
+      145deg,
+      #f3c45f,
+      #b86d12
+    ) !important;
+
+  box-shadow:
+    0 0 9px
+      rgba(208, 137, 28, 0.38) !important;
+}
+
+
+/* ============================================================
+   7. SCHOOL ICON
+   ============================================================ */
+
+.resynq-school-card-icon::before {
+  background:
+    radial-gradient(
+      circle,
+      rgba(224, 156, 48, 0.11),
+      transparent 68%
+    ) !important;
+}
+
+
+.resynq-school-card-icon img {
+  filter:
+    drop-shadow(
+      0 3px 5px
+      rgba(124, 76, 12, 0.13)
+    ) !important;
+}
+
+
+/* ============================================================
+   8. SCHOOL NAME + CODE
+   ============================================================ */
+
+.resynq-school-card-info > strong {
+  color:
+    #172535 !important;
+
+  text-shadow:
+    none !important;
+}
+
+
+.resynq-school-card-info > span,
+.resynq-school-card-meta {
+  color:
+    #66717d !important;
+}
+
+
+.resynq-school-card-info i,
+.resynq-school-card-meta i {
+  background:
+    rgba(156, 116, 60, 0.28) !important;
+}
+
+
+/* ============================================================
+   9. ARROW
+   ============================================================ */
+
+.resynq-school-card-arrow {
+  color:
+    #23374a !important;
+}
+
+
+.resynq-school-card:hover
+.resynq-school-card-arrow,
+.resynq-school-card.selected
+.resynq-school-card-arrow,
+.resynq-school-card.is-selected
+.resynq-school-card-arrow {
+  color:
+    #ae6a12 !important;
+}
+
+
+/* ============================================================
+   10. LOADING / EMPTY STATE
+   ============================================================ */
+
+.resynq-school-state {
+  color:
+    #5d6670 !important;
+}
+
+
+.resynq-school-state strong {
+  color:
+    #1b2732 !important;
+}
+
+
+.resynq-school-state p {
+  color:
+    #6a7279 !important;
+}
+
+
+.resynq-school-state-icon {
+  border-color:
+    rgba(202, 137, 35, 0.28) !important;
+
+  color:
+    #b97419 !important;
+
+  background:
+    rgba(219, 153, 51, 0.07) !important;
+}
+
+
+.resynq-school-loader {
+  border-color:
+    rgba(190, 126, 34, 0.15) !important;
+
+  border-top-color:
+    #ba7417 !important;
+}
+
+
+.resynq-school-retry {
+  border-color:
+    rgba(188, 123, 25, 0.42) !important;
+
+  color:
+    #975b0e !important;
+
+  background:
+    rgba(230, 171, 75, 0.09) !important;
+}
+
+
+/* ============================================================
+   11. BOTTOM ACTIONS
+   ============================================================ */
+
+.resynq-school-actions {
+  padding-top:
+    4px !important;
+}
+
+
+/* BACK */
+
+.resynq-school-back-button,
+.resynq-school-secondary {
+  border:
+    1px solid
+    rgba(187, 119, 22, 0.70) !important;
+
+  color:
+    #17222d !important;
+
+  background:
+    rgba(255, 253, 248, 0.72) !important;
+
+  box-shadow:
+    inset 0 1px 0
+      rgba(255, 255, 255, 0.9) !important;
+}
+
+
+.resynq-school-back-button:hover,
+.resynq-school-secondary:hover:not(:disabled) {
+  transform:
+    translateY(-1px) !important;
+
+  border-color:
+    #c27b19 !important;
+
+  background:
+    #fff9ee !important;
+
+  box-shadow:
+    0 7px 18px
+      rgba(132, 81, 15, 0.08) !important;
+}
+
+
+/* CONTINUE */
+
+.resynq-school-continue-button,
+.resynq-school-continue {
+  border:
+    1px solid
+    rgba(255, 224, 142, 0.94) !important;
+
+  color:
+    #111820 !important;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffe396 0%,
+      #f4c45f 47%,
+      #dfa033 100%
+    ) !important;
+
+  box-shadow:
+    0 10px 23px
+      rgba(169, 101, 13, 0.18),
+
+    inset 0 1px 0
+      rgba(255, 255, 255, 0.82) !important;
+}
+
+
+.resynq-school-continue-button:hover:not(:disabled),
+.resynq-school-continue:hover:not(:disabled) {
+  transform:
+    translateY(-1px) !important;
+
+  box-shadow:
+    0 13px 28px
+      rgba(169, 101, 13, 0.24) !important;
+}
+
+
+/* DISABLED CONTINUE */
+
+.resynq-school-continue-button:disabled,
+.resynq-school-continue:disabled {
+  border-color:
+    rgba(136, 124, 105, 0.16) !important;
+
+  color:
+    rgba(75, 76, 75, 0.42) !important;
+
+  background:
+    linear-gradient(
+      135deg,
+      #eee9e1,
+      #e0d9cf
+    ) !important;
+
+  box-shadow:
+    none !important;
+
+  opacity:
+    0.72 !important;
+}
+
+
+/* ============================================================
+   12. KEEP TEXT CLEAN
+   ============================================================ */
+
+.resynq-school-panel
+button,
+.resynq-school-panel
+input {
+  text-shadow:
+    none !important;
+}
+
+
+/* ============================================================
+   13. SHORT LAPTOP
+   KEEP CURRENT SIZE / LOGIC
+   ONLY VISUAL TUNING
+   ============================================================ */
+
+@media
+(max-height: 850px) {
+
+  .resynq-school-panel {
+    border-radius:
+      24px !important;
+  }
+
+}

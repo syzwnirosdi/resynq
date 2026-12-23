@@ -1,0 +1,65 @@
+/* RESYNQ AI Reading Assistant. Scoped CSS, independent of existing Backup layout. */
+.resynq-ai-reading { width: 100%; min-width: 0; box-sizing: border-box; margin: 24px 0; padding: clamp(16px, 2vw, 24px); border: 1px solid #ebcfa4; border-radius: 19px; background: linear-gradient(135deg, #fffaf2 0%, #fff3df 100%); box-shadow: 0 12px 28px rgba(65, 43, 22, .045); color: #163047; font-family: Inter, system-ui, sans-serif; }
+.resynq-ai-reading *, .resynq-ai-reading *::before, .resynq-ai-reading *::after { box-sizing: border-box; }
+.resynq-ai-reading-head { display: flex; gap: 14px; align-items: center; margin-bottom: 16px; }
+.resynq-ai-reading-emblem { flex: 0 0 48px; width: 48px; height: 48px; background: linear-gradient(145deg, #fff2d4, #f7d58b); border-radius: 13px; border: 1px solid #efd19b; display: grid; place-items: center; font-size: 24px; color: #a76b1c; }
+.resynq-ai-reading-heading { min-width: 0; }
+.resynq-ai-reading-heading h3 { font: 700 clamp(23px, 2vw, 30px)/1.05 'Cormorant Garamond', Georgia, serif; margin: 0 0 6px; color: #112b42; overflow-wrap: anywhere; }
+.resynq-ai-reading-heading p { margin: 0; color: #607486; line-height: 1.5; font-size: 13px; }
+.resynq-ai-reading-label, .resynq-ai-reading-grid label > span { display: block; font-size: 13px; font-weight: 650; margin: 0 0 9px; color: #203a4d; }
+.resynq-ai-reading-label span { color: #aa771f; }
+.resynq-ai-reading-notes, .resynq-ai-reading-grid textarea { display: block; width: 100%; max-width: 100%; min-height: 106px; resize: vertical; border: 1px solid #e7ceb3; border-radius: 12px; background: #fffdf9; color: #18384b; font: 400 14px/1.6 Inter, system-ui, sans-serif; padding: 12px 14px; outline: none; }
+.resynq-ai-reading-notes:focus, .resynq-ai-reading-grid textarea:focus { border-color: #c59040; box-shadow: 0 0 0 3px rgba(211, 163, 76, .14); }
+.resynq-ai-reading-toolbar, .resynq-ai-reading-actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 12px; }
+.resynq-ai-reading-toolbar small, .resynq-ai-reading-grid small { color: #76838d; font-size: 11px; }
+.resynq-ai-reading-generate, .resynq-ai-reading-apply { border-radius: 10px; border: 1px solid #dfac4b; padding: 11px 17px; background: linear-gradient(135deg, #ffe8a7, #edb752); color: #1e2934; font-weight: 750; font-size: 13px; cursor: pointer; font-family: Inter, system-ui, sans-serif; }
+.resynq-ai-reading-generate:hover:not(:disabled), .resynq-ai-reading-apply:hover:not(:disabled) { filter: brightness(.97); }
+.resynq-ai-reading button:disabled { opacity: .48; cursor: not-allowed; }
+.resynq-ai-reading-smallprint { font-size: 11px; color: #816c57; line-height: 1.45; margin: 10px 0 0; }
+.resynq-ai-reading-message { margin: 14px 0 0; padding: 11px 13px; background: #fffaf3; border: 1px solid #ead3ac; border-radius: 10px; color: #8d601f; font-size: 13px; line-height: 1.5; }
+.resynq-ai-reading-suggestions { margin-top: 16px; border-top: 1px solid #ead8b9; padding-top: 17px; }
+.resynq-ai-reading-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.resynq-ai-reading-grid label { min-width: 0; }
+.resynq-ai-reading-grid label small { display: block; text-align: right; margin-top: 5px; }
+.resynq-ai-reading-actions p { margin: 0; flex: 1 1 200px; font-size: 12px; line-height: 1.5; color: #75818c; }
+@media (max-width: 780px) { .resynq-ai-reading-grid { grid-template-columns: minmax(0, 1fr); } .resynq-ai-reading-toolbar { align-items: stretch; } .resynq-ai-reading-toolbar button { width: 100%; } }
+
+/* v3: Research Book / Use My Notes selector and citations. */
+.resynq-ai-mode-switch { display: flex; flex-wrap: wrap; background: #fffdf8; border: 1px solid #ead5b5; border-radius: 13px; padding: 5px; gap: 5px; margin: 4px 0 16px; }
+.resynq-ai-mode-switch button { flex: 1 1 160px; min-height: 40px; padding: 8px 12px; background: transparent; color: #66788a; font: 650 13px/1.35 Inter,system-ui,sans-serif; border: 1px solid transparent; border-radius: 9px; cursor: pointer; }
+.resynq-ai-mode-switch button.active { color: #183346; background: #ffefce; border-color: #e7c888; box-shadow: 0 2px 6px rgba(76,53,20,.06); }
+.resynq-ai-mode-switch button:focus-visible, .resynq-ai-reading button:focus-visible { outline: 3px solid #ab803a; outline-offset: 2px; }
+.resynq-ai-research-info { background: rgba(255,255,255,.7); padding: 14px 15px; border: 1px solid #f1dfc4; border-radius: 12px; }
+.resynq-ai-research-info strong { font-size: 14px; color: #1b3c52; }
+.resynq-ai-research-info p { margin: 5px 0 0; line-height: 1.55; font-size: 12px; color: #586f80; }
+.resynq-ai-reading-note-count { display: block; margin-top: 8px; font-size: 11px; color: #687d89; }
+.resynq-ai-reading-evidence { color: #8b642a; font-size: 12px; line-height: 1.55; margin: 0 0 13px; }
+.resynq-ai-reading-fallback { border: 1px solid #d7ad62; border-radius: 10px; padding: 10px 13px; color: #7d5019; background: #fffefa; margin-top: 10px; font-size: 12px; font-weight: 650; cursor: pointer; }
+.resynq-ai-reading-sources { margin-top: 15px; padding: 14px; border: 1px solid #ecd9bf; border-radius: 12px; background: #fffcf5; }
+.resynq-ai-reading-sources strong { display:block; font-size: 13px; color: #254357; }
+.resynq-ai-reading-sources ul { padding-left: 19px; margin: 10px 0; }
+.resynq-ai-reading-sources li { margin-bottom: 7px; font-size: 12px; overflow-wrap: anywhere; }
+.resynq-ai-reading-sources a { color: #286584; text-decoration: underline; text-underline-offset: 2px; }
+.resynq-ai-reading-sources small { color: #697b84; font-size: 11px; line-height: 1.55; }
+
+
+/* v4: source-linked bibliographic suggestions; inherits existing gold/cream theme */
+.resynq-ai-book-details { padding: 15px 0 20px; }
+.resynq-ai-book-details > strong { display: block; margin: 0 0 5px; color: #1e354b; }
+.resynq-ai-book-details-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; margin-top: 12px; }
+.resynq-ai-book-detail { display: flex; gap: 10px; align-items: flex-start; padding: 13px; border: 1px solid #e9d6b6; border-radius: 12px; background: rgba(255,255,255,.67); }
+.resynq-ai-book-detail input[type="checkbox"] { margin-top: 4px; accent-color: #bf8934; flex-shrink: 0; }
+.resynq-ai-book-detail > span { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.resynq-ai-book-detail strong { font-size: 13px; color: #223b50; }
+.resynq-ai-book-detail .resynq-ai-detail-value { font-size: 15px; font-weight: 600; overflow-wrap: anywhere; color: #263e50; }
+.resynq-ai-book-detail small { font-size: 11px; color: #73808b; line-height: 1.45; }
+.resynq-ai-book-detail a { color: #94621a; font-size: 12px; text-decoration: underline; text-underline-offset: 2px; align-self: flex-start; }
+@media (max-width: 700px) { .resynq-ai-book-details-grid { grid-template-columns: 1fr; } }
+
+/* v4.1: edition/source selection remains within the existing premium cream-gold component. */
+.resynq-ai-edition-choice { padding: 14px 16px; margin-bottom: 14px; border: 1px solid #dfc697; border-radius: 12px; background: #fffaf0; }
+.resynq-ai-edition-choice label { display:block; margin-bottom:8px; font-size: 13px; font-weight: 750; color:#233e52; }
+.resynq-ai-edition-choice select { width:100%; max-width:100%; padding:11px 12px; border:1px solid #d8b97e; border-radius:9px; font: 500 13px/1.35 Inter,system-ui,sans-serif; background:#fff; color:#223c50; }
+.resynq-ai-edition-choice select:focus-visible { outline:3px solid #c49d5d; outline-offset:2px; }
+.resynq-ai-edition-choice small { display:block; color:#876e4e; font-size:11px; line-height:1.5; margin-top:8px; }
+.resynq-ai-edition-alert { padding:9px 10px; background:#fff1e1; color:#8b4b21; border:1px solid #ebc3a2; border-radius:7px; font-size:12px; }

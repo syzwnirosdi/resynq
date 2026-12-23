@@ -1,0 +1,27 @@
+[
+  {
+    "key": "suri-hati-mr-pilot-dila-dyna-2016",
+    "title": "Suri Hati Mr. Pilot",
+    "author": "Dila Dyna",
+    "language": "ms",
+    "publicationYear": "2016",
+    "publisher": "Penerbitan Kaki Novel",
+    "pageCount": "",
+    "isbn": "9789670874258",
+    "editionWarning": "Page counts differ between sources (814 vs 625). Verify the physical edition.",
+    "sources": [
+      {
+        "catalogue": "Google Books",
+        "url": "https://books.google.com/books/about/Suri_hati_Mr_Pilot.html?id=IEvXjwEACAAJ"
+      },
+      {
+        "catalogue": "MOSTI Library",
+        "url": "https://library.mosti.gov.my/cgi-bin/koha/opac-detail.pl?biblionumber=27063"
+      },
+      {
+        "catalogue": "JKKN Catalogue (disagrees on page count)",
+        "url": "https://pusatsumber.jkkn.gov.my/bib/2235"
+      }
+    ]
+  }
+]

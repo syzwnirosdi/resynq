@@ -1,0 +1,4152 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap");
+
+.companion-setup-page {
+  --companion-navy-1000: #010810;
+  --companion-navy-950: #020b13;
+  --companion-navy-900: #03141f;
+  --companion-navy-850: #071c28;
+
+  --companion-gold: #e5a53a;
+  --companion-gold-soft: #f0ba57;
+  --companion-gold-light: #ffe19a;
+
+  --companion-cream: #fff7ea;
+  --companion-muted: #9aaab3;
+
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(590px, 1.08fr)
+    minmax(570px, 0.92fr);
+
+  width: 100%;
+
+  height: 100svh;
+
+  min-height: 690px;
+
+  overflow: hidden;
+
+  color:
+    var(--companion-cream);
+
+  background:
+    var(--companion-navy-1000);
+}
+
+
+/* ============================================================
+   BACKGROUND
+   ============================================================ */
+
+.companion-background {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 0;
+
+  background-position:
+    center center;
+
+  background-size:
+    cover;
+
+  background-repeat:
+    no-repeat;
+}
+
+
+.companion-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 1;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 4, 8, 0.39) 0%,
+      rgba(0, 6, 11, 0.14) 34%,
+      rgba(0, 7, 13, 0.15) 49%,
+      rgba(1, 10, 18, 0.72) 68%,
+      rgba(1, 9, 16, 0.97) 100%
+    );
+}
+
+
+.companion-vignette {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 2;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 2, 5, 0.20),
+      transparent 22%,
+      transparent 65%,
+      rgba(0, 3, 7, 0.75)
+    );
+
+  box-shadow:
+    inset 0 0 145px
+    rgba(0, 0, 0, 0.30);
+}
+
+
+/* ============================================================
+   LEFT STORY AREA
+   ============================================================ */
+
+.companion-story {
+  position: relative;
+
+  z-index: 10;
+
+  min-width: 0;
+
+  height: 100%;
+
+  padding:
+    30px
+    clamp(55px, 5.4vw, 92px)
+    31px;
+}
+
+
+/* ============================================================
+   BRAND
+   ============================================================ */
+
+.companion-brand {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  margin: 0;
+
+  padding: 0;
+
+  border: 0;
+
+  color:
+    var(--companion-cream);
+
+  background:
+    transparent;
+
+  cursor: pointer;
+}
+
+
+.companion-brand img {
+  display: block;
+
+  width: 58px;
+
+  height: 58px;
+
+  object-fit: contain;
+
+  filter:
+    drop-shadow(
+      0 4px 10px
+      rgba(230, 157, 35, 0.24)
+    );
+}
+
+
+.companion-brand span {
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 1rem;
+
+  font-weight: 600;
+
+  letter-spacing:
+    0.31em;
+
+  white-space: nowrap;
+}
+
+
+/* ============================================================
+   LEFT COPY
+   ============================================================ */
+
+.companion-left-copy {
+  position: absolute;
+
+  top: 14%;
+
+  left:
+    clamp(55px, 5.4vw, 92px);
+
+  width:
+    min(
+      700px,
+      calc(100% - 120px)
+    );
+}
+
+
+.companion-left-copy h1 {
+  max-width: 700px;
+
+  margin: 0;
+
+  color:
+    #fff8ec;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(
+      3rem,
+      4.3vw,
+      5.15rem
+    );
+
+  font-weight: 500;
+
+  line-height: 0.98;
+
+  letter-spacing:
+    -0.043em;
+}
+
+
+.companion-left-copy h1 > span {
+  display: block;
+}
+
+
+.companion-left-copy h1 strong {
+  display: block;
+
+  font-weight: 500;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ffe5a8,
+      #e6a73d 55%,
+      #bd781c
+    );
+
+  background-clip: text;
+
+  -webkit-background-clip:
+    text;
+
+  -webkit-text-fill-color:
+    transparent;
+}
+
+
+.companion-left-copy p {
+  width:
+    min(
+      625px,
+      95%
+    );
+
+  margin:
+    19px 0 0;
+
+  color:
+    rgba(
+      241,
+      244,
+      244,
+      0.89
+    );
+
+  font-size:
+    clamp(
+      0.92rem,
+      1.07vw,
+      1.06rem
+    );
+
+  line-height: 1.6;
+}
+
+
+/* ============================================================
+   SECTION TITLE
+   ============================================================ */
+
+.companion-section-title {
+  display: flex;
+
+  align-items: center;
+
+  gap: 19px;
+
+  margin-bottom: 13px;
+}
+
+
+.companion-section-title h2 {
+  flex-shrink: 0;
+
+  margin: 0;
+
+  color:
+    #fff5e8;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(
+      1.32rem,
+      1.7vw,
+      1.7rem
+    );
+
+  font-weight: 500;
+}
+
+
+.companion-section-title > span {
+  height: 1px;
+
+  flex: 1;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(230, 169, 59, 0.93),
+      rgba(230, 169, 59, 0.07)
+    );
+}
+
+
+/* ============================================================
+   OVERVIEW BENEFITS
+   ============================================================ */
+
+.companion-benefits {
+  position: absolute;
+
+  right:
+    clamp(38px, 4.4vw, 75px);
+
+  bottom: 7%;
+
+  left:
+    clamp(55px, 5.4vw, 92px);
+}
+
+
+.companion-benefit-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      3,
+      minmax(0, 1fr)
+    );
+
+  gap: 12px;
+}
+
+
+.companion-benefit-grid article {
+  min-height: 126px;
+
+  padding:
+    14px;
+
+  display: grid;
+
+  grid-template-columns:
+    52px
+    minmax(0, 1fr);
+
+  align-items: start;
+
+  gap: 11px;
+
+  border:
+    1px solid
+    rgba(
+      226,
+      165,
+      56,
+      0.41
+    );
+
+  border-radius: 13px;
+
+  background:
+    linear-gradient(
+      140deg,
+      rgba(7, 22, 31, 0.91),
+      rgba(3, 13, 21, 0.84)
+    );
+
+  backdrop-filter:
+    blur(12px);
+
+  -webkit-backdrop-filter:
+    blur(12px);
+
+  box-shadow:
+    0 18px 40px
+    rgba(0, 0, 0, 0.17);
+}
+
+
+.companion-benefit-icon {
+  width: 49px;
+
+  height: 49px;
+
+  color:
+    var(--companion-gold-light);
+}
+
+
+.companion-benefit-icon svg {
+  width: 100%;
+
+  height: 100%;
+}
+
+
+.companion-benefit-grid strong {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color:
+    #fff4e3;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 0.85rem;
+
+  line-height: 1.2;
+}
+
+
+.companion-benefit-grid p {
+  margin: 0;
+
+  color:
+    #9fadb5;
+
+  font-size: 0.64rem;
+
+  line-height: 1.5;
+}
+
+
+/* ============================================================
+   INSTALL LEFT COPY
+   ============================================================ */
+
+.companion-install-left-copy {
+  top: 11.8%;
+}
+
+
+/* ============================================================
+   INSTALL BROWSER MOCKUP
+   ============================================================ */
+
+.companion-install-visual {
+  position: absolute;
+
+  top: 35%;
+
+  left:
+    clamp(105px, 10.5vw, 175px);
+
+  width:
+    min(
+      500px,
+      62%
+    );
+}
+
+
+.companion-browser-mock {
+  overflow: hidden;
+
+  border:
+    1px solid
+    rgba(
+      239,
+      181,
+      77,
+      0.72
+    );
+
+  border-radius: 14px;
+
+  background:
+    rgba(
+      248,
+      248,
+      246,
+      0.98
+    );
+
+  transform:
+    rotate(-1.5deg);
+
+  box-shadow:
+    0 31px 72px
+    rgba(0, 0, 0, 0.40);
+}
+
+
+.companion-browser-top {
+  min-height: 38px;
+
+  padding:
+    0 14px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  color:
+    #44515b;
+
+  background:
+    #e8edf0;
+
+  font-size:
+    0.64rem;
+}
+
+
+.companion-browser-top i {
+  width: 9px;
+
+  height: 9px;
+
+  border-radius: 50%;
+
+  background:
+    #dd705b;
+}
+
+
+.companion-browser-top i:nth-child(2) {
+  background:
+    #d8b64c;
+}
+
+
+.companion-browser-top i:nth-child(3) {
+  background:
+    #4caf6c;
+}
+
+
+.companion-browser-top span {
+  margin-left: 10px;
+
+  color:
+    #67747d;
+
+  font-family:
+    Consolas,
+    monospace;
+}
+
+
+.companion-browser-body {
+  min-height: 185px;
+
+  padding:
+    24px;
+
+  display: grid;
+
+  grid-template-columns:
+    72px
+    minmax(0, 1fr)
+    auto;
+
+  align-items: center;
+
+  gap: 15px;
+
+  color:
+    #101820;
+
+  background:
+    linear-gradient(
+      145deg,
+      #ffffff,
+      #eef2f4
+    );
+}
+
+
+.companion-browser-body > img {
+  width: 68px;
+
+  height: 68px;
+
+  object-fit: contain;
+}
+
+
+.companion-browser-mock-copy {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+
+.companion-browser-mock-copy strong {
+  color:
+    #111a21;
+
+  font-size: 1.02rem;
+}
+
+
+.companion-browser-mock-copy span {
+  color:
+    #5f6d76;
+
+  font-size: 0.71rem;
+}
+
+
+.companion-load-button {
+  padding:
+    10px 13px;
+
+  border-radius: 7px;
+
+  color:
+    #ffffff;
+
+  background:
+    #1769df;
+
+  font-size: 0.64rem;
+
+  font-weight: 700;
+}
+
+
+/* ============================================================
+   INSTALL STEPS LEFT
+   ============================================================ */
+
+.companion-install-steps {
+  position: absolute;
+
+  right:
+    clamp(38px, 4.4vw, 75px);
+
+  bottom: 6.2%;
+
+  left:
+    clamp(55px, 5.4vw, 92px);
+}
+
+
+.companion-install-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      3,
+      minmax(0, 1fr)
+    );
+
+  gap: 12px;
+}
+
+
+.companion-install-grid article {
+  min-height: 113px;
+
+  padding:
+    14px;
+
+  display: flex;
+
+  gap: 12px;
+
+  border:
+    1px solid
+    rgba(
+      225,
+      164,
+      56,
+      0.40
+    );
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      140deg,
+      rgba(6, 21, 30, 0.91),
+      rgba(3, 13, 21, 0.84)
+    );
+}
+
+
+.companion-number {
+  width: 31px;
+
+  height: 31px;
+
+  display: grid;
+
+  place-items: center;
+
+  flex-shrink: 0;
+
+  border:
+    1px solid
+    var(--companion-gold);
+
+  border-radius: 50%;
+
+  color:
+    var(--companion-gold-light);
+
+  font-weight: 800;
+}
+
+
+.companion-install-grid strong {
+  color:
+    #fff3e0;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 0.83rem;
+}
+
+
+.companion-install-grid p {
+  margin:
+    6px 0 0;
+
+  color:
+    #9faeb5;
+
+  font-size:
+    0.62rem;
+
+  line-height: 1.49;
+}
+
+
+/* ============================================================
+   CONNECTED LEFT VISUAL
+   ============================================================ */
+
+.companion-ready-visual {
+  position: absolute;
+
+  top: 36.5%;
+
+  left:
+    clamp(120px, 12vw, 195px);
+
+  width:
+    min(
+      455px,
+      55%
+    );
+}
+
+
+.companion-ready-laptop {
+  padding:
+    10px
+    10px
+    18px;
+
+  border:
+    1px solid
+    rgba(
+      237,
+      177,
+      66,
+      0.44
+    );
+
+  border-radius: 15px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #121c25,
+      #050d14
+    );
+
+  box-shadow:
+    0 30px 70px
+    rgba(0, 0, 0, 0.43);
+}
+
+
+.companion-ready-screen {
+  min-height: 180px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  border-radius: 8px;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(223, 162, 51, 0.17),
+      transparent 46%
+    ),
+    #03131e;
+}
+
+
+.companion-ready-screen img {
+  width: 72px;
+
+  height: 72px;
+
+  object-fit: contain;
+}
+
+
+.companion-ready-screen span {
+  color:
+    #fff4df;
+
+  font-size: 0.77rem;
+
+  letter-spacing:
+    0.27em;
+}
+
+
+.companion-ready-screen strong {
+  color:
+    var(--companion-gold-soft);
+
+  font-size:
+    0.64rem;
+
+  letter-spacing:
+    0.24em;
+}
+
+
+/* ============================================================
+   CONNECTED NEXT LEFT
+   ============================================================ */
+
+.companion-ready-next {
+  position: absolute;
+
+  right:
+    clamp(38px, 4.4vw, 75px);
+
+  bottom: 7%;
+
+  left:
+    clamp(55px, 5.4vw, 92px);
+}
+
+
+.companion-ready-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+  gap: 13px;
+}
+
+
+.companion-ready-grid article {
+  min-height: 103px;
+
+  padding:
+    13px;
+
+  display: grid;
+
+  grid-template-columns:
+    55px
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 12px;
+
+  border:
+    1px solid
+    rgba(
+      228,
+      167,
+      57,
+      0.39
+    );
+
+  border-radius: 12px;
+
+  background:
+    rgba(
+      4,
+      17,
+      26,
+      0.88
+    );
+}
+
+
+.companion-ready-grid img {
+  width: 52px;
+
+  height: 52px;
+
+  object-fit: contain;
+}
+
+
+.companion-ready-shield {
+  width: 50px;
+
+  height: 50px;
+
+  color:
+    var(--companion-gold-light);
+}
+
+
+.companion-ready-shield svg {
+  width: 100%;
+
+  height: 100%;
+}
+
+
+.companion-ready-grid strong {
+  color:
+    #fff4e3;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 0.84rem;
+}
+
+
+.companion-ready-grid p {
+  margin:
+    5px 0 0;
+
+  color:
+    #9eacb4;
+
+  font-size:
+    0.64rem;
+
+  line-height: 1.48;
+}
+
+
+/* ============================================================
+   LEFT FOOTER
+   ============================================================ */
+
+.companion-footer {
+  position: absolute;
+
+  bottom: 27px;
+
+  left:
+    clamp(55px, 5.4vw, 92px);
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+}
+
+
+.companion-footer > span {
+  width: 50px;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      var(--companion-gold),
+      transparent
+    );
+}
+
+
+.companion-footer p {
+  margin: 0;
+
+  color:
+    rgba(
+      241,
+      233,
+      218,
+      0.72
+    );
+
+  font-size:
+    0.59rem;
+
+  font-weight: 600;
+
+  letter-spacing:
+    0.25em;
+}
+
+
+/* ============================================================
+   RIGHT SIDE
+   ============================================================ */
+
+.companion-main {
+  position: relative;
+
+  z-index: 20;
+
+  min-width: 0;
+
+  height: 100%;
+
+  padding:
+    79px
+    clamp(30px, 3.3vw, 53px)
+    29px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+
+/* ============================================================
+   LANGUAGE
+   ============================================================ */
+
+.companion-language {
+  position: absolute;
+
+  z-index: 50;
+
+  top: 27px;
+
+  right:
+    clamp(30px, 3.5vw, 55px);
+}
+
+
+/* ============================================================
+   BACK BUTTON
+   ============================================================ */
+
+.companion-back {
+  position: absolute;
+
+  z-index: 50;
+
+  top: 29px;
+
+  left: 22px;
+
+  width: 41px;
+
+  height: 41px;
+
+  display: grid;
+
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(
+      231,
+      172,
+      72,
+      0.48
+    );
+
+  border-radius: 50%;
+
+  color:
+    var(--companion-gold-soft);
+
+  background:
+    rgba(
+      2,
+      15,
+      24,
+      0.76
+    );
+
+  cursor: pointer;
+
+  transition:
+    background 170ms ease,
+    transform 170ms ease;
+}
+
+
+.companion-back:hover {
+  transform:
+    translateX(-2px);
+
+  background:
+    rgba(
+      225,
+      163,
+      52,
+      0.09
+    );
+}
+
+
+/* ============================================================
+   RIGHT PANEL
+   ============================================================ */
+
+.companion-panel {
+  position: relative;
+
+  width:
+    min(
+      100%,
+      625px
+    );
+
+  padding: 1px;
+
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(248, 202, 112, 0.83),
+      rgba(101, 121, 132, 0.15) 28%,
+      rgba(84, 104, 115, 0.12) 67%,
+      rgba(226, 156, 52, 0.85)
+    );
+
+  box-shadow:
+    0 28px 75px
+    rgba(
+      0,
+      0,
+      0,
+      0.46
+    );
+}
+
+
+.companion-panel-glow {
+  position: absolute;
+
+  top: -20px;
+
+  left: 20%;
+
+  width: 210px;
+
+  height: 120px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(
+      229,
+      167,
+      63,
+      0.10
+    );
+
+  filter:
+    blur(55px);
+
+  pointer-events: none;
+}
+
+
+.companion-panel-inner {
+  position: relative;
+
+  z-index: 2;
+
+  max-height:
+    calc(
+      100vh - 109px
+    );
+
+  padding:
+    22px
+    31px
+    23px;
+
+  overflow-y: auto;
+
+  overflow-x: hidden;
+
+  border-radius: 23px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(
+        4,
+        21,
+        31,
+        0.988
+      ),
+      rgba(
+        1,
+        11,
+        19,
+        0.995
+      )
+    );
+
+  scrollbar-width: thin;
+
+  scrollbar-color:
+    rgba(
+      224,
+      163,
+      53,
+      0.29
+    )
+    transparent;
+}
+
+
+.companion-panel-inner::-webkit-scrollbar {
+  width: 4px;
+}
+
+
+.companion-panel-inner::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+
+.companion-panel-inner::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+
+  background:
+    rgba(
+      224,
+      163,
+      53,
+      0.29
+    );
+}
+
+
+/* ============================================================
+   STEPPER
+   ============================================================ */
+
+.companion-stepper {
+  display: grid;
+
+  grid-template-columns:
+    auto
+    auto
+    auto;
+
+  align-items: start;
+
+  width: 100%;
+}
+
+
+.companion-step-fragment {
+  display: flex;
+
+  align-items: flex-start;
+
+  min-width: 0;
+}
+
+
+.companion-step {
+  width: 90px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 7px;
+}
+
+
+.companion-step-circle {
+  width: 34px;
+
+  height: 34px;
+
+  display: grid;
+
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(
+      112,
+      144,
+      159,
+      0.52
+    );
+
+  border-radius: 50%;
+
+  color:
+    #8296a0;
+
+  background:
+    #061722;
+
+  font-size:
+    0.75rem;
+
+  font-weight: 800;
+
+  transition:
+    all 180ms ease;
+}
+
+
+.companion-step > span {
+  color:
+    #899ba4;
+
+  font-size:
+    0.57rem;
+
+  text-align: center;
+}
+
+
+.companion-step.is-complete
+.companion-step-circle {
+  color:
+    var(--companion-gold-light);
+
+  border-color:
+    rgba(
+      231,
+      171,
+      59,
+      0.76
+    );
+}
+
+
+.companion-step.is-active
+.companion-step-circle {
+  color:
+    #151007;
+
+  border-color:
+    #ffe090;
+
+  background:
+    linear-gradient(
+      145deg,
+      #ffe6a5,
+      #e9a83b
+    );
+
+  box-shadow:
+    0 0 23px
+    rgba(
+      232,
+      171,
+      61,
+      0.35
+    );
+}
+
+
+.companion-step.is-active
+> span {
+  color:
+    var(--companion-gold-soft);
+
+  font-weight: 800;
+}
+
+
+.companion-step-line {
+  height: 1px;
+
+  flex: 1;
+
+  min-width: 43px;
+
+  margin-top: 17px;
+
+  background:
+    rgba(
+      103,
+      134,
+      148,
+      0.29
+    );
+}
+
+
+.companion-step-line.is-complete {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(
+        233,
+        175,
+        69,
+        0.95
+      ),
+      rgba(
+        233,
+        175,
+        69,
+        0.36
+      )
+    );
+}
+
+
+/* ============================================================
+   PANEL DIVIDER
+   ============================================================ */
+
+.companion-divider {
+  height: 1px;
+
+  margin:
+    17px 0 18px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(
+        229,
+        168,
+        61,
+        0.20
+      ),
+      transparent
+    );
+}
+
+
+/* ============================================================
+   PANEL HEADER
+   ============================================================ */
+
+.companion-panel-header h2 {
+  margin: 0;
+
+  color:
+    #fff7ea;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(
+      2.05rem,
+      2.6vw,
+      2.9rem
+    );
+
+  font-weight: 500;
+
+  line-height: 1;
+
+  letter-spacing:
+    -0.038em;
+}
+
+
+.companion-panel-header h2 span {
+  color:
+    var(--companion-gold-light);
+
+  background:
+    linear-gradient(
+      90deg,
+      #ffe4a4,
+      #e1a03a
+    );
+
+  background-clip: text;
+
+  -webkit-background-clip:
+    text;
+
+  -webkit-text-fill-color:
+    transparent;
+}
+
+
+.companion-panel-header > p {
+  margin:
+    11px 0 17px;
+
+  color:
+    #a3b1b8;
+
+  font-size:
+    0.73rem;
+
+  line-height: 1.5;
+}
+
+
+/* ============================================================
+   SHARED BOXES
+   ============================================================ */
+
+.companion-feature-box,
+.companion-browser-box,
+.companion-install-card,
+.companion-connected-card,
+.companion-next-box,
+.companion-status-box {
+  border:
+    1px solid
+    rgba(
+      111,
+      144,
+      159,
+      0.32
+    );
+
+  border-radius: 14px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(
+        7,
+        27,
+        38,
+        0.77
+      ),
+      rgba(
+        4,
+        18,
+        28,
+        0.74
+      )
+    );
+}
+
+
+/* ============================================================
+   WHAT COMPANION DOES
+   ============================================================ */
+
+.companion-feature-box {
+  padding:
+    15px
+    16px;
+}
+
+
+.companion-feature-heading {
+  display: grid;
+
+  grid-template-columns:
+    58px
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 12px;
+}
+
+
+.companion-feature-main-icon img {
+  display: block;
+
+  width: 55px;
+
+  height: 55px;
+
+  object-fit: contain;
+
+  filter:
+    drop-shadow(
+      0 4px 11px
+      rgba(
+        218,
+        148,
+        26,
+        0.20
+      )
+    );
+}
+
+
+.companion-feature-heading h3,
+.companion-browser-heading h3,
+.companion-install-card h3,
+.companion-connected-heading h3,
+.companion-next-box h3 {
+  margin: 0;
+
+  color:
+    #fff4e5;
+
+  font-size:
+    0.86rem;
+}
+
+
+.companion-feature-heading p,
+.companion-browser-heading p,
+.companion-install-card p,
+.companion-connected-heading p,
+.companion-next-box p {
+  margin:
+    3px 0 0;
+
+  color:
+    #92a4ad;
+
+  font-size:
+    0.63rem;
+
+  line-height: 1.46;
+}
+
+
+/* ============================================================
+   CHECK LIST
+   ============================================================ */
+
+.companion-check-list {
+  margin-top: 13px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+
+.companion-check-list > div {
+  display: grid;
+
+  grid-template-columns:
+    26px
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 9px;
+}
+
+
+.companion-check-list > div > span {
+  width: 23px;
+
+  height: 23px;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 50%;
+
+  color:
+    #161006;
+
+  background:
+    linear-gradient(
+      145deg,
+      #ffe098,
+      #e9a83c
+    );
+}
+
+
+.companion-check-list svg {
+  width: 14px;
+
+  height: 14px;
+}
+
+
+.companion-check-list p {
+  margin: 0;
+
+  color:
+    #b4c0c6;
+
+  font-size:
+    0.64rem;
+}
+
+
+/* ============================================================
+   TARGET BROWSERS
+   ============================================================ */
+
+.companion-browser-box {
+  margin-top: 12px;
+
+  padding:
+    13px 15px;
+}
+
+
+.companion-browser-heading {
+  display: grid;
+
+  grid-template-columns:
+    43px
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 11px;
+}
+
+
+.companion-browser-symbol {
+  width: 42px;
+
+  height: 42px;
+
+  display: grid;
+
+  place-items: center;
+
+  color:
+    var(--companion-gold-light);
+
+  font-size: 2rem;
+}
+
+
+.companion-browser-options {
+  margin-top: 11px;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+  gap: 9px;
+}
+
+
+.companion-browser-option {
+  min-height: 58px;
+
+  padding:
+    8px 12px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  border:
+    1px solid
+    rgba(
+      113,
+      145,
+      159,
+      0.28
+    );
+
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(
+        5,
+        23,
+        34,
+        0.82
+      ),
+      rgba(
+        2,
+        16,
+        25,
+        0.74
+      )
+    );
+
+  transition:
+    transform 170ms ease,
+    border-color 170ms ease,
+    background 170ms ease;
+}
+
+
+.companion-browser-option:hover {
+  transform:
+    translateY(-1px);
+
+  border-color:
+    rgba(
+      226,
+      169,
+      66,
+      0.42
+    );
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(
+        8,
+        29,
+        41,
+        0.92
+      ),
+      rgba(
+        3,
+        18,
+        28,
+        0.84
+      )
+    );
+}
+
+
+.companion-browser-logo {
+  width: 40px;
+
+  height: 40px;
+
+  flex:
+    0 0 40px;
+
+  display: grid;
+
+  place-items: center;
+}
+
+
+.companion-browser-logo img {
+  display: block;
+
+  width: 37px;
+
+  height: 37px;
+
+  object-fit: contain;
+
+  filter:
+    drop-shadow(
+      0 4px 8px
+      rgba(
+        0,
+        0,
+        0,
+        0.23
+      )
+    );
+}
+
+
+.companion-browser-copy {
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+
+.companion-browser-copy strong {
+  overflow: hidden;
+
+  color:
+    #fff5e7;
+
+  font-size:
+    0.68rem;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  text-overflow: ellipsis;
+}
+
+
+.companion-browser-copy small {
+  color:
+    rgba(
+      148,
+      165,
+      174,
+      0.79
+    );
+
+  font-size:
+    0.54rem;
+}
+
+
+/* ============================================================
+   PRIMARY / SECONDARY BUTTONS
+   ============================================================ */
+
+.companion-primary,
+.companion-secondary {
+  width: 100%;
+
+  min-height: 44px;
+
+  margin-top: 12px;
+
+  border-radius: 9px;
+
+  font-family: inherit;
+
+  font-size: 0.71rem;
+
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition:
+    transform 170ms ease,
+    background 170ms ease,
+    border-color 170ms ease,
+    box-shadow 170ms ease;
+}
+
+
+.companion-primary {
+  padding:
+    0 21px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 13px;
+
+  border:
+    1px solid
+    #ffe1a1;
+
+  color:
+    #151006;
+
+  background:
+    linear-gradient(
+      115deg,
+      #ffe6a5,
+      #ffc85d,
+      #e99b31
+    );
+
+  box-shadow:
+    0 11px 27px
+    rgba(
+      211,
+      140,
+      26,
+      0.17
+    );
+}
+
+
+.companion-primary svg {
+  width: 16px;
+
+  height: 16px;
+}
+
+
+.companion-primary:hover {
+  transform:
+    translateY(-1px);
+
+  box-shadow:
+    0 15px 32px
+    rgba(
+      211,
+      140,
+      26,
+      0.24
+    );
+}
+
+
+.companion-secondary {
+  border:
+    1px solid
+    rgba(
+      226,
+      166,
+      56,
+      0.61
+    );
+
+  color:
+    #f1bc59;
+
+  background:
+    transparent;
+}
+
+
+.companion-secondary:hover:not(:disabled) {
+  border-color:
+    rgba(
+      236,
+      182,
+      77,
+      0.82
+    );
+
+  background:
+    rgba(
+      225,
+      166,
+      58,
+      0.06
+    );
+}
+
+
+.companion-secondary:disabled {
+  opacity: 0.58;
+
+  cursor: wait;
+}
+
+
+.companion-text-button {
+  display: block;
+
+  margin:
+    10px
+    auto
+    0;
+
+  padding: 4px;
+
+  border: 0;
+
+  color:
+    #e4ab45;
+
+  background:
+    transparent;
+
+  font-size:
+    0.62rem;
+
+  text-decoration:
+    underline;
+
+  text-underline-offset:
+    3px;
+
+  cursor: pointer;
+}
+
+
+/* ============================================================
+   INSTALL CARD RIGHT
+   ============================================================ */
+
+.companion-install-card {
+  min-height: 132px;
+
+  padding:
+    16px;
+
+  display: grid;
+
+  grid-template-columns:
+    72px
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 14px;
+
+  border-color:
+    rgba(
+      228,
+      168,
+      57,
+      0.52
+    );
+}
+
+
+.companion-install-card-icon img {
+  width: 67px;
+
+  height: 67px;
+
+  object-fit: contain;
+
+  filter:
+    drop-shadow(
+      0 4px 13px
+      rgba(
+        218,
+        147,
+        24,
+        0.24
+      )
+    );
+}
+
+
+.companion-mini-label {
+  display: block;
+
+  margin-bottom: 4px;
+
+  color:
+    var(--companion-gold);
+
+  font-size:
+    0.51rem;
+
+  font-weight: 800;
+
+  letter-spacing:
+    0.19em;
+}
+
+
+/* ============================================================
+   EXTENSION ADDRESS
+   ============================================================ */
+
+.companion-address-tip {
+  margin-top: 7px;
+
+  text-align: center;
+}
+
+
+.companion-address-tip span {
+  display: inline-block;
+
+  padding:
+    5px 11px;
+
+  border:
+    1px solid
+    rgba(
+      114,
+      144,
+      158,
+      0.15
+    );
+
+  border-radius: 7px;
+
+  color:
+    #a7b7bf;
+
+  background:
+    rgba(
+      0,
+      0,
+      0,
+      0.18
+    );
+
+  font-family:
+    Consolas,
+    monospace;
+
+  font-size:
+    0.62rem;
+}
+
+
+/* ============================================================
+   DETECTION STATUS
+   ============================================================ */
+
+.companion-status-box {
+  margin-top: 13px;
+
+  padding:
+    13px
+    14px;
+
+  display: grid;
+
+  grid-template-columns:
+    40px
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 11px;
+}
+
+
+.companion-info-icon {
+  width: 38px;
+
+  height: 38px;
+
+  display: grid;
+
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(
+      161,
+      188,
+      201,
+      0.62
+    );
+
+  border-radius: 50%;
+
+  color:
+    #c9dae2;
+}
+
+
+.companion-info-icon svg {
+  width: 21px;
+
+  height: 21px;
+}
+
+
+.companion-status-box strong {
+  color:
+    #eef3f3;
+
+  font-size:
+    0.71rem;
+}
+
+
+.companion-status-box p {
+  margin:
+    4px 0 0;
+
+  color:
+    #899ca6;
+
+  font-size:
+    0.60rem;
+
+  line-height: 1.42;
+}
+
+
+.companion-status-box.has-error {
+  border-color:
+    rgba(
+      179,
+      87,
+      87,
+      0.52
+    );
+
+  background:
+    rgba(
+      65,
+      22,
+      26,
+      0.23
+    );
+}
+
+
+/* ============================================================
+   CONNECTED CARD
+   ============================================================ */
+
+.companion-connected-card {
+  padding:
+    15px
+    17px
+    4px;
+}
+
+
+.companion-connected-heading {
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+
+  padding-bottom: 13px;
+}
+
+
+.companion-success-circle {
+  width: 45px;
+
+  height: 45px;
+
+  display: grid;
+
+  place-items: center;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  color:
+    #063014;
+
+  background:
+    linear-gradient(
+      145deg,
+      #83e991,
+      #2ab95b
+    );
+
+  font-size: 1.35rem;
+
+  font-weight: 900;
+
+  box-shadow:
+    0 0 24px
+    rgba(
+      48,
+      209,
+      91,
+      0.28
+    );
+}
+
+
+.companion-connected-divider {
+  height: 1px;
+
+  background:
+    rgba(
+      128,
+      153,
+      165,
+      0.16
+    );
+}
+
+
+.companion-status-row {
+  min-height: 46px;
+
+  display: grid;
+
+  grid-template-columns:
+    1fr
+    1fr;
+
+  align-items: center;
+
+  gap: 14px;
+
+  border-bottom:
+    1px solid
+    rgba(
+      126,
+      151,
+      163,
+      0.14
+    );
+}
+
+
+.companion-status-row:last-child {
+  border-bottom:
+    0;
+}
+
+
+.companion-status-row > span {
+  color:
+    #95a7b0;
+
+  font-size:
+    0.68rem;
+}
+
+
+.companion-status-row > strong {
+  color:
+    #f6efe5;
+
+  font-size:
+    0.70rem;
+
+  text-align: right;
+}
+
+
+/* ============================================================
+   CONNECTED BROWSER
+   ============================================================ */
+
+.companion-browser-status {
+  min-width: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-end;
+
+  gap: 9px;
+}
+
+
+.companion-browser-status img {
+  width: 25px;
+
+  height: 25px;
+
+  object-fit: contain;
+}
+
+
+.companion-browser-status strong {
+  color:
+    #f6efe5;
+
+  font-size:
+    0.70rem;
+}
+
+
+/* ============================================================
+   GREEN STATUS
+   ============================================================ */
+
+.companion-green-status {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-end;
+
+  gap: 8px;
+}
+
+
+.companion-green-status i {
+  width: 10px;
+
+  height: 10px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background:
+    #42d77a;
+
+  box-shadow:
+    0 0 12px
+    rgba(
+      66,
+      215,
+      122,
+      0.46
+    );
+}
+
+
+/* ============================================================
+   NEXT BOX CONNECTED
+   ============================================================ */
+
+.companion-next-box {
+  margin-top: 13px;
+
+  padding:
+    14px
+    16px;
+
+  display: grid;
+
+  grid-template-columns:
+    50px
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 12px;
+
+  border-color:
+    rgba(
+      229,
+      168,
+      55,
+      0.56
+    );
+}
+
+
+.companion-next-icon {
+  width: 46px;
+
+  height: 46px;
+
+  display: grid;
+
+  place-items: center;
+
+  color:
+    var(--companion-gold-light);
+
+  font-size: 2rem;
+}
+
+
+.companion-next-box > div:last-child > span {
+  display: block;
+
+  margin-bottom: 3px;
+
+  color:
+    var(--companion-gold);
+
+  font-size:
+    0.50rem;
+
+  font-weight: 800;
+
+  letter-spacing:
+    0.20em;
+}
+
+
+/* ============================================================
+   SHORT LAPTOP
+   ============================================================ */
+
+@media
+(max-height: 820px)
+and
+(min-width: 981px) {
+
+  .companion-left-copy {
+    top: 11%;
+  }
+
+
+  .companion-left-copy h1 {
+    font-size:
+      clamp(
+        2.65rem,
+        3.55vw,
+        4rem
+      );
+  }
+
+
+  .companion-left-copy p {
+    margin-top: 13px;
+
+    font-size:
+      0.83rem;
+  }
+
+
+  .companion-benefits,
+  .companion-install-steps,
+  .companion-ready-next {
+    bottom: 6%;
+  }
+
+
+  .companion-benefit-grid article,
+  .companion-install-grid article {
+    min-height: 97px;
+  }
+
+
+  .companion-install-visual {
+    top: 31.5%;
+
+    width:
+      min(
+        455px,
+        59%
+      );
+  }
+
+
+  .companion-browser-body {
+    min-height: 143px;
+  }
+
+
+  .companion-main {
+    padding-top: 68px;
+  }
+
+
+  .companion-language {
+    top: 18px;
+  }
+
+
+  .companion-back {
+    top: 20px;
+  }
+
+
+  .companion-panel-inner {
+    padding:
+      17px
+      27px
+      18px;
+  }
+
+
+  .companion-divider {
+    margin:
+      12px 0 13px;
+  }
+
+
+  .companion-panel-header h2 {
+    font-size:
+      2rem;
+  }
+
+
+  .companion-panel-header > p {
+    margin:
+      7px 0 12px;
+
+    font-size:
+      0.64rem;
+  }
+
+
+  .companion-check-list {
+    gap: 6px;
+  }
+
+
+  .companion-browser-box {
+    margin-top: 9px;
+  }
+
+
+  .companion-primary,
+  .companion-secondary {
+    min-height: 39px;
+
+    margin-top: 9px;
+  }
+}
+
+
+/* ============================================================
+   TABLET
+   ============================================================ */
+
+@media
+(max-width: 980px) {
+
+  .companion-setup-page {
+    display: block;
+
+    height: auto;
+
+    min-height:
+      100svh;
+
+    overflow-y: auto;
+  }
+
+
+  .companion-background,
+  .companion-overlay,
+  .companion-vignette {
+    position: fixed;
+  }
+
+
+  .companion-overlay {
+    background:
+      rgba(
+        1,
+        9,
+        16,
+        0.90
+      );
+  }
+
+
+  .companion-story {
+    display: none;
+  }
+
+
+  .companion-main {
+    min-height:
+      100svh;
+
+    height: auto;
+
+    padding:
+      92px
+      23px
+      35px;
+  }
+
+
+  .companion-panel {
+    max-width:
+      640px;
+  }
+
+
+  .companion-panel-inner {
+    max-height: none;
+  }
+
+
+  .companion-language {
+    right: 23px;
+  }
+
+
+  .companion-back {
+    left: 23px;
+  }
+}
+
+
+/* ============================================================
+   MOBILE
+   ============================================================ */
+
+@media
+(max-width: 600px) {
+
+  .companion-main {
+    padding:
+      85px
+      12px
+      24px;
+  }
+
+
+  .companion-panel-inner {
+    padding:
+      19px
+      17px;
+  }
+
+
+  .companion-step {
+    width: 64px;
+  }
+
+
+  .companion-step-circle {
+    width: 31px;
+
+    height: 31px;
+  }
+
+
+  .companion-step > span {
+    font-size:
+      0.47rem;
+  }
+
+
+  .companion-step-line {
+    min-width:
+      22px;
+  }
+
+
+  .companion-panel-header h2 {
+    font-size:
+      1.9rem;
+  }
+
+
+  .companion-browser-options {
+    grid-template-columns:
+      1fr;
+  }
+
+
+  .companion-status-row {
+    grid-template-columns:
+      1fr;
+
+    gap: 4px;
+
+    padding:
+      9px 0;
+  }
+
+
+  .companion-status-row > strong {
+    text-align: left;
+  }
+
+
+  .companion-green-status {
+    justify-content:
+      flex-start;
+  }
+
+
+  .companion-browser-status {
+    justify-content:
+      flex-start;
+  }
+}
+
+/* ===== RESYNQ CONSOLIDATED PREMIUM LIGHT OVERRIDES ===== */
+
+/* ------------------------------------------------------------
+   TYPOGRAPHY + TOKENS
+------------------------------------------------------------ */
+.companion-setup-page {
+  --rx-navy: #11283a;
+  --rx-navy-soft: #324858;
+  --rx-cream: #fffaf3;
+  --rx-paper: #fffdf9;
+  --rx-muted: #687681;
+  --rx-gold: #c87b18;
+  --rx-gold-mid: #dda039;
+  --rx-gold-light: #f4c665;
+  --rx-gold-pale: #ffe9ad;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
+}
+
+.companion-brand span {
+  font-family: "Cinzel", Georgia, serif !important;
+  font-size: clamp(28px, 1.7vw, 32px) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.20em !important;
+}
+
+.companion-left-copy h1 {
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-size: clamp(58px, 4.35vw, 70px) !important;
+  font-weight: 700 !important;
+  line-height: .94 !important;
+  letter-spacing: -.043em !important;
+}
+
+.companion-left-copy h1 strong {
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-weight: 600 !important;
+  font-style: italic !important;
+}
+
+.companion-left-copy p,
+.companion-feature-heading p,
+.companion-browser-heading p,
+.companion-install-card p,
+.companion-connected-heading p,
+.companion-next-box p,
+.companion-status-box p,
+.companion-install-grid p,
+.companion-ready-grid p {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
+}
+
+/* ------------------------------------------------------------
+   BACKGROUND TREATMENT
+------------------------------------------------------------ */
+.companion-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 4, 8, .43) 0%,
+    rgba(0, 6, 11, .15) 33%,
+    rgba(0, 8, 14, .10) 49%,
+    rgba(3, 16, 28, .38) 65%,
+    rgba(3, 17, 29, .68) 100%
+  ) !important;
+}
+
+.companion-vignette {
+  background: linear-gradient(
+    180deg,
+    rgba(0, 2, 5, .15),
+    transparent 25%,
+    transparent 66%,
+    rgba(0, 3, 7, .66)
+  ) !important;
+  box-shadow: inset 0 0 150px rgba(0,0,0,.24) !important;
+}
+
+/* ------------------------------------------------------------
+   RIGHT SIDE: SYNCHRONIZED CREAM PANEL FOR ALL STEPS
+------------------------------------------------------------ */
+.companion-main {
+  padding-top: 102px !important;
+  align-items: flex-start !important;
+}
+
+.companion-panel {
+  width: min(100%, 690px) !important;
+  padding: 1px !important;
+  overflow: hidden !important;
+  border: 1px solid rgba(205,138,39,.72) !important;
+  border-radius: 31px !important;
+  background: linear-gradient(145deg,#e5ad46,#ffe6a6 25%,#fff8ec 59%,#d89a31) !important;
+  box-shadow: 0 40px 92px rgba(0,0,0,.28), 0 12px 33px rgba(143,82,14,.12) !important;
+}
+
+.companion-panel-glow { display: none !important; }
+
+.companion-panel::before {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  top: -58px;
+  right: -92px;
+  width: 360px;
+  height: 180px;
+  pointer-events: none;
+  opacity: .48;
+  transform: rotate(8deg);
+  background: repeating-radial-gradient(
+    ellipse at 50% 100%,
+    transparent 0,
+    transparent 7px,
+    rgba(208,140,34,.49) 8px,
+    rgba(208,140,34,.49) 9px
+  );
+}
+
+.companion-panel-inner {
+  position: relative !important;
+  z-index: 2 !important;
+  max-height: calc(100vh - 135px) !important;
+  padding: 27px 36px 28px !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  border-radius: 29px !important;
+  color: var(--rx-navy) !important;
+  background: linear-gradient(145deg,#fffdf9 0%,#fdf7ef 53%,#f8edde 100%) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.98) !important;
+  scrollbar-width: thin;
+  scrollbar-color: #c47b19 transparent;
+}
+
+.companion-panel-inner::-webkit-scrollbar { width: 5px !important; }
+.companion-panel-inner::-webkit-scrollbar-track { background: transparent !important; }
+.companion-panel-inner::-webkit-scrollbar-thumb {
+  border-radius: 999px !important;
+  background: linear-gradient(180deg,#e5ad48,#b86b13) !important;
+}
+
+/* ------------------------------------------------------------
+   LANGUAGE TOGGLE
+------------------------------------------------------------ */
+.companion-language .resynq-language-toggle {
+  width: 158px !important;
+  height: 48px !important;
+  padding: 4px !important;
+  border: 1px solid rgba(188,124,29,.32) !important;
+  border-radius: 999px !important;
+  background: rgba(255,251,245,.97) !important;
+  box-shadow: 0 9px 25px rgba(3,10,19,.15) !important;
+}
+
+.companion-language .resynq-language-button {
+  height: 38px !important;
+  border-radius: 999px !important;
+  color: #2b3945 !important;
+  font-family: "Inter", sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+.companion-language .resynq-language-button.active {
+  color: #171d21 !important;
+  background: linear-gradient(135deg,#ffe9ad,#f2bf5c 46%,#d88c28) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.88), 0 5px 14px rgba(177,104,16,.22) !important;
+}
+
+/* ------------------------------------------------------------
+   BACK BUTTON
+------------------------------------------------------------ */
+.companion-back {
+  width: 50px !important;
+  height: 50px !important;
+  top: 28px !important;
+  border: 1px solid rgba(180,117,29,.27) !important;
+  border-radius: 50% !important;
+  color: #223645 !important;
+  background: linear-gradient(145deg,#fffdf9,#f6eee5) !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,.15) !important;
+}
+
+/* ------------------------------------------------------------
+   STEPPER
+------------------------------------------------------------ */
+.companion-step { width: 104px !important; gap: 8px !important; }
+.companion-step-circle {
+  width: 39px !important;
+  height: 39px !important;
+  border: 1px solid rgba(92,87,80,.27) !important;
+  color: #334451 !important;
+  background: linear-gradient(145deg,#fffefa,#f1ebe4) !important;
+  box-shadow: 0 5px 13px rgba(0,0,0,.07) !important;
+  font-family: "Inter", sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+}
+
+.companion-step > span {
+  color: #69757d !important;
+  font-family: "Inter", sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+}
+
+.companion-step.is-active .companion-step-circle {
+  color: #172027 !important;
+  border-color: #d18a23 !important;
+  background: linear-gradient(145deg,#ffecb2,#f5c45f 44%,#d98c26) !important;
+  box-shadow: 0 7px 17px rgba(177,99,12,.23), inset 0 1px 0 rgba(255,255,255,.86) !important;
+}
+.companion-step.is-active > span { color: #8e5109 !important; font-weight: 700 !important; }
+.companion-step.is-complete .companion-step-circle {
+  color: #efc56b !important;
+  border-color: #c78625 !important;
+  background: linear-gradient(145deg,#0d2a40,#051722) !important;
+}
+.companion-step.is-complete > span { color: #263b4a !important; font-weight: 600 !important; }
+.companion-step-line {
+  min-width: 50px !important;
+  margin-top: 19px !important;
+  background: rgba(138,111,76,.26) !important;
+}
+.companion-step-line.is-complete { background: linear-gradient(90deg,#bb731b,#e0a33e) !important; }
+
+.companion-divider {
+  margin: 18px 0 20px !important;
+  background: linear-gradient(90deg,transparent,rgba(170,107,26,.24),transparent) !important;
+}
+
+/* ------------------------------------------------------------
+   PANEL TITLES
+------------------------------------------------------------ */
+.companion-panel-header h2 {
+  color: #13283a !important;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-size: clamp(36px,2.5vw,44px) !important;
+  font-weight: 700 !important;
+  line-height: .98 !important;
+  letter-spacing: -.034em !important;
+}
+
+.companion-panel-header h2 span {
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-weight: 600 !important;
+  font-style: italic !important;
+  background: linear-gradient(90deg,#a85d0b,#d48d28,#a65a0a) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.companion-panel-header > p {
+  margin: 11px 0 18px !important;
+  color: #62717d !important;
+  font-family: "Inter", sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.48 !important;
+}
+
+/* ------------------------------------------------------------
+   SHARED LIGHT CARDS
+------------------------------------------------------------ */
+.companion-feature-box,
+.companion-browser-box,
+.companion-install-card,
+.companion-connected-card,
+.companion-next-box,
+.companion-status-box {
+  border: 1px solid rgba(139,103,62,.20) !important;
+  border-radius: 17px !important;
+  color: var(--rx-navy) !important;
+  background: linear-gradient(135deg,#fffdf9,#f7eee3) !important;
+  box-shadow: 0 7px 19px rgba(78,49,17,.05), inset 0 1px 0 rgba(255,255,255,.96) !important;
+}
+
+.companion-feature-heading h3,
+.companion-browser-heading h3,
+.companion-install-card h3,
+.companion-connected-heading h3,
+.companion-next-box h3 {
+  color: #162a3a !important;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-size: clamp(22px,1.35vw,26px) !important;
+  font-weight: 600 !important;
+  line-height: 1.05 !important;
+}
+
+.companion-feature-heading p,
+.companion-browser-heading p,
+.companion-install-card p,
+.companion-connected-heading p,
+.companion-next-box p {
+  color: #687681 !important;
+  font-family: "Inter", sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  line-height: 1.45 !important;
+}
+
+/* ------------------------------------------------------------
+   OVERVIEW: LIGHT BENEFIT STRIP
+------------------------------------------------------------ */
+.companion-benefit-grid {
+  gap: 0 !important;
+  padding: 5px 7px !important;
+  overflow: hidden !important;
+  border: 1px solid rgba(193,128,33,.38) !important;
+  border-radius: 20px !important;
+  background: linear-gradient(105deg,rgba(255,251,244,.96),rgba(247,236,222,.94)) !important;
+  box-shadow: 0 17px 39px rgba(0,0,0,.20), inset 0 1px 0 rgba(255,255,255,.95) !important;
+}
+.companion-benefit-grid article {
+  min-height: 101px !important;
+  padding: 16px 18px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.companion-benefit-grid article:not(:last-child) { border-right: 1px solid rgba(118,91,57,.19) !important; }
+.companion-benefit-icon { color: #ce861d !important; }
+.companion-benefit-grid strong {
+  color: #14283a !important;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+}
+.companion-benefit-grid p { color: #586875 !important; font-size: 12px !important; }
+
+/* ------------------------------------------------------------
+   CHECKLIST + BROWSERS
+------------------------------------------------------------ */
+.companion-check-list { margin-top: 16px !important; gap: 9px !important; }
+.companion-check-list > div { grid-template-columns: 29px minmax(0,1fr) !important; gap: 10px !important; }
+.companion-check-list > div > span {
+  width: 26px !important;
+  height: 26px !important;
+  color: #182026 !important;
+  background: linear-gradient(145deg,#ffe5a1,#efae43,#d48722) !important;
+  box-shadow: 0 4px 9px rgba(172,98,13,.18) !important;
+}
+.companion-check-list p {
+  color: #243747 !important;
+  font-family: "Inter", sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+}
+
+.companion-browser-box { margin-top: 15px !important; padding: 15px 18px !important; }
+.companion-browser-symbol { color: #c47a17 !important; }
+.companion-browser-options { margin-top: 13px !important; gap: 11px !important; }
+.companion-browser-option {
+  min-height: 69px !important;
+  padding: 10px 14px !important;
+  border: 1px solid rgba(133,99,61,.18) !important;
+  border-radius: 13px !important;
+  background: linear-gradient(145deg,#fffdf9,#f6ede3) !important;
+  box-shadow: 0 4px 12px rgba(63,42,20,.04) !important;
+}
+.companion-browser-copy strong {
+  color: #172839 !important;
+  font-family: "Inter", sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+.companion-browser-copy small { color: #75818a !important; font-size: 12px !important; }
+
+/* ------------------------------------------------------------
+   BUTTONS
+------------------------------------------------------------ */
+.companion-primary,
+.companion-secondary {
+  min-height: 50px !important;
+  margin-top: 14px !important;
+  border-radius: 12px !important;
+  font-family: "Inter", sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+.companion-primary {
+  border: 1px solid rgba(182,107,15,.49) !important;
+  color: #171b1e !important;
+  background: linear-gradient(110deg,#ffe6a1 0%,#f6c25b 32%,#edae3e 64%,#d68a25 100%) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.73), 0 10px 24px rgba(178,101,14,.21) !important;
+}
+.companion-primary:hover { transform: translateY(-2px) !important; box-shadow: 0 14px 30px rgba(178,101,14,.28) !important; }
+.companion-secondary {
+  border: 1.3px solid rgba(179,113,27,.66) !important;
+  color: #243744 !important;
+  background: rgba(255,253,249,.80) !important;
+}
+.companion-secondary:hover:not(:disabled) { color:#945508 !important; border-color:#b56c12 !important; background:#fff9ef !important; }
+.companion-text-button {
+  color: #a45f0b !important;
+  font-family: "Inter", sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+/* ------------------------------------------------------------
+   CONNECTED / STATUS LIGHT STYLE
+------------------------------------------------------------ */
+.companion-connected-card {
+  border-color: rgba(85,145,76,.27) !important;
+  background: linear-gradient(135deg,#f9fcef,#f0f6e8) !important;
+}
+.companion-success-circle {
+  color: #073718 !important;
+  background: linear-gradient(145deg,#8eed9e,#43c96c) !important;
+  box-shadow: 0 8px 19px rgba(45,178,83,.20) !important;
+}
+.companion-status-row { border-bottom-color: rgba(77,90,85,.13) !important; }
+.companion-status-row > span { color:#697781 !important; font-family:"Inter",sans-serif !important; font-size:14px !important; font-weight:500 !important; }
+.companion-status-row > strong,
+.companion-browser-status strong { color:#172638 !important; font-family:"Inter",sans-serif !important; font-size:14px !important; font-weight:600 !important; }
+.companion-green-status { color:#267447 !important; }
+
+/* ============================================================
+   STEP 2: INSTALLATION GUIDE EXACT REFINEMENT
+============================================================ */
+
+.companion-step-2 .companion-background {
+  background-position: center center !important;
+  background-size: cover !important;
+}
+
+.companion-step-2 .companion-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(0,4,8,.34) 0%,
+    rgba(0,5,10,.06) 35%,
+    rgba(3,11,18,.08) 53%,
+    rgba(7,24,40,.26) 68%,
+    rgba(8,29,47,.55) 100%
+  ) !important;
+}
+
+.companion-step-2::before,
+.companion-step-2::after {
+  content: "";
+  position: absolute;
+  z-index: 4;
+  pointer-events: none;
+  opacity: .55;
+  background: repeating-radial-gradient(
+    ellipse at 50% 100%,
+    transparent 0,
+    transparent 7px,
+    rgba(242,180,61,.64) 8px,
+    rgba(242,180,61,.64) 9px
+  );
+}
+.companion-step-2::before {
+  top: -75px;
+  left: -70px;
+  width: 560px;
+  height: 170px;
+  transform: rotate(-4deg);
+}
+.companion-step-2::after {
+  right: -120px;
+  bottom: -115px;
+  width: 650px;
+  height: 210px;
+  transform: rotate(176deg);
+}
+
+/* brand tagline */
+.companion-step-2 .companion-brand { position: relative !important; }
+.companion-step-2 .companion-brand::after {
+  content: "RECOVER • RESUME • RESYNQ";
+  position: absolute;
+  top: 76px;
+  left: 1px;
+  width: max-content;
+  color: rgba(255,248,233,.91);
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .18em;
+  text-shadow: 0 3px 10px rgba(0,0,0,.42);
+}
+
+/* hero */
+.companion-step-2 .companion-install-left-copy {
+  top: 17.5% !important;
+  width: min(760px, calc(100% - 120px)) !important;
+}
+.companion-step-2 .companion-left-copy h1 {
+  max-width: 760px !important;
+  font-size: clamp(60px,4.2vw,68px) !important;
+}
+.companion-step-2 .companion-left-copy h1 > span { display:inline !important; }
+.companion-step-2 .companion-left-copy h1 strong {
+  display:inline !important;
+  margin-left:10px !important;
+}
+.companion-step-2 .companion-left-copy p {
+  width:min(680px,96%) !important;
+  margin-top:17px !important;
+  font-size:16px !important;
+  line-height:1.55 !important;
+}
+
+/* Background asset already includes extension laptop */
+.companion-step-2 .companion-install-visual { display:none !important; }
+
+/* three instruction cards */
+.companion-step-2 .companion-install-steps {
+  left: clamp(72px,5.4vw,92px) !important;
+  right: clamp(34px,3.7vw,62px) !important;
+  bottom: 4.5% !important;
+}
+.companion-step-2 .companion-install-steps .companion-section-title { display:none !important; }
+.companion-step-2 .companion-install-grid {
+  grid-template-columns: repeat(3,minmax(0,1fr)) !important;
+  gap:20px !important;
+}
+.companion-step-2 .companion-install-grid article {
+  min-height:122px !important;
+  padding:14px 17px !important;
+  display:grid !important;
+  grid-template-columns:40px minmax(0,1fr) !important;
+  align-items:start !important;
+  gap:12px !important;
+  border:1px solid rgba(190,125,33,.42) !important;
+  border-radius:15px !important;
+  background:linear-gradient(135deg,rgba(255,252,246,.98),rgba(247,237,224,.96)) !important;
+  box-shadow:0 16px 34px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.95) !important;
+}
+.companion-step-2 .companion-number {
+  width:36px !important;
+  height:36px !important;
+  border:1px solid #cf831d !important;
+  color:#744006 !important;
+  background:linear-gradient(145deg,#ffebb1,#efb64d) !important;
+  font-family:"Inter",sans-serif !important;
+  font-size:14px !important;
+  font-weight:700 !important;
+}
+.companion-step-2 .companion-install-grid strong {
+  color:#182b3c !important;
+  font-family:"Cormorant Garamond",Georgia,serif !important;
+  font-size:19px !important;
+  font-weight:600 !important;
+  line-height:1.08 !important;
+}
+.companion-step-2 .companion-install-grid p {
+  margin:6px 0 0 !important;
+  color:#64727c !important;
+  font-family:"Inter",sans-serif !important;
+  font-size:12px !important;
+  font-weight:400 !important;
+  line-height:1.47 !important;
+}
+
+/* right install card */
+.companion-step-2 .companion-panel { width:min(100%,675px) !important; }
+.companion-step-2 .companion-panel-inner {
+  max-height:calc(100vh - 132px) !important;
+  padding:28px 36px 27px !important;
+}
+.companion-step-2 .companion-panel-header h2 {
+  font-size:clamp(37px,2.45vw,42px) !important;
+}
+.companion-step-2 .companion-panel-header > p {
+  margin:11px 0 19px !important;
+  font-size:15px !important;
+}
+.companion-step-2 .companion-install-card {
+  min-height:128px !important;
+  padding:16px 19px !important;
+  grid-template-columns:82px minmax(0,1fr) !important;
+  gap:17px !important;
+  border:1px solid rgba(139,101,58,.18) !important;
+  border-radius:17px !important;
+  background:linear-gradient(135deg,#fffdf9,#f6ecdf) !important;
+}
+.companion-step-2 .companion-install-card-icon img { width:74px !important; height:74px !important; }
+.companion-step-2 .companion-mini-label {
+  margin-bottom:7px !important;
+  color:#a7620c !important;
+  font-family:"Inter",sans-serif !important;
+  font-size:12px !important;
+  font-weight:600 !important;
+  letter-spacing:.18em !important;
+}
+.companion-step-2 .companion-install-card h3 {
+  color:#192b3b !important;
+  font-family:"Cormorant Garamond",Georgia,serif !important;
+  font-size:24px !important;
+  font-weight:600 !important;
+}
+.companion-step-2 .companion-install-card p {
+  margin-top:5px !important;
+  color:#66747f !important;
+  font-family:"Inter",sans-serif !important;
+  font-size:14px !important;
+}
+
+/* exact browser address font */
+.companion-step-2 .companion-address-tip { margin-top:10px !important; }
+.companion-step-2 .companion-address-tip span {
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  min-height:37px !important;
+  padding:0 17px !important;
+  border:1px solid rgba(136,104,71,.17) !important;
+  border-radius:10px !important;
+  color:#5b6670 !important;
+  background:linear-gradient(145deg,#fffdf9,#f4ede5) !important;
+  font-family:"JetBrains Mono",Consolas,monospace !important;
+  font-size:14px !important;
+  font-weight:500 !important;
+}
+
+.companion-step-2 .companion-text-button {
+  margin:12px auto 0 !important;
+  color:#a45e0a !important;
+  font-size:14px !important;
+  font-weight:600 !important;
+  text-underline-offset:4px !important;
+}
+
+.companion-step-2 .companion-status-box {
+  margin-top:15px !important;
+  min-height:82px !important;
+  padding:14px 17px !important;
+  grid-template-columns:48px minmax(0,1fr) !important;
+  gap:14px !important;
+}
+.companion-step-2 .companion-info-icon {
+  width:42px !important;
+  height:42px !important;
+  border-color:rgba(190,119,22,.48) !important;
+  color:#b16b0f !important;
+}
+.companion-step-2 .companion-status-box strong {
+  color:#1a2d3d !important;
+  font-family:"Inter",sans-serif !important;
+  font-size:14px !important;
+  font-weight:600 !important;
+}
+.companion-step-2 .companion-status-box p {
+  color:#697781 !important;
+  font-family:"Inter",sans-serif !important;
+  font-size:13px !important;
+  font-weight:500 !important;
+}
+.companion-step-2 .companion-status-box.has-error {
+  border-color:rgba(174,78,78,.27) !important;
+  background:linear-gradient(135deg,#fff9f7,#f8e9e5) !important;
+}
+
+/* ------------------------------------------------------------
+   SHORT LAPTOP
+------------------------------------------------------------ */
+@media (max-height:820px) and (min-width:981px) {
+  .companion-main { padding-top:74px !important; }
+  .companion-panel { width:min(100%,620px) !important; }
+  .companion-panel-inner {
+    max-height:calc(100vh - 92px) !important;
+    padding:17px 27px 18px !important;
+  }
+  .companion-step { width:88px !important; }
+  .companion-step-circle { width:31px !important; height:31px !important; font-size:10px !important; }
+  .companion-step > span { font-size:9px !important; }
+  .companion-step-line { margin-top:15px !important; }
+  .companion-panel-header h2 { font-size:31px !important; }
+  .companion-panel-header > p { margin:7px 0 11px !important; font-size:11px !important; }
+  .companion-primary,.companion-secondary { min-height:37px !important; margin-top:8px !important; font-size:11px !important; }
+
+  .companion-step-2 .companion-install-left-copy { top:13.5% !important; }
+  .companion-step-2 .companion-left-copy h1 { font-size:52px !important; }
+  .companion-step-2 .companion-left-copy p { margin-top:10px !important; font-size:13px !important; }
+  .companion-step-2 .companion-install-steps { bottom:3.8% !important; }
+  .companion-step-2 .companion-install-grid { gap:12px !important; }
+  .companion-step-2 .companion-install-grid article { min-height:90px !important; padding:10px 12px !important; }
+  .companion-step-2 .companion-install-grid strong { font-size:15px !important; }
+  .companion-step-2 .companion-install-grid p { font-size:9px !important; }
+  .companion-step-2 .companion-install-card {
+    min-height:92px !important;
+    padding:10px 13px !important;
+    grid-template-columns:55px minmax(0,1fr) !important;
+  }
+  .companion-step-2 .companion-install-card-icon img { width:51px !important; height:51px !important; }
+  .companion-step-2 .companion-install-card h3 { font-size:17px !important; }
+  .companion-step-2 .companion-install-card p { font-size:10px !important; }
+  .companion-step-2 .companion-address-tip span { min-height:30px !important; font-size:10px !important; }
+  .companion-step-2 .companion-status-box { min-height:58px !important; margin-top:8px !important; padding:8px 11px !important; }
+  .companion-step-2 .companion-status-box strong { font-size:11px !important; }
+  .companion-step-2 .companion-status-box p { font-size:9px !important; }
+}
+
+/* ------------------------------------------------------------
+   TABLET / MOBILE
+------------------------------------------------------------ */
+@media (max-width:980px) {
+  .companion-setup-page { display:block !important; height:auto !important; min-height:100svh !important; overflow-y:auto !important; }
+  .companion-background,.companion-overlay,.companion-vignette { position:fixed !important; }
+  .companion-story { display:none !important; }
+  .companion-main { min-height:100svh !important; height:auto !important; padding:92px 22px 30px !important; }
+  .companion-panel { width:min(680px,100%) !important; }
+  .companion-panel-inner { max-height:none !important; }
+}
+
+@media (max-width:600px) {
+  .companion-main { padding:84px 12px 22px !important; }
+  .companion-panel { border-radius:23px !important; }
+  .companion-panel-inner { padding:19px 17px 21px !important; border-radius:21px !important; }
+  .companion-step { width:67px !important; }
+  .companion-step-circle { width:32px !important; height:32px !important; }
+  .companion-step > span { font-size:9px !important; }
+  .companion-step-line { min-width:20px !important; margin-top:16px !important; }
+  .companion-panel-header h2 { font-size:32px !important; }
+  .companion-browser-options { grid-template-columns:1fr !important; }
+  .companion-step-2 .companion-install-grid { grid-template-columns:1fr !important; }
+  .companion-step-2 .companion-install-grid article { min-height:auto !important; }
+  .companion-step-2 .companion-install-card {
+    grid-template-columns:58px minmax(0,1fr) !important;
+    min-height:auto !important;
+    padding:13px !important;
+  }
+  .companion-step-2 .companion-install-card-icon img { width:54px !important; height:54px !important; }
+  .companion-status-row { grid-template-columns:1fr !important; gap:4px !important; padding:9px 0 !important; }
+  .companion-status-row > strong { text-align:left !important; }
+  .companion-browser-status,.companion-green-status { justify-content:flex-start !important; }
+}
+
+/* ============================================================
+   RESYNQ DESKTOP VIEWPORT-FIT FIX
+   Step 1 Overview + Step 3 Connected
+   No internal card scroll on desktop.
+   ============================================================ */
+
+@media (min-width: 981px) {
+  .companion-step-1 .companion-panel-inner,
+  .companion-step-3 .companion-panel-inner {
+    max-height: none !important;
+    overflow-y: visible !important;
+    overflow-x: hidden !important;
+    padding: 19px 30px 20px !important;
+    scrollbar-width: none !important;
+  }
+
+  .companion-step-1 .companion-panel-inner::-webkit-scrollbar,
+  .companion-step-3 .companion-panel-inner::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+  }
+
+  .companion-step-1 .companion-panel,
+  .companion-step-3 .companion-panel {
+    overflow: hidden !important;
+  }
+
+  /* Compact shared stepper for viewport fit */
+  .companion-step-1 .companion-step,
+  .companion-step-3 .companion-step {
+    width: 96px !important;
+    gap: 6px !important;
+  }
+
+  .companion-step-1 .companion-step-circle,
+  .companion-step-3 .companion-step-circle {
+    width: 34px !important;
+    height: 34px !important;
+    font-size: 11px !important;
+  }
+
+  .companion-step-1 .companion-step > span,
+  .companion-step-3 .companion-step > span {
+    font-size: 10px !important;
+    line-height: 1.1 !important;
+  }
+
+  .companion-step-1 .companion-step-line,
+  .companion-step-3 .companion-step-line {
+    margin-top: 16px !important;
+  }
+
+  .companion-step-1 .companion-divider,
+  .companion-step-3 .companion-divider {
+    margin: 12px 0 14px !important;
+  }
+
+  .companion-step-1 .companion-panel-header,
+  .companion-step-3 .companion-panel-header {
+    margin-bottom: 0 !important;
+  }
+
+  .companion-step-1 .companion-panel-header h2,
+  .companion-step-3 .companion-panel-header h2 {
+    font-size: 36px !important;
+    line-height: .96 !important;
+  }
+
+  .companion-step-1 .companion-panel-header > p,
+  .companion-step-3 .companion-panel-header > p {
+    margin: 7px 0 12px !important;
+    font-size: 12px !important;
+    line-height: 1.38 !important;
+  }
+
+  /* ========================================================
+     STEP 1: OVERVIEW COMPACT FIT
+     ======================================================== */
+
+  .companion-step-1 .companion-feature-box {
+    padding: 12px 16px !important;
+    border-radius: 15px !important;
+  }
+
+  .companion-step-1 .companion-feature-heading {
+    grid-template-columns: 52px minmax(0, 1fr) !important;
+    gap: 11px !important;
+  }
+
+  .companion-step-1 .companion-feature-main-icon img {
+    width: 49px !important;
+    height: 49px !important;
+  }
+
+  .companion-step-1 .companion-feature-heading h3 {
+    font-size: 21px !important;
+  }
+
+  .companion-step-1 .companion-feature-heading p {
+    margin-top: 2px !important;
+    font-size: 11px !important;
+    line-height: 1.32 !important;
+  }
+
+  .companion-step-1 .companion-check-list {
+    margin-top: 10px !important;
+    gap: 5px !important;
+  }
+
+  .companion-step-1 .companion-check-list > div {
+    grid-template-columns: 23px minmax(0, 1fr) !important;
+    gap: 8px !important;
+  }
+
+  .companion-step-1 .companion-check-list > div > span {
+    width: 21px !important;
+    height: 21px !important;
+  }
+
+  .companion-step-1 .companion-check-list svg {
+    width: 12px !important;
+    height: 12px !important;
+  }
+
+  .companion-step-1 .companion-check-list p {
+    font-size: 11px !important;
+    line-height: 1.22 !important;
+  }
+
+  .companion-step-1 .companion-browser-box {
+    margin-top: 10px !important;
+    padding: 10px 15px !important;
+    border-radius: 15px !important;
+  }
+
+  .companion-step-1 .companion-browser-heading {
+    grid-template-columns: 38px minmax(0, 1fr) !important;
+    gap: 9px !important;
+  }
+
+  .companion-step-1 .companion-browser-symbol {
+    width: 35px !important;
+    height: 35px !important;
+    font-size: 28px !important;
+  }
+
+  .companion-step-1 .companion-browser-heading h3 {
+    font-size: 20px !important;
+  }
+
+  .companion-step-1 .companion-browser-heading p {
+    font-size: 10px !important;
+    margin-top: 1px !important;
+  }
+
+  .companion-step-1 .companion-browser-options {
+    margin-top: 8px !important;
+    gap: 9px !important;
+  }
+
+  .companion-step-1 .companion-browser-option {
+    min-height: 54px !important;
+    padding: 7px 11px !important;
+  }
+
+  .companion-step-1 .companion-browser-logo {
+    width: 37px !important;
+    height: 37px !important;
+    flex-basis: 37px !important;
+  }
+
+  .companion-step-1 .companion-browser-logo img {
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  .companion-step-1 .companion-browser-copy strong {
+    font-size: 12px !important;
+  }
+
+  .companion-step-1 .companion-browser-copy small {
+    font-size: 9px !important;
+  }
+
+  .companion-step-1 .companion-primary,
+  .companion-step-1 .companion-secondary {
+    min-height: 40px !important;
+    margin-top: 8px !important;
+    font-size: 11px !important;
+  }
+
+  /* ========================================================
+     STEP 3: CONNECTED COMPACT FIT
+     ======================================================== */
+
+  /* Remove only the decorative black connected mockup.
+     Browser detection / bridge logic is untouched. */
+  .companion-step-3 .companion-ready-visual {
+    display: none !important;
+  }
+
+  .companion-step-3 .companion-connected-card {
+    padding: 12px 16px 3px !important;
+    border-radius: 15px !important;
+  }
+
+  .companion-step-3 .companion-connected-heading {
+    gap: 11px !important;
+    padding-bottom: 9px !important;
+  }
+
+  .companion-step-3 .companion-success-circle {
+    width: 39px !important;
+    height: 39px !important;
+    font-size: 18px !important;
+  }
+
+  .companion-step-3 .companion-connected-heading h3 {
+    font-size: 20px !important;
+    line-height: 1.05 !important;
+  }
+
+  .companion-step-3 .companion-connected-heading p {
+    margin-top: 2px !important;
+    font-size: 10px !important;
+    line-height: 1.3 !important;
+  }
+
+  .companion-step-3 .companion-status-row {
+    min-height: 36px !important;
+    gap: 10px !important;
+  }
+
+  .companion-step-3 .companion-status-row > span,
+  .companion-step-3 .companion-status-row > strong,
+  .companion-step-3 .companion-browser-status strong {
+    font-size: 11px !important;
+  }
+
+  .companion-step-3 .companion-browser-status img {
+    width: 22px !important;
+    height: 22px !important;
+  }
+
+  .companion-step-3 .companion-green-status i {
+    width: 8px !important;
+    height: 8px !important;
+  }
+
+  .companion-step-3 .companion-next-box {
+    margin-top: 10px !important;
+    padding: 10px 14px !important;
+    grid-template-columns: 39px minmax(0, 1fr) !important;
+    gap: 9px !important;
+    border-radius: 14px !important;
+  }
+
+  .companion-step-3 .companion-next-icon {
+    width: 36px !important;
+    height: 36px !important;
+    font-size: 26px !important;
+  }
+
+  .companion-step-3 .companion-next-box > div:last-child > span {
+    font-size: 8px !important;
+  }
+
+  .companion-step-3 .companion-next-box h3 {
+    font-size: 18px !important;
+  }
+
+  .companion-step-3 .companion-next-box p {
+    margin-top: 2px !important;
+    font-size: 10px !important;
+    line-height: 1.3 !important;
+  }
+
+  .companion-step-3 .companion-primary {
+    min-height: 40px !important;
+    margin-top: 9px !important;
+    font-size: 11px !important;
+  }
+
+  /* Keep the left What’s next cards, but move them slightly up
+     after removing the black center visual. */
+  .companion-step-3 .companion-ready-next {
+    bottom: 6.2% !important;
+  }
+}
+
+/* Slightly shorter desktop windows */
+@media (min-width: 981px) and (max-height: 820px) {
+  .companion-step-1 .companion-panel-inner,
+  .companion-step-3 .companion-panel-inner {
+    padding: 14px 25px 15px !important;
+  }
+
+  .companion-step-1 .companion-panel-header h2,
+  .companion-step-3 .companion-panel-header h2 {
+    font-size: 30px !important;
+  }
+
+  .companion-step-1 .companion-feature-box {
+    padding: 9px 12px !important;
+  }
+
+  .companion-step-1 .companion-check-list {
+    margin-top: 7px !important;
+    gap: 3px !important;
+  }
+
+  .companion-step-1 .companion-browser-box {
+    margin-top: 7px !important;
+    padding: 8px 11px !important;
+  }
+
+  .companion-step-3 .companion-status-row {
+    min-height: 31px !important;
+  }
+}
+
+/* ============================================================
+   STEP 2 FINAL EDITORIAL REFINEMENT
+   Removes copy crowding and keeps Installation Guide within one
+   desktop viewport. Visual only.
+   ============================================================ */
+
+@media (min-width: 981px) {
+  .companion-step-2 .companion-panel-inner {
+    max-height: none !important;
+    overflow-y: visible !important;
+    overflow-x: hidden !important;
+    scrollbar-width: none !important;
+    padding: 20px 30px 21px !important;
+  }
+
+  .companion-step-2 .companion-panel-inner::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+  }
+
+  .companion-step-2 .companion-panel {
+    overflow: hidden !important;
+  }
+
+  .companion-step-2 .companion-divider {
+    margin: 13px 0 15px !important;
+  }
+
+  .companion-step-2 .companion-panel-header h2 {
+    font-family: "Cormorant Garamond", Georgia, serif !important;
+    font-size: clamp(34px, 2.2vw, 40px) !important;
+    font-weight: 700 !important;
+    line-height: .98 !important;
+    letter-spacing: -.032em !important;
+  }
+
+  .companion-step-2 .companion-panel-header h2 span {
+    font-weight: 600 !important;
+    font-style: italic !important;
+  }
+
+  .companion-step-2 .companion-panel-header > p {
+    max-width: 570px !important;
+    margin: 8px 0 14px !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 13px !important;
+    line-height: 1.45 !important;
+  }
+
+  .companion-step-2 .companion-install-card {
+    min-height: 100px !important;
+    padding: 12px 15px !important;
+    grid-template-columns: 62px minmax(0, 1fr) !important;
+    gap: 14px !important;
+  }
+
+  .companion-step-2 .companion-install-card-icon img {
+    width: 58px !important;
+    height: 58px !important;
+  }
+
+  .companion-step-2 .companion-mini-label {
+    margin-bottom: 5px !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 10px !important;
+    font-weight: 600 !important;
+    letter-spacing: .18em !important;
+  }
+
+  .companion-step-2 .companion-install-card h3 {
+    font-family: "Cormorant Garamond", Georgia, serif !important;
+    font-size: 21px !important;
+    font-weight: 600 !important;
+    line-height: 1.05 !important;
+  }
+
+  .companion-step-2 .companion-install-card p {
+    margin-top: 3px !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 11px !important;
+    line-height: 1.4 !important;
+  }
+
+  .companion-step-2 .companion-primary,
+  .companion-step-2 .companion-secondary {
+    min-height: 41px !important;
+    margin-top: 9px !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+  }
+
+  .companion-step-2 .companion-address-tip {
+    margin-top: 7px !important;
+  }
+
+  .companion-step-2 .companion-address-tip span {
+    min-height: 31px !important;
+    padding: 0 14px !important;
+    font-family: "JetBrains Mono", Consolas, monospace !important;
+    font-size: 10px !important;
+    font-weight: 500 !important;
+  }
+
+  .companion-step-2 .companion-text-button {
+    margin-top: 9px !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+  }
+
+  .companion-step-2 .companion-status-box {
+    min-height: 64px !important;
+    margin-top: 10px !important;
+    padding: 9px 13px !important;
+    grid-template-columns: 39px minmax(0, 1fr) !important;
+    gap: 10px !important;
+  }
+
+  .companion-step-2 .companion-info-icon {
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  .companion-step-2 .companion-status-box strong {
+    font-family: "Inter", sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+  }
+
+  .companion-step-2 .companion-status-box p {
+    margin-top: 3px !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 9px !important;
+    font-weight: 500 !important;
+    line-height: 1.35 !important;
+  }
+
+  /* Left copy becomes a cleaner editorial intro. */
+  .companion-step-2 .companion-install-left-copy {
+    top: 16.2% !important;
+  }
+
+  .companion-step-2 .companion-left-copy h1 {
+    font-family: "Cormorant Garamond", Georgia, serif !important;
+    font-size: clamp(56px, 4vw, 66px) !important;
+    font-weight: 700 !important;
+    line-height: .94 !important;
+  }
+
+  .companion-step-2 .companion-left-copy h1 strong {
+    font-weight: 600 !important;
+    font-style: italic !important;
+  }
+
+  .companion-step-2 .companion-left-copy p {
+    max-width: 650px !important;
+    margin-top: 14px !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+  }
+
+  .companion-step-2 .companion-install-steps {
+    bottom: 4.2% !important;
+  }
+
+  .companion-step-2 .companion-install-grid {
+    gap: 14px !important;
+  }
+
+  .companion-step-2 .companion-install-grid article {
+    min-height: 98px !important;
+    padding: 11px 13px !important;
+    grid-template-columns: 36px minmax(0, 1fr) !important;
+    gap: 10px !important;
+  }
+
+  .companion-step-2 .companion-number {
+    width: 33px !important;
+    height: 33px !important;
+    font-size: 12px !important;
+  }
+
+  .companion-step-2 .companion-install-grid strong {
+    font-size: 16px !important;
+    line-height: 1.05 !important;
+  }
+
+  .companion-step-2 .companion-install-grid p {
+    margin-top: 4px !important;
+    font-size: 9.5px !important;
+    line-height: 1.4 !important;
+  }
+}

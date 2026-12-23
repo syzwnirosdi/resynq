@@ -1,0 +1,255 @@
+:root {
+  --resynq-navy-1000: #020a12;
+  --resynq-navy-950: #03101a;
+  --resynq-navy-900: #061722;
+  --resynq-navy-850: #081c29;
+
+  --resynq-gold-pale: #fff0bd;
+  --resynq-gold-light: #f7d185;
+  --resynq-gold: #e0a64d;
+  --resynq-gold-deep: #ad6c24;
+
+  --resynq-cream: #fff8ed;
+  --resynq-silver: #b7c0c7;
+  --resynq-muted: #758691;
+
+  --resynq-display:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  --resynq-body:
+    Inter,
+    Arial,
+    Helvetica,
+    sans-serif;
+}
+
+
+/* ==========================
+   BRAND IMAGE
+   ========================== */
+
+.resynq-brand-image {
+  display: block;
+
+  width: auto;
+  height: auto;
+
+  object-fit: contain;
+
+  user-select: none;
+}
+
+
+/* ==========================
+   LANGUAGE TOGGLE
+   ========================== */
+
+.resynq-language-toggle {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  min-width: 128px;
+
+  padding: 3px;
+
+  border:
+    1px solid
+    rgba(224, 166, 77, 0.66);
+
+  border-radius: 999px;
+
+  background:
+    rgba(3, 16, 26, 0.8);
+
+  box-shadow:
+    inset 0 1px 5px
+    rgba(255, 255, 255, 0.025),
+
+    0 0 18px
+    rgba(224, 166, 77, 0.09);
+
+  backdrop-filter:
+    blur(12px);
+}
+
+
+.resynq-language-button {
+  min-width: 58px;
+
+  padding:
+    8px 14px;
+
+  border: 0;
+
+  border-radius: 999px;
+
+  background: transparent;
+
+  color: #e2b566;
+
+  font-size: 0.71rem;
+  font-weight: 750;
+
+  cursor: pointer;
+
+  transition:
+    background 160ms ease,
+    color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+
+.resynq-language-button.active {
+  background:
+    linear-gradient(
+      135deg,
+      #ffe7a6,
+      #e9aa4d
+    );
+
+  color: #06131d;
+
+  box-shadow:
+    inset 0 1px 0
+    rgba(255, 255, 255, 0.76),
+
+    0 0 14px
+    rgba(228, 170, 78, 0.25);
+}
+
+
+/* ==========================
+   ONBOARDING STEPPER
+   ========================== */
+
+.setup-stepper {
+  display: flex;
+
+  align-items: flex-start;
+
+  width: 100%;
+}
+
+
+.setup-step-item {
+  display: flex;
+
+  align-items: flex-start;
+
+  flex: 1;
+
+  min-width: 0;
+}
+
+
+.setup-step-item:last-child {
+  flex: 0 0 auto;
+}
+
+
+.setup-step-content {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  min-width: 72px;
+}
+
+
+.setup-step-circle {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  border:
+    1px solid
+    rgba(171, 184, 192, 0.42);
+
+  border-radius: 50%;
+
+  background:
+    rgba(3, 15, 25, 0.78);
+
+  color: #8f9da6;
+
+  font-size: 0.68rem;
+  font-weight: 750;
+
+  transition:
+    all 180ms ease;
+}
+
+
+.setup-step-circle.active {
+  border-color: #efbd67;
+
+  background:
+    linear-gradient(
+      145deg,
+      #fff0bd,
+      #e2a147
+    );
+
+  color: #07131c;
+
+  box-shadow:
+    0 0 14px
+    rgba(233, 174, 79, 0.42);
+}
+
+
+.setup-step-circle.complete {
+  border-color:
+    rgba(226, 170, 81, 0.62);
+
+  color: #e8b45d;
+}
+
+
+.setup-step-label {
+  margin-top: 7px;
+
+  color: #71818b;
+
+  font-size: 0.56rem;
+
+  white-space: nowrap;
+}
+
+
+.setup-step-label.active {
+  color: #e7b65f;
+}
+
+
+.setup-step-line {
+  flex: 1;
+
+  height: 1px;
+
+  margin:
+    16px 6px 0;
+
+  background:
+    rgba(157, 171, 180, 0.22);
+}
+
+
+.setup-step-line.complete {
+  background:
+    linear-gradient(
+      90deg,
+      #bc7627,
+      #edbd67
+    );
+}

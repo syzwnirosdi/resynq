@@ -1,0 +1,137 @@
+/* =========================================================
+   RESYNQ PREMIUM LANGUAGE TOGGLE
+   ========================================================= */
+
+.resynq-language-toggle {
+  position: relative;
+
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
+
+  width: 136px;
+  height: 42px;
+
+  padding: 3px;
+
+  border: 1px solid rgba(229, 169, 73, 0.68);
+  border-radius: 999px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(5, 22, 32, 0.96),
+      rgba(1, 12, 20, 0.98)
+    );
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 8px 22px rgba(0, 0, 0, 0.28),
+    0 0 16px rgba(218, 148, 47, 0.07);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.resynq-language-button {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 34px;
+
+  padding: 0;
+
+  border: 0;
+  border-radius: 999px;
+
+  outline: none;
+
+  background: transparent;
+
+  color: #e7b35b;
+
+  font-family:
+    Inter,
+    Arial,
+    sans-serif;
+
+  font-size: 0.72rem;
+  font-weight: 750;
+
+  cursor: pointer;
+
+  transition:
+    color 180ms ease,
+    background 180ms ease,
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+
+.resynq-language-button:hover:not(.active) {
+  color: #ffe1a3;
+
+  background:
+    rgba(231, 167, 67, 0.05);
+}
+
+
+.resynq-language-button.active {
+  color: #07131b;
+
+  background:
+    linear-gradient(
+      135deg,
+      #fff0bc 0%,
+      #f8cf78 40%,
+      #e9a13e 100%
+    );
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 3px 10px rgba(213, 139, 36, 0.22);
+}
+
+
+.resynq-language-button:active {
+  transform: scale(0.97);
+}
+
+
+/* =========================================================
+   FOCUS
+   ========================================================= */
+
+.resynq-language-button:focus-visible {
+  outline:
+    2px solid
+    rgba(252, 211, 132, 0.9);
+
+  outline-offset: 2px;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .resynq-language-toggle {
+    width: 116px;
+    height: 38px;
+  }
+
+  .resynq-language-button {
+    height: 30px;
+    font-size: 0.66rem;
+  }
+}

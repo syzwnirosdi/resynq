@@ -1,0 +1,163 @@
+/* RESYNQ profile menu: additive CSS only. No overrides to page themes. */
+.resynq-profile-shell {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  isolation: isolate;
+}
+
+.resynq-profile-trigger {
+  border-radius: 14px;
+}
+.resynq-profile-trigger:focus-visible {
+  outline: 2px solid #d9a142;
+  outline-offset: 5px;
+}
+.resynq-profile-trigger[aria-expanded="true"] .dashboard-profile-chevron svg {
+  transform: rotate(180deg);
+}
+.resynq-profile-trigger .dashboard-profile-chevron svg {
+  transition: transform 180ms ease;
+}
+
+.resynq-profile-dropdown {
+  position: absolute;
+  top: calc(100% + 16px);
+  right: 0;
+  width: min(348px, calc(100vw - 30px));
+  padding: 17px;
+  z-index: 20000;
+  border: 1px solid #e9cda8;
+  border-radius: 18px;
+  background: #fffaf4;
+  color: #15283a;
+  text-align: left;
+  box-shadow: 0 18px 52px rgba(9, 24, 36, 0.22), 0 2px 8px rgba(155, 102, 30, 0.08);
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.resynq-profile-dropdown-title {
+  color: #a46c20;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.19em;
+  margin-bottom: 13px;
+}
+
+.resynq-profile-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.resynq-profile-identity-avatar {
+  flex: 0 0 47px;
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #e5c18a;
+  background: #f8eddd;
+  border-radius: 50%;
+  font-family: "Cinzel", Georgia, serif;
+  color: #744614;
+  font-weight: 700;
+  font-size: 16px;
+}
+.resynq-profile-identity-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 3px;
+}
+.resynq-profile-identity-copy strong {
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.resynq-profile-identity-copy small {
+  font-size: 11px;
+  line-height: 1.45;
+  color: #697989;
+  overflow-wrap: anywhere;
+}
+.resynq-profile-separator {
+  height: 1px;
+  background: #eadfd2;
+  margin: 16px 0 12px;
+}
+.resynq-profile-signout {
+  width: 100%;
+  min-height: 43px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 12px;
+  border: 1px solid #e3c9b0;
+  border-radius: 11px;
+  color: #9d4f31;
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 650;
+  font-size: 13px;
+  background: #fff4ec;
+  cursor: pointer;
+  transition: background .2s, box-shadow .2s;
+}
+.resynq-profile-signout:hover:not(:disabled) {
+  background: #fae9db;
+  box-shadow: 0 3px 10px rgba(137, 76, 40, .08);
+}
+.resynq-profile-signout:focus-visible {
+  outline: 2px solid #bb7e2c;
+  outline-offset: 2px;
+}
+.resynq-profile-signout:disabled { opacity: .6; cursor: wait; }
+.resynq-profile-privacy-note {
+  font-size: 11px;
+  line-height: 1.55;
+  color: #85919b;
+  margin: 11px 2px 1px;
+}
+
+@media (max-width: 640px) {
+  .resynq-profile-dropdown { right: -4px; }
+}
+
+/* ================================================================
+   DASHBOARD ONLY: FIX DARK NOTIFICATION ICON
+   The uploaded icon was a raster image with dark colors.
+   Dashboard now renders the same outline SVG as My Records/Backup.
+   This does not alter notification functionality.
+   ================================================================ */
+.dashboard-page .dashboard-notification-button {
+  color: #97570e !important;
+  background: transparent !important;
+}
+.dashboard-page .dashboard-notification-button svg {
+  display: block;
+  width: 23px !important;
+  height: 23px !important;
+  stroke: currentColor !important;
+  filter: none !important;
+  transition: color .18s ease;
+}
+.dashboard-page .dashboard-notification-button:hover {
+  color: #c27a1c !important;
+  background: #fff3df !important;
+}
+.dashboard-page .dashboard-notification-dot {
+  background: #c78124 !important;
+  border: 2px solid #fffaf4 !important;
+  box-shadow: 0 0 0 1px rgba(178,107,23,.12);
+}
+/* Profile dropdown above the scrollable content in every light page. */
+.dashboard-topbar .resynq-profile-shell { z-index: 50; }
+.dashboard-topbar .resynq-profile-dropdown { z-index: 2000; }
+.resynq-profile-trigger { cursor: pointer !important; }
+.resynq-profile-signout { cursor: pointer !important; }
+@media (max-width: 700px) {
+  .resynq-profile-shell .dashboard-profile { min-width: 0 !important; }
+  .resynq-profile-dropdown { max-width: calc(100vw - 30px); }
+}
