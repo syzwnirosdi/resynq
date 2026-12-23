@@ -1,0 +1,9 @@
+{
+  "name": "resynq",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test server/tests/*.test.mjs server/tests/admin-smoke.mjs server/tests/test_backup_validation.cjs",
+    "build": "npm --prefix client run build"
+  }
+}
